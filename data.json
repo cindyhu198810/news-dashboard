@@ -1,6 +1,114 @@
 {
-  "updated": "2026-11-27 18:18",
+  "updated": "2026-11-28 17:00",
   "news": [
+    {
+      "title": "特惠：苹果 AirPods Pro 3 40% 折扣，三星 Galaxy B...",
+      "source": "GSMArena",
+      "date": "2026-11-28",
+      "summary": "Apple AirPods Pro 3 比 Pro 2 进行了重大升级，ANC 性能提高了一倍，低音更深沉，电池寿命更长。三星 Galaxy Buds4 Pro 配备了重新设计的外壳，可以更轻松地存放和取出耳机。 Bud...",
+      "url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-us-airpods-pro-3-galaxy-buds4-pro/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "苹果 HomePod mini 2（产品）红色版本在传闻发布前亮相，新机正式...",
+      "source": "GSMArena",
+      "date": "2026-11-28",
+      "summary": "Apple 在 10 月份发布了 HomePod mini 2，有五种颜色：白色、蓝色、绿色、粉色和午夜色。最近，我们听说苹果计划在 12 月 1 日推出产品红色版本的 HomePod mini 2，为该系列增添新的颜色...，带来多项升级",
+      "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/apple-homepod-mini-2-product-red-images/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "特惠：亚马逊德国黑色星期五周 苹果 AirPods Pro 3 立减 32%",
+      "source": "GSMArena",
+      "date": "2026-11-28",
+      "summary": "Apple AirPods Pro 3 大约在一年前推出，与上一代相比，其 ANC 性能提高了一倍，并且声音得到了改善，音场更宽，低音更深。苹果AirPods Pro 3电池续航时间比 Pro 2 耳机长 33，在启用 ...",
+      "url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_32_off_for_amazon_germanys_black_friday_week-news-75668.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-de-airpods-pro-3/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星正在为其相机应用程序开发视觉模式和自动肖像",
+      "source": "GSMArena",
+      "date": "2026-11-28",
+      "summary": "三星最近为 Galaxy S26 系列推出了 One UI 95 测试版。如今，该软件中的一些字符串指向正在开发中的两个新相机应用程序功能，称为视觉模式和自动肖像。视觉将是一种与照片、视频等并存的新模式。它似乎显示了人工...",
+      "url": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-vision-mode-auto-portrait-one-ui-9-5/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "OnePlus 下一代平板电脑的名称及其发布日期泄露，新机正式登场",
+      "source": "GSMArena",
+      "date": "2026-11-28",
+      "summary": "OnePlus Pad Go 2于去年12月推出，据称现在该公司正准备推出该家族的新成员。据 X 上的爆料者称，OnePlus 目前正在对 OnePlus Pad Go 2r 进行最后的润色。该设备显然将于 12 月 9...",
+      "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/oneplus-pad-go-2r-rumor/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Galaxy S27 Ultra有望改善夜间摄影和视频",
+      "source": "GSMArena",
+      "date": "2026-11-28",
+      "summary": "我们已经听说即将推出的三星 Galaxy S27 Ultra 可能会放弃其 3 倍长焦摄像头和激光自动对焦模块。今天 X 上的爆料者声称还有一些好消息，新的主摄像头显着提高了夜间摄影的亮度和细节。据报道，视频质量也特别令...",
+      "url": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s27-ultra-main-camera-details/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "据报道 iPhone 18 和 iPhone 18e 的生产再次推迟",
+      "source": "GSMArena",
+      "date": "2026-11-27",
+      "summary": "早在 10 月中旬，微博上就有爆料者称 iPhone 18 计划于 11 月底投入生产，并将于 3 月份与 iPhone 18e 一起推出。今天，这位消息人士称，这两款车型都还没有进入批量生产，并且启动时间已推迟到元旦左...",
+      "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/iphone-18-iphone-18e-production-delay/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "苹果 iPhone 18 Pro Max 与谷歌 Pixel 11 Pro ...",
+      "source": "GSMArena",
+      "date": "2026-11-27",
+      "summary": "苹果的 iPhone 18 Pro Max 和谷歌的 Pixel 11 Pro XL 代表了高端智能手机的两种不同方式。苹果的最新旗舰产品配备了强大的新芯片组和可变光圈主摄像头，而谷歌则以更轻的设计、更亮的显示屏以及自己...",
+      "url": "https://www.gsmarena.com/iphone_18_pro_max_vs_pixel_11_pro_xl_battery_camera_price_compared-news-75304.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/10/vs-vs-vs-vs-vs/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "TCL 与英国 Rebel 合作打造一款无社交媒体的儿童手机",
+      "source": "GSMArena",
+      "date": "2026-11-27",
+      "summary": "英国运营商 Rebel 与 TCL 合作打造 Rebel 儿童手机，这是一款更名为 TCL K70 5G 的手机。但 Rebel Phone for Kids 并没有运行启用家长控制的 Android，而是运行 Rebe...",
+      "url": "https://www.gsmarena.com/tcl_teams_up_with_rebel_in_the_uk_to_make_a_social_medialess_kids_phone-news-75672.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/rebel-phone-for-kids-by-tcl/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
     {
       "title": "促销：亚马逊增加 Galaxy S26、S26+ 和 S26 Ultra 的...",
       "source": "GSMArena",
@@ -14,155 +122,11 @@
       "type": "news"
     },
     {
-      "title": "Android 版 ChatGPT 很快就能拨打电话和发送短信",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "您已经可以将 ChatGPT 设置为 Android 上的默认数字助理，但到目前为止，它仅限于语音对话和文本回复。今天，在 Android 应用程序 12026328 版本中发现的字符串表明 OpenAI 正在努力对其手...",
-      "url": "https://www.gsmarena.com/chatgpt_for_android_could_soon_make_calls_and_send_texts-news-75677.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/chatgpt-android-more-control/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "促销：Poco F9 Ultra 黑色星期五促销，折扣高达 25%",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "Poco F1 令人难以置信一款旗舰 Snapdragon 845 芯片组，售价约为 300 美元，具体取决于地区。我们不会很快再次看到这种物有所值的水平，但 Poco F9 Ultra 是一个很好的精神继承者。Poco...",
-      "url": "https://www.gsmarena.com/deal_the_poco_f9_ultra_is_on_sale_for_black_friday_with_discounts_up_to_25-news-75670.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-de-poco-f9-ultra/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Realme 17 Ultra的内存配置和颜色提示",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "我们之前听说过Realme 17T和Realme 17 Pro，甚至还见过他们的设计。虽然 Realme 尚未确认这些智能手机，但有消息称 Realme 17 系列还将包括 Ultra 型号。Realme 17 Ultr...",
-      "url": "https://www.gsmarena.com/realme_17_ultra_ram_storage_colors_tipped-news-75669.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/02/realme-oppo-merger-staff-layoff-india/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "促销：德国亚马逊进一步下调 Galaxy S26 Ultra 价格",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "从某种程度上来说，三星 Galaxy S26 Ultra 是幸运的它于 2026 年初推出，并没有受到全年内存价格无休止的上涨。与上半年推出的旗舰相比，2026年下半年推出的旗舰价格相当昂贵。三星 Galaxy S26 ...",
-      "url": "https://www.gsmarena.com/deal_amazon_germany_drops_the_galaxy_s26_ultra_price_even_further-news-75666.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-uk-samsung-galaxy-s26-ultra/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Honor Magic10 Pro Max可能配备三个200MP摄像头",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "荣耀Magic9 Pro Max配备200MP主摄、200MP 35倍潜望式长焦、50MP 1288英寸超广角。今天，Digital Chat Station 声称其继任者 Magic10 Pro Max 正在接受三台 ...",
-      "url": "https://www.gsmarena.com/honor_magic10_pro_max_could_have_three_200mp_cameras-news-75663.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/honor-magic10-pro-max-cameras/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Oppo 计划在 2027 年推出三款宽屏直板手机",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "有传言称 Oppo 正在开发一款宽直板智能手机。此前预计它会被称为 Reno X。今天，Digital Chat Station 表示，该公司实际上在 2027 年的计划中拥有其中的三款。其中一款是旗舰系列的 635 英...",
-      "url": "https://www.gsmarena.com/oppo_is_planning_three_wide_candybar_phones_for_2027-news-75664.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/oppo-three-wide-devices-rumor/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "WhatsApp 推出旅行 eSIM 功能",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "我们最近获悉 WhatsApp 正在测试一项名为Travel eSIM的新功能，Meta 旗下的公司现已正式宣布这一功能。WhatsApp 表示，这是一种在国际旅行时购买和安装数据 eSIM 卡的新方式，只需轻按几下，无...",
-      "url": "https://www.gsmarena.com/whatsapp_travel_esim_feature-news-75665.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/whatsapp-travel-esim/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "OnePlus Nord N7 Pro 泄露，令人困惑，核心配置曝光",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "OnePlus N6 自 7 月起上市，此后该公司又将 N6x 和 N6 Lite 添加到其经济实惠的 N 系列中。今天，一款新型号 OnePlus Nord N7 Pro 的图片和一些关键规格已经公布，该型号的名称有点...",
-      "url": "https://www.gsmarena.com/oneplus_nord_n7_pro_leaks_and_its_a_confusing_one-news-75660.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/oneplus-nord-n7-pro-leak/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "vivo X500 Pro Max Apex 橙上手",
-      "source": "GSMArena",
-      "date": "2026-11-27",
-      "summary": "vivo 于 9 月推出了 X500 Pro Max，并于上个月开始在国际上推出。昨天，vivo 在印度推出了 X500 Pro Max 以及 X500、X500 Pro 和 Watch GT 2。vivo X500 P...",
-      "url": "https://www.gsmarena.com/vivo_x500_pro_max_apex_orange_hands_on-news-75651.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/vivo-x500-pro-max-apex-orange-hands-on/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Soundcore Nebula P1i 投影仪跌至历史新低 279 美元",
+      "title": "三星 Galaxy S26 Ultra 512GB 亚马逊降价 450 美元",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "Soundcore 配备翻转式扬声器的廉价 Google TV 投影仪在黑色星期五之前可享受 120 美元的折扣。",
-      "url": "https://www.androidauthority.com/nebula-p1i-projector-deal-3740617/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Ecovacs Deebot X12 OmniCyclone 扫地机器人立减...",
-      "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "购买科沃斯旗舰级扫地机器人，可节省 751 美元，该扫地机器人具有 22000Pa 吸力和无袋自动清空站。",
-      "url": "https://www.androidauthority.com/ecovacs-deebot-x12-omnicyclone-deal-3740957/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "TCL Note A1 NXTPAPER 笔记平板电脑立减 150 美元",
-      "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "TCL 的纸质 Note A1 NXTPAPER 平板电脑跌至历史新低 44999 美元，配有手写笔和翻盖保护套。",
-      "url": "https://www.androidauthority.com/tcl-note-a1-nxtpaper-deal-3740621/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "三星取消了 Galaxy S27 的 30 多项 Galaxy AI 功能",
-      "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "一份 UI 95 测试版代码将大约三打功能与 Galaxy S26 没有的 Galaxy AI 版本联系起来。",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+      "date": "2026-11-28",
+      "summary": "具有 512GB 存储空间、配备 200MP 摄像头、S Pen 和隐私显示屏的解锁版 Galaxy S26 Ultra 售价降至 114999 美元。",
+      "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
       "tags": [
         "三星"
       ],
@@ -170,11 +134,11 @@
       "type": "news"
     },
     {
-      "title": "海信 U7 Mini LED 电视创历史新低 立减 700 美元",
+      "title": "黑色星期五购买 Roomba Plus 415X 组合可节省 420 美元",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "65 英寸海信 U7 MiniLED 电视享受 47 的折扣，这是迄今为止的最低价格，配备 165Hz 面板和高达 3000 尼特。",
-      "url": "https://www.androidauthority.com/hisense-65-inch-u7-black-friday-deal-3740954/",
+      "date": "2026-11-28",
+      "summary": "iRobot 带有 AutoWash 底座的吸尘器和拖把可享受 53 的折扣，这是亚马逊上迄今为止的最低价格。",
+      "url": "https://www.androidauthority.com/irobot-roomba-plus-415x-combo-deal-3740958/",
       "tags": [
         "安卓"
       ],
@@ -182,11 +146,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌应用程序的“图像”选项卡可能会进行重大重新设计，以更好地控制您的提要",
+      "title": "带可拆卸扬声器的 Nebula P1 投影仪降价 250 美元",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "谷歌还在开发一种名为Ask Anything的新人工智能模式体验，以回答有关收藏的问题。",
-      "url": "https://www.androidauthority.com/google-app-images-tab-collections-ai-mode-apk-teardown-3740851/",
+      "date": "2026-11-28",
+      "summary": "Nebula P1 降至 549 美元，是迄今为止的最低价格，配有两个可以放置在房间周围的无线扬声器。",
+      "url": "https://www.androidauthority.com/soundcore-nebula-p1-black-friday-deal-3740618/",
       "tags": [
         "安卓"
       ],
@@ -194,11 +158,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌的人工智能模式很快就会有一个专用的库、固定的聊天和线程重命名",
+      "title": "联想的 Idea Tab Pro Gen 2 套装享受 200 美元折扣",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "人工智能模式很快就会变得更容易导航。",
-      "url": "https://www.androidauthority.com/google-ai-mode-library-pin-rename-threads-3740893/",
+      "date": "2026-11-28",
+      "summary": "联想 13 英寸 Idea Tab Pro Gen 2含笔和对开本保护套现价 36999 美元，折扣 35。",
+      "url": "https://www.androidauthority.com/lenovo-idea-tab-pro-gen-2-deal-black-friday-3741043/",
       "tags": [
         "安卓"
       ],
@@ -206,11 +170,11 @@
       "type": "news"
     },
     {
-      "title": "TCL NXTPAPER 70 Pro跌至历史新低259.99美元",
+      "title": "购买索尼 BRAVIA Theater Trio 家庭影院系统可享 800 ...",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "TCL 的 69 英寸手机配备护眼哑光 NXTPAPER 显示屏，折扣 70 美元，这是亚马逊上迄今为止的最低价格。",
-      "url": "https://www.androidauthority.com/tcl-nxtpaper-70-pro-black-friday-deal-3740934/",
+      "date": "2026-11-28",
+      "summary": "索尼的三件套 BRAVIA Theater Trio 在亚马逊上有 36 的折扣，创下最低价格，配备杜比全景声 Dolby Atmos 和 DTS:X。",
+      "url": "https://www.androidauthority.com/sony-bravia-theater-trio-deal-3740575/",
       "tags": [
         "安卓"
       ],
@@ -218,11 +182,23 @@
       "type": "news"
     },
     {
-      "title": "贝尔金 45W USB-C 充电器两件装创下 24.99 美元的历史新低",
+      "title": "作为一名 Android 用户，这是我在 iPhone 18 Pro 上更改...",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "两款贝尔金紧凑型 45W USBC 充电器在亚马逊上可享受 29 的折扣，包装盒中配有可折叠插脚和电缆。",
-      "url": "https://www.androidauthority.com/belkin-45w-charger-2-pack-deal-3740569/",
+      "date": "2026-11-28",
+      "summary": "具有 Pixel 情结的苹果。",
+      "url": "https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Anker Prime 300W 移动电源黑色星期五立减 100 美元",
+      "source": "Android Authority",
+      "date": "2026-11-28",
+      "summary": "Anker 的 26250mAh Prime 移动电源带充电底座跌至历史新低 22999 美元，比我们上次交易低 30 美元。",
+      "url": "https://www.androidauthority.com/anker-prime-power-bank-26250mah-deal-3740572/",
       "tags": [
         "安卓"
       ],
@@ -230,11 +206,35 @@
       "type": "news"
     },
     {
-      "title": "TCL 55 英寸 F8D Fire TV 黑色星期五降价 160 美元",
+      "title": "TCL 55 英寸 QM7L Mini-LED 电视跌至历史新低 697.9...",
       "source": "Android Authority",
-      "date": "2026-11-27",
-      "summary": "TCL 2026 款 QLED Fire TV 降价 32，创下配备杜比视界和杜比全景声的 55 英寸型号的新低。",
-      "url": "https://www.androidauthority.com/tcl-55-inch-f8d-fire-tv-deal-3740918/",
+      "date": "2026-11-28",
+      "summary": "购买 TCL 55 英寸 SQDMini LED 电视支持 144Hz 游戏、杜比视界 IQ 和 Google TV可节省 502 美元。",
+      "url": "https://www.androidauthority.com/tcl-55-inch-qm7l-deal-3740955/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "XREAL AURA 评测：Android XR 真的值得吗？，真实体验如何...",
+      "source": "Android Authority",
+      "date": "2026-11-28",
+      "summary": "如果您确实需要 Android XR，XREAL AURA 无疑是您目前可以购买的最好的 Android XR 系统。",
+      "url": "https://www.androidauthority.com/xreal-aura-review-3739471/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "我终于从 谷歌 Authenticator 切换到 Ente Auth，我希...",
+      "source": "Android Authority",
+      "date": "2026-11-28",
+      "summary": "A free service doesnt have to come with compromises",
+      "url": "https://www.androidauthority.com/google-authenticator-vs-ente-auth-3738681/",
       "tags": [
         "安卓"
       ],
