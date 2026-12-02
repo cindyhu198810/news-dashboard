@@ -1,168 +1,132 @@
 {
-  "updated": "2026-11-30 21:32",
+  "updated": "2026-12-02 05:57",
   "news": [
     {
-      "title": "优惠：以下是亚马逊网络星期一的顶级智能手机优惠",
+      "title": "Hulu + 直播电视和付费附加内容即将登陆 Disney+",
       "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "黑色星期五周持续的时间比一周长得多，而且销售尚未结束亚马逊已转向网络星期一优惠。有些价格比黑色星期五的价格要好，所以再看看。大多数型号仍有库存唯一明显的损失是 Galaxy S26 FE，其价格降至 500 美元。它的价...",
-      "url": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
+      "date": "2026-12-02",
+      "summary": "上个月，迪士尼表示订阅者将于 12 月在 Disney 上获得完全统一的体验。现在该公司已经开始推出这一服务，在接下来的几天内，Hulu  Live TV 订户将能够直接在 Disney 应用程序内观看 100 多个电视...",
+      "url": "https://www.gsmarena.com/hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/black-friday-amazon-us/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/hulu-disney-plus-integration/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "Fairphone 6 和 6+ Android 17 开始推出，Fairp...",
+      "title": "Fairphone 5 将通过 Android 19 获得 Android ...",
       "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "今天，Fairphone 已开始在 Fairphone 6 和 Fairphone 6 上分阶段部署 Android 17。该公司表示，这是有史以来最快的 Android 新版本发布，距 Google 发布仅六个月。有趣...，带来多项升级",
-      "url": "https://www.gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php",
+      "date": "2026-12-02",
+      "summary": "昨天，Fairphone 开始在 Fairphone 6 和 Fairphone 6 上分阶段推出 Android 17，并表示 Fairphone 5 将跳过 Android 16，并在 2027 年上半年直接升级到 ...",
+      "url": "https://www.gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/fairphone-6-6-plus-android-17-update/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/fairphone-5-android-support/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "苹果 推出新产品（红色）设备阵容",
+      "title": "红米 Pad 3 即将上市并获得认证",
       "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "Apple 今天推出了新产品红色系列，其中包括 Watch Series 12、AirPods Max 2、AirPods Pro 3、HomePod mini 2 和 AirTag FineWoven 钥匙圈的版本。新...",
-      "url": "https://www.gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php",
+      "date": "2026-12-02",
+      "summary": "Redmi Pad 2于去年6月首次亮相，现在看来它的继任者已经非常接近正式上市了。继 SDPPI、TDRA、NBTC 和 TV 之前的认证之后，Redmi Pad 3 现已获得 BIS 在印度的销售认证。所有这些认证都...",
+      "url": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-pad-3-certified/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "荣耀Power3将把电池容量游戏提升到一个新的水平",
+      "source": "GSMArena",
+      "date": "2026-12-02",
+      "summary": "荣耀首款 Power 于 2025 年 4 月推出，配备 8000 mAh 电池，随后于今年 1 月推出了配备 10080 mAh 电池的 Power2。接下来自然是荣耀 Power3，据传它的电池容量高达 13000 ...",
+      "url": "https://www.gsmarena.com/honor_power3_will_take_the_battery_capacity_game_to_the_next_level-news-75721.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-power3-specs-leak/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "iPhone 18 和 iPhone 18e RAM 细节在新泄漏中浮出水面",
+      "source": "GSMArena",
+      "date": "2026-12-01",
+      "summary": "苹果预计将于 2027 年春季推出 iPhone 18 和 iPhone 18e。最近的泄露表明，这两款机型可能采用相似的设计并使用苹果的 A20 芯片。现在，新的泄密事件透露了即将推出的 iPhone 可以配备多少 R...",
+      "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
       "tags": [
         "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/apple-product-red-lineup-2026/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-18-18e-ram-leak/-184x111/gsmarena_00.jpg",
       "type": "news"
     },
     {
-      "title": "优惠：亚马逊的黑色星期五优惠即将结束，但您仍有时间购买新手机",
+      "title": "三星 Galaxy Tab S9 FE 和 Tab S9 FE+ 收到 On...",
       "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "亚马逊的黑色星期五周持续了超过一周的时间我们并不是在抱怨。但现在销售已经结束，这是最后一天。由于库存耗尽，我们已经不得不删除以下几项优惠例如，不再有 Oppo Find X10 Pro Max 或三星 Galaxy S2...",
-      "url": "https://www.gsmarena.com/deals_amazons_black_friday_deals_are_ending_but_you_still_have_time_to_pick_up_a_new_phone-news-75699.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/black-friday-amazon-uk/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新消息称vivo X500 Ultra将采用1/1.12英寸长焦传感器",
-      "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "有传言称，vivo X500 Ultra 将配备配备升级传感器的三重后置摄像头设置。最近的泄露表明该手机的长焦摄像头将使用 200MP 112 英寸传感器。然而，现在有新的泄密事件称，vivo 可能会使用更大的传感器。据...",
-      "url": "https://www.gsmarena.com/new_leak_says_vivo_x500_ultra_will_use_a_1_112inch_telephoto_sensor-news-75696.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/vivo-x500-ultra-camera-specs-leak/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "优惠：黑色星期五周即将结束，这是亚马逊最佳智能手机优惠的最后机会",
-      "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "德国亚马逊在周一也保持了黑色星期五周的销售，但这确实是最后一次电话有一个计时器在本次销售活动的最后几个小时内计时。对于某些型号来说，这一周已经结束了自从亚马逊缺货以来，我们不得不删除一些报价。不过，有个好消息：现在有几种...",
-      "url": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/black-friday-amazon-de/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "三星在美国停止免费更换 Galaxy Z 屏幕保护膜",
-      "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "三星似乎突然改变了其在美国的 Galaxy Z 系列可折叠手机的免费内部屏幕保护膜更换计划。根据三星官方支持页面，从明天12 月 1 日开始，所有屏幕保护膜更换费用现为 3999 美元含税。三星美国官方声明 在此变更之前...",
-      "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
+      "date": "2026-12-01",
+      "summary": "三星已为 Galaxy Tab S9 FE 和 Galaxy Tab S9 FE 发布了基于 Android 17 的稳定 One UI 9 更新。这些平板电脑的 One UI 9 稳定更新首先在韩国发布，随后在欧洲推出...，带来多项升级",
+      "url": "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-ends-free-fold-screen-protector-replacements-us/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-tab-s9-fe-series-one-ui-9-update/-184x111/gsmarena_001.jpg",
       "type": "news"
     },
     {
-      "title": "荣耀 X90 Pro Max 规格和发布时间表泄露，新机正式登场",
+      "title": "苹果指控 OpenAI 窃取 481 项商业机密",
       "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "本月早些时候，有消息称荣耀正在准备一款配备 13500mAh 大电池的新 X 系列智能手机。现在，同一位爆料者透露，这款手机将被称为荣耀 X90 Pro Max，并分享了其主要规格和预计发布时间表。据爆料者数码闲聊站报道...，带来多项升级",
-      "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/honor-x90-pro-max-specs-launch-timeline-leak/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "据报道，高通将在下一代 Snapdragon 旗舰产品中放弃 LPDDR6 ...",
-      "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "由于内存短缺，高通可能会对其明年的旗舰芯片做出重大改变。据 Notebookcheck 称，高通可能会跳过 LPDDR6 内存支持，转而支持较旧的 LPDDR5X。该信息来自一位线人，他表示下一代高通 Snapdrago...",
-      "url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/snapdragon-lpddr6/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Galaxy S27 Ultra和S27 Pro可能会升级前置摄像头、Ope...",
-      "source": "GSMArena",
-      "date": "2026-11-30",
-      "summary": "有关三星 Galaxy S27 系列相机设置的更多详细信息已在网上曝光。根据新的泄露，即将推出的手机可能支持 Open Gate 视频录制。知名爆料者 Ice Universe 声称，最新 One UI 95 Camer...，更多细节逐步揭晓",
-      "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/galaxy-s27-ultra-pro-open-gate-front-camera-leak/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "摩托罗拉 Razr Ultra 2025 半价创历史新低 649.99 美元",
-      "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "Rio Red 512GB Razr Ultra 2025 在亚马逊上可享受 650 美元的折扣，这是该产品有史以来的最低价格。",
-      "url": "https://www.androidauthority.com/motorola-razr-ultra-2025-deal-cyber-monday-3741428/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "购买配备 LTE 功能的 Galaxy Watch 8 Classic 可节...",
-      "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "LTE Galaxy Watch 8 Classic 在亚马逊上降价 150 美元，这是自 6 月份以来的最低价格。",
-      "url": "https://www.androidauthority.com/galaxy-watch-8-classic-lte-deal-cyber-monday-3741429/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "苹果 MacBook Neo 网络星期一降至 599 美元",
-      "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "Apple 最实惠的 MacBook 在亚马逊上降价 100 美元，与历史最低价相差不到 10 美元。",
-      "url": "https://www.androidauthority.com/macbook-neo-deal-3741435/",
+      "date": "2026-12-01",
+      "summary": "苹果最近对 OpenAI 提起诉讼，指控该公司窃取商业机密。这家总部位于库比蒂诺的科技公司刚刚修改了其投诉，添加了该人工智能公司窃取 481 项商业机密的证据。苹果要求法院在诉讼中更新的大部分新指控都涉及苹果前员工唐坦。...，用户体验进一步优化",
+      "url": "https://www.gsmarena.com/apple_accuses_openai_of_stealing_481_trade_secrets-news-75719.php",
       "tags": [
         "苹果"
       ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/10/openai-sues-apple-over-stolen-ip/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "谷歌希望将搜索转变为由您的数据提供支持的主动“个人知识代理”",
+      "title": "Insta360 Ace Pro 3 配备更大传感器和可更换镜头",
+      "source": "GSMArena",
+      "date": "2026-12-01",
+      "summary": "Insta360刚刚在中国推出了Ace Pro 3，能够录制8K视频。它使用索尼的方形 50MP 111 英寸传感器，而默认镜头是 Leica Summicron，具有可变 f1774 光圈和 22mm 等效焦距。方形传...",
+      "url": "https://www.gsmarena.com/insta360_ace_pro_3_arrives_with_a_bigger_sensor_and_swappable_lenses-news-75726.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/insta360-ace-pro-3/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "iPhone 18e 模型展示了更新的正面设计",
+      "source": "GSMArena",
+      "date": "2026-12-01",
+      "summary": "苹果预计将在春季推出三款 iPhone 机型：iPhone 18、iPhone 18e 和 iPhone Air。我们已经看到了大量有关这三重奏的泄密事件，最新增加的是 Sonny Dickson 在 X 上分享的 18...",
+      "url": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-18-dummy-unit/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "新的红米 Note 17 可能即将发布，新机正式登场",
+      "source": "GSMArena",
+      "date": "2026-12-01",
+      "summary": "红米Note 17家族已经相当庞大，但可能很快就会迎来新成员。根据 X 上爆料者的最新消息，该品牌目前正在准备 Redmi Note 17 Aura。据称，该设备将位于其产品组合中的 Redmi Note 17 和 Re...",
+      "url": "https://www.gsmarena.com/a_new_redmi_note_17_may_be_on_the_way-news-75720.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-17-aura-rumor/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "谷歌已开始向旧款 Pixel 推出 Pixel Camera 11 更新",
       "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "谷歌搜索可能成为您的全知个人助理。",
-      "url": "https://www.androidauthority.com/google-search-personal-knowledge-agent-3741411/",
+      "date": "2026-12-02",
+      "summary": "谷歌还启动了 Pixel Camera 应用程序的测试版计划。",
+      "url": "https://www.androidauthority.com/pixel-camera-update-older-pixels-3742010/",
       "tags": [
         "安卓"
       ],
@@ -170,11 +134,11 @@
       "type": "news"
     },
     {
-      "title": "Status Pro X 三驱动耳塞在亚马逊上半价",
+      "title": "Gemini 很快就能通过 Android 上的浮动聊天气泡提供回复",
       "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "Status Audio 配备 LDAC 的三驱动器 Pro X 耳塞在亚马逊上可享受 150 美元的折扣，这是迄今为止的最低价格。",
-      "url": "https://www.androidauthority.com/status-pro-x-deal-3741438/",
+      "date": "2026-12-02",
+      "summary": "Google 正在通过 Android 的 bubbles 使 Gemini 更易于访问和使用。",
+      "url": "https://www.androidauthority.com/gemini-responses-floating-chat-bubbles-apk-teardown-3741987/",
       "tags": [
         "安卓"
       ],
@@ -182,11 +146,11 @@
       "type": "news"
     },
     {
-      "title": "坚果 N1S 4K 三重激光投影仪创历史新低 629 美元",
+      "title": "Android 现在允许您将敏感的“快速设置”磁贴锁定在锁定屏幕后面",
       "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "JMGO 配备 Google TV 的 4K 三激光 N1S 投影仪在亚马逊上立减 200 美元，这是迄今为止的最低价格。",
-      "url": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434/",
+      "date": "2026-12-02",
+      "summary": "通过这项新功能，谷歌正在修复另一个安全漏洞，该漏洞可能会帮助窃贼禁用手机跟踪。",
+      "url": "https://www.androidauthority.com/android-quick-settings-lock-december-update-3741984/",
       "tags": [
         "安卓"
       ],
@@ -194,11 +158,47 @@
       "type": "news"
     },
     {
-      "title": "三星云备份已准备好支持即将推出的 Android 笔记本电脑",
+      "title": "谷歌 通过这些最新更新让 Android 在通话过程中更加安全",
       "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "三星似乎准备将云备份扩展到传闻中的Origin笔记本电脑。",
-      "url": "https://www.androidauthority.com/samsung-cloud-backups-laptops-3741452/",
+      "date": "2026-12-02",
+      "summary": "Android 的 12 月安全更新带来了新的通话保护和更智能的垃圾邮件检测。，用户体验进一步优化",
+      "url": "https://www.androidauthority.com/google-december-android-call-security-updates-3741975/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "LineageOS 24 PC 端口已经得到了大量修复，Linux 应用程序...",
+      "source": "Android Authority",
+      "date": "2026-12-01",
+      "summary": "就连 Steam 也能正常工作某种程度上。",
+      "url": "https://www.androidauthority.com/lineageos-pc-port-updates-3741950/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "谷歌发布Android 17 QPR3 Beta 5，包含所有最新的错误修复...",
+      "source": "Android Authority",
+      "date": "2026-12-01",
+      "summary": "继今天 12 月 Android Drop 发布之后，Google 最新的测试版本现已可供安装。，带来多项升级",
+      "url": "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "三星即将推出的 Galaxy Fit 4 将进行电池升级",
+      "source": "Android Authority",
+      "date": "2026-12-01",
+      "summary": "一份监管清单证实三星即将推出的健身追踪器将配备更大的电池。",
+      "url": "https://www.androidauthority.com/galaxy-fit-4-battery-capacity-3741946/",
       "tags": [
         "三星"
       ],
@@ -206,23 +206,11 @@
       "type": "news"
     },
     {
-      "title": "三星 Galaxy Tab S10 FE 降至 349.99 美元，含 S ...",
+      "title": "谷歌 为 Pixel Watch 3 及更高版本推出 Wear OS 7.1...",
       "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "三星 IP68 级 Galaxy Tab S10 FE 在亚马逊上降价 200 美元，这是近一年来的最低价格。",
-      "url": "https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Soundcore Space A40 降噪耳机在亚马逊上立减 35%",
-      "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "Anker 的 Soundcore Space A40 耳塞配备自适应 ANC 和 LDAC，在亚马逊上立减 28 美元，降至 5199 美元。",
-      "url": "https://www.androidauthority.com/soundcore-space-a40-deal-3741439/",
+      "date": "2026-12-01",
+      "summary": "此次更新为 Pixel Watch 4 和 5 带来了一些新功能。，用户体验进一步优化",
+      "url": "https://www.androidauthority.com/pixel-watch-wear-os-december-update-3741936/",
       "tags": [
         "安卓"
       ],
@@ -230,11 +218,23 @@
       "type": "news"
     },
     {
-      "title": "Android 用户购买 Moto Tag 2 四件套可节省 30 美元",
+      "title": "宜家最新的蓝牙音箱兼具艺术品的功能",
       "source": "Android Authority",
-      "date": "2026-11-30",
-      "summary": "摩托罗拉配备 UWB 的 Find Hub 追踪器四件装可享受 30 的折扣，与亚马逊上的最低价格相当。",
-      "url": "https://www.androidauthority.com/moto-tag-2-four-pack-deal-3741433/",
+      "date": "2026-12-01",
+      "summary": "宜家正在挑战音箱的外观。",
+      "url": "https://www.androidauthority.com/ikea-kulturell-bluetooth-speaker-3741884/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "T-Mobile 客户意外收到因数据泄露诉讼而获得的第二笔付款 108 美元...",
+      "source": "Android Authority",
+      "date": "2026-12-01",
+      "summary": "这笔钱是第一轮分配后结算基金中剩余的钱。",
+      "url": "https://www.androidauthority.com/t-mobile-data-breach-settlement-second-payout-3741921/",
       "tags": [
         "安卓"
       ],
