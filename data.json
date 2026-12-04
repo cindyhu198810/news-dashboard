@@ -1,144 +1,132 @@
 {
-  "updated": "2026-12-03 10:24",
+  "updated": "2026-12-04 17:11",
   "news": [
     {
-      "title": "vivo X500系列和Watch GT 2在印度开售",
+      "title": "高通正在开发一款用于手机和平板电脑的专用人工智能芯片，它即将上市",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "上周在印度首发的vivo X500系列智能手机和Watch GT 2现已通过vivo印度网站、Amazonin、Flipkart仅限X500系列和合作伙伴零售店在该国销售。vivo X500系列包括三款智能手机：vivo...",
-      "url": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php",
+      "date": "2026-12-04",
+      "summary": "高通的 Snapdragon 8 Elite Extreme Gen 6 芯片组于 9 月推出，已经非常重视设备上的人工智能。现在，该公司首席执行官 Cristiano Amon 透露，高通将在 3 月份的世界移动大会上...",
+      "url": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-x500-series-watch-gt-2-india-price-sale-date/-184x111/gsmarena_001.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/qualcomm-dedicated-ai-coprocessor/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "新传言称 20 周年纪念版 iPhone 不太可能采用完全无边框设计",
+      "title": "小米 18 似乎出现在 Geekbench 上，确认了其芯片组",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "长期以来一直有传言称，苹果计划在明年对其 20 周年纪念版 iPhone 进行重大重新设计，iPhone 20 Pro 机型预计将采用四边曲面显示屏和近乎无边框的外观。现在，韩国的一位消息人士援引当地公司的消息称，完全无...",
-      "url": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php",
+      "date": "2026-12-04",
+      "summary": "小米昨天透露了即将推出的小米 18 的设计和相机规格，并确认将于本月晚些时候在中国发布。今天，一款型号为 M261DB 的设备传闻为普通版小米 18出现在 Geekbench 上。目前已在 Geekbench 7 中进行...，带来多项升级",
+      "url": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-geekbench/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "vivo S70系列发布日期现已正式确定，新机正式登场",
+      "source": "GSMArena",
+      "date": "2026-12-04",
+      "summary": "继上月底开启盲目预购后，vivo 已确定 S70 系列在中国的上市日期。该公司还在其社交媒体渠道上分享了一段简短的预告视频，但对手机的设计保密。该公司在微博中证实，vivo S70系列将于12月14日在中国首发。据该帖子...",
+      "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-launch-date/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "iPhone 20 Pro 可能配备 3D 打印钛金属中框",
+      "source": "GSMArena",
+      "date": "2026-12-04",
+      "summary": "我们已经听说，继 iPhone 17 Pro 和 iPhone 18 Pro 改用铝材之后，苹果可能会在其 20 周年纪念版 iPhone 20 Pro 机型上重新使用钛金属。今天，微博上的消息人士称，2027 年交付的...",
+      "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
       "tags": [
         "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-20-pro-still-has-bezels/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-20-pro-titanium/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "谷歌 推出 Gemini 4 Live，提供更快的回复和实时翻译",
+      "title": "itel推出卡片大小功能手机Nano Pro，金属边框、Type-C充电",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "谷歌宣布推出 Gemini 4 Live 和 Gemini 4 Live Translate，它们建立在 Gemini 38 Live 和 Gemini 35 Live Translate 的基础上。该公司表示，新模型使...",
-      "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+      "date": "2026-12-04",
+      "summary": "在座的大多数人可能都知道 itel 作为一个智能手机品牌，但它也提供功能手机，该系列的最新成员是 Nano Pro。itel Nano Pro 是一款卡片大小的紧凑型功能手机，采用金属框架、纤薄设计，并配有带振动反馈的 ...",
+      "url": "https://www.gsmarena.com/itel_nano_pro_features_price_sale_date-news-75775.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/gemini-4-live/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/itel-nano-pro-official/-184x111/gsmarena_001.jpg",
       "type": "news"
     },
     {
-      "title": "更多 OnePlus Pad Go 2r 规格出现在 谷歌 Play Con...",
+      "title": "Meta 正在考虑将智能手机作为其 Muse 硬件计划的一部分",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "我们已经在 Google 支持的设备列表中看到了 OnePlus Pad Go 2r，它最近也出现在 Geekbench 数据库中，配备联发科 Helio G99 芯片组、6GB RAM 和 Android 17。今天，...",
-      "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
+      "date": "2026-12-04",
+      "summary": "Meta花了数年时间构建一个计算平台，以减少对苹果和谷歌的依赖，大力投资AR和VR，并推出了越来越受欢迎的智能眼镜。但它从未成功建立一个可以与大型智能手机制造商竞争的生态系统。今天，彭博社的 Mark Gurman 报道...",
+      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-pad-go-2r-google-play-console/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "vivo V80 FE 有望在印度推出新的峡谷红配色",
+      "title": "iQOO讲述iQOO 16s的设计故事",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "最近在菲律宾首发的vivo V80 FE预计也将很快在印度推出。新的泄密事件现已揭示了其预计的印度发布时间表。有趣的是，这款手机预计将以新的颜色选项抵达印度。据爆料称，vivo V80 FE 将于 12 月第三周登陆印度...，带来多项升级",
-      "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php",
+      "date": "2026-12-04",
+      "summary": "iQOO 将于下周在马来西亚和俄罗斯推出 iQOO 16s，随后在印度推出。 iQOO Malaysia 透露，iQOO 16s 将提供 Vector Grey 和 Shadow Black 两种颜色，而俄罗斯零售商则透...",
+      "url": "https://www.gsmarena.com/iqoo_16s_vector_grey_design_story-news-75771.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-v80-fe-india-launch-red-color-leak/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-vector-grey-design-story/-184x111/gsmarena_001.jpg",
       "type": "news"
     },
     {
-      "title": "Tecno 推出可切换镜头和两款更奢华的智能手机相机概念",
+      "title": "据报道小米18不会登陆印度",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "在 Tecno 名为 Future Lens 的年度成像计划中，该公司展示了三款新的移动相机概念。第一个可以说是最有趣的，我们可能会在未来的智能手机中看到它，它被称为单传感器全焦点架构。第二个是另一种增距镜，称为三折长焦...",
-      "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php",
+      "date": "2026-12-04",
+      "summary": "几个小时前，小米正式公布了即将推出的小米 18 的设计和相机规格，该手机将于本月晚些时候在中国发布。当然，它也会加入已经上市的小米 18 Pro 和小米 18 Pro Max 的行列。如果你对小米 18 感兴趣并且身在印...，带来多项升级",
+      "url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
       "tags": [
-        "安卓"
+        "小米"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/tecno-camera-concepts/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-not-in-india/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "京东方在苹果最终批准之前开始生产 OLED iPad Air 面板",
+      "title": "苹果 公布 2026 年 App Store 奖获奖者",
       "source": "GSMArena",
-      "date": "2026-12-03",
-      "summary": "目前的 11 英寸和 13 英寸 iPad Air 仍然使用 LCD 面板，尽管最新的 11 英寸和 13 英寸 iPad Pro 和 iPad mini 已经转向 OLED。正如我们上个月报道的那样，韩国行业消息人士称...",
-      "url": "https://www.gsmarena.com/boe_starts_making_oled_ipad_air_panels_before_apples_final_approval-news-75745.php",
+      "date": "2026-12-04",
+      "summary": "苹果公司早在 11 月中旬就宣布了今年 App Store 奖的决赛入围者，并表示获奖者将在未来几周内公布。现在，该公司已从世界各地 App Store 编辑选出的 45 款应用程序和游戏中选出了 17 款应用程序和游戏...",
+      "url": "https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php",
       "tags": [
         "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ipad-air-oled-boe-production/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-app-store-awards-winners/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "Pixel 11 Pro 的 HiLight 在 Android 17 Be...",
+      "title": "三星 Galaxy S27 系列欧洲售价泄露，核心配置曝光",
       "source": "GSMArena",
-      "date": "2026-12-02",
-      "summary": "Google 最新的 Pixel 11 Pro 手机配备了名为 HiLight 的后置 LED 通知灯。然而，在发布时，它的功能仅限于点亮最喜欢的联系人的来电和双子座的回复。现在，谷歌似乎正在通过附加功能来扩展该功能。据...，带来多项升级",
-      "url": "https://www.gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php",
+      "date": "2026-12-04",
+      "summary": "今天，新的泄露详细介绍了三星即将推出的 Galaxy S27 系列的传闻规格和希腊价格。据称，这些手机将于 2 月份发布，并于同月底上市销售，晚于最近有关 1 月份发布的一些传闻。这与今年 2 月底发布的 Galaxy ...，带来多项升级",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
       "tags": [
-        "安卓"
+        "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/pixel-11-pro-hilight-priority-notifications/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-family-prices-leak/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "Counterpoint：iPhone 和服务创下 9 月份季度收入记录",
-      "source": "GSMArena",
-      "date": "2026-12-02",
-      "summary": "据 Counterpoint Research 报道，苹果公司 7 月至 9 月的季度非常成功。硬件销售收入正在创下纪录，而服务部门的用户数量已超过 15 亿。iPhone 仍然是苹果的主要赚钱工具。手机收入同比增长 1...",
-      "url": "https://www.gsmarena.com/counterpoint_iphones_and_services_set_september_quarter_revenue_records-news-75741.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-q3-counterpoint-research/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "OpenAI 将其 Dots 代理扩展到全球 ChatGPT Plus 用户",
-      "source": "GSMArena",
-      "date": "2026-12-02",
-      "summary": "OpenAI 早在 9 月底就在 ChatGPT 中引入了 Dots，称它们为主动的个人助理，可以承担持续的责任。如今，该公司正在将其扩展到全球的 ChatGPT Plus 用户，从而在欧洲经济区、英国和瑞士的更多计划中...",
-      "url": "https://www.gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/openai-dots-chatgpt-plus-europe/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "我测试了 Snapdragon 8 Elite Gen 6 和 Extrem...",
+      "title": "三星 Galaxy A18 5G 可能会以 3 种熟悉的颜色亮相",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "当您购买配备非 Extreme Snapdragon 芯片的旗舰产品时会发生什么？",
-      "url": "https://www.androidauthority.com/snapdragon-8-elite-gen-6-vs-extreme-benchmarks-3737723/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "三星确定 CES 2027“First Look”活动的日期",
-      "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "人工智能电视已经成为人们关注的焦点。",
-      "url": "https://www.androidauthority.com/samsung-ces-2027-first-look-event-3742490/",
+      "date": "2026-12-04",
+      "summary": "这款廉价手机预计将于下个月推出。",
+      "url": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/",
       "tags": [
         "三星"
       ],
@@ -146,11 +134,11 @@
       "type": "news"
     },
     {
-      "title": "美国政府和人工智能公司刚刚对万物使用的安全系统敲响了警钟",
+      "title": "Chrome 的自动浏览功能即将进入更便宜的 AI Plus 层",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "人工智能是否破解了银行、基础设施和其他一切使用的加密系统？",
-      "url": "https://www.androidauthority.com/ai-crack-internet-encryption-security-government-3742468/",
+      "date": "2026-12-04",
+      "summary": "一些 Google AI Plus 订阅者将错过此次扩展。",
+      "url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/",
       "tags": [
         "安卓"
       ],
@@ -158,23 +146,11 @@
       "type": "news"
     },
     {
-      "title": "运营商锁定的 Galaxy A25 5G 型号现已在美国获得基于 Andro...",
+      "title": "Android 17 破坏了部分手机上的 Ray-Ban Meta 通话功能",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "Android 18 是承诺的下一个也是最后一个手机操作系统升级。",
-      "url": "https://www.androidauthority.com/samsung-galaxy-a25-5g-one-ui-9-us-carrier-rollout-3742472/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Pixel 11 获得了阻碍 GrapheneOS 支持的缺失安全功能",
-      "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "But theres still no firm release date",
-      "url": "https://www.androidauthority.com/grapheneos-pixel-11-december-update-3742435/",
+      "date": "2026-12-04",
+      "summary": "一家手机制造商已经安排了 12 月份的修复工作。",
+      "url": "https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/",
       "tags": [
         "安卓"
       ],
@@ -182,11 +158,11 @@
       "type": "news"
     },
     {
-      "title": "新报告称 2027 年你的下一款手机价格可能会上涨 30%",
+      "title": "首先是谷歌和美国政府，现在 GrapheneOS 也不再玩弄安全性",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "对于智能手机或个人电脑来说，2027 年看起来不太好。",
-      "url": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/",
+      "date": "2026-12-04",
+      "summary": "Android 17 和 Pixel 11 迎来了令人鼓舞的消息。",
+      "url": "https://www.androidauthority.com/grapheneos-security-3743010/",
       "tags": [
         "安卓"
       ],
@@ -194,11 +170,11 @@
       "type": "news"
     },
     {
-      "title": "Gemini Tasks 正在走向全球，但欧洲必须等待",
+      "title": "谷歌健康的手动休息控制并未被破坏，但谷歌正在研究空白的实时指标",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "您无需订阅 Google AI 即可使用任务功能。",
-      "url": "https://www.androidauthority.com/gemini-tasks-global-europe-3742440/",
+      "date": "2026-12-04",
+      "summary": "谷歌正在倾听，但没有做出改变的承诺。",
+      "url": "https://www.androidauthority.com/google-health-manual-workout-rest-live-metrics-3742995/",
       "tags": [
         "安卓"
       ],
@@ -206,11 +182,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌 Meet 将录音、文字记录和笔记提醒合并到一个徽章中",
+      "title": "Chrome 将从三月份开始对某些网站显示全页警告，原因如下",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "Google Meet 将录音、文字记录和笔记提醒合并到一个徽章中",
-      "url": "https://www.androidauthority.com/google-meet-single-capturing-badge-3742414/",
+      "date": "2026-12-04",
+      "summary": "网站运营商需要快速采取行动，以确保他们不会被 Chrome 屏蔽。",
+      "url": "https://www.androidauthority.com/google-chrome-block-websites-warning-march-2027-3742972/",
       "tags": [
         "安卓"
       ],
@@ -218,11 +194,23 @@
       "type": "news"
     },
     {
-      "title": "Telegram 推出新闻提要、独裁者 AI 和自动翻译消息",
+      "title": "Pixel 11 Pro XL 与 iPhone 18 Pro Max 相机...",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "Telegram 推出新闻提要、独裁者 AI 和自动翻译消息",
-      "url": "https://www.androidauthority.com/telegram-news-feed-dictator-ai-auto-translate-messages-3742419/",
+      "date": "2026-12-04",
+      "summary": "让我们看看哪些美国大品牌拥有今年最好的拍照手机。",
+      "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "谷歌 的新 Pillowfort 工具可让您使用 AI 构建 3D 游戏",
+      "source": "Android Authority",
+      "date": "2026-12-04",
+      "summary": "是时候最终将您的游戏创意变为现实了。",
+      "url": "https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/",
       "tags": [
         "安卓"
       ],
@@ -230,11 +218,23 @@
       "type": "news"
     },
     {
-      "title": "TECNO 的新相机概念在单个 200MP 传感器上旋转 3 个镜头",
+      "title": "GameNative 现在可以充分利用您的 Snapdragon 设备的 N...",
       "source": "Android Authority",
-      "date": "2026-12-03",
-      "summary": "TECNO还展示了更小的长焦增倍镜和新型360度相机。",
-      "url": "https://www.androidauthority.com/tecno-camera-concepts-future-lens-3741565/",
+      "date": "2026-12-04",
+      "summary": "您还可以加载 EA 和 Ubisoft 库并通过 Epic Store 启动 Rockstar Games。提示：GTA V！",
+      "url": "https://www.androidauthority.com/gamenative-anticheat-fsr-upscaling-3742912/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "基于 Android 17 的 LineageOS PC 端口添加了硬件视频...",
+      "source": "Android Authority",
+      "date": "2026-12-04",
+      "summary": "一些较旧的 MacBook 和 HP 笔记本电脑也得到了修复。",
+      "url": "https://www.androidauthority.com/lineageos-android-17-pc-port-new-features-3742966/",
       "tags": [
         "安卓"
       ],
