@@ -1,11 +1,107 @@
 {
-  "updated": "2026-12-05 17:20",
+  "updated": "2026-12-06 17:17",
   "news": [
     {
-      "title": "Meta 在欧洲推出 WhatsApp 第三方群聊",
+      "title": "三星 Galaxy A18 5G to 发布 in three famili...",
+      "source": "GSMArena",
+      "date": "2026-12-06",
+      "summary": "Samsung launched the Galaxy A18 4G back in September and just a few days ago a certification revealed the char...",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a18-5g-colors/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Instagram finally stops recommending A...",
+      "source": "GSMArena",
+      "date": "2026-12-06",
+      "summary": "Once again the leading news story this week is about Instagram But this time around its not just Instagram its...",
+      "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/week-49-in-review/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Deals: 三星 UK offers up to £350 cashbac...",
+      "source": "GSMArena",
+      "date": "2026-12-06",
+      "summary": "Here is something that might simplify your holiday shopping  Samsung UK is offering up to 350 cashback for sel...",
+      "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-4/-184x111/gsmarena_002.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Here's the ColorOS 17 December rollout...",
+      "source": "GSMArena",
+      "date": "2026-12-06",
+      "summary": "ColorOS 17 based on Android 17 has been rolling out to Oppo phones since late October and Realme and OnePlus p...",
+      "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/coloros-17-december-rollout-schedule/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "小米 Clip unboxing and 上手",
+      "source": "GSMArena",
+      "date": "2026-12-06",
+      "summary": "This is the Xiaomi Clip a premium entry into the clipon buds market which has been growing in popularity of la...",
+      "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-clips-hands-on/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Instagram is rolling out a recommendat...",
+      "source": "GSMArena",
+      "date": "2026-12-06",
+      "summary": "Instagram brought back its chronological Following feed in 2022 showing only posts from accounts you follow wi...",
+      "url": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/instagram-us-teens-no-algorithm/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Nikon releases Z70 APS-C camera with 4...",
       "source": "GSMArena",
       "date": "2026-12-05",
-      "summary": "去年 11 月，Meta 宣布为欧盟 EU 的 WhatsApp 用户提供第三方聊天功能，以遵守欧盟的数字市场法案 DMA 互操作性要求。这使得 WhatsApp 用户可以直接与 Balsio当时称为 BirdyChat...",
+      "summary": "Nikon has announced the Z70 the companys latest mirrorless hybrid camera that prioritizes high resolution stil...",
+      "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nikon-z70/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Deal: the 三星 Galaxy Z Fold8 is up to $...",
+      "source": "GSMArena",
+      "date": "2026-12-05",
+      "summary": "Amazons Black Friday week started with a solid 350 discount for the Samsung Galaxy Z Fold8 A few days later th...",
+      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-z-fold-8-dec-4/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "WhatsApp third-party group chats annou...",
+      "source": "GSMArena",
+      "date": "2026-12-05",
+      "summary": "Last November Meta announced a thirdparty chats feature for WhatsApp users in the European Union EU to comply ...",
       "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
       "tags": [
         "安卓"
@@ -14,10 +110,10 @@
       "type": "news"
     },
     {
-      "title": "圣诞节来得早：谷歌发布 Android 18 Beta 1，并且已经可用于 ...",
+      "title": "Christmas is early: 谷歌 announces Andro...",
       "source": "GSMArena",
       "date": "2026-12-05",
-      "summary": "谷歌出乎所有人意料地宣布发布 Android 18 Beta 1，内部代号为daifuku。谷歌表示，此版本开启了每两周一次的 Android 18 Beta 发布周期，与 Android 17 QPR3 Beta 计划...，带来多项升级",
+      "summary": "Google took everyone by surprise by announcing the release of Android 18 Beta 1 internally codenamed daifukuGo...",
       "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
       "tags": [
         "安卓"
@@ -26,106 +122,22 @@
       "type": "news"
     },
     {
-      "title": "Oppo Find X10 将于下周在英国推出新颜色",
-      "source": "GSMArena",
-      "date": "2026-12-05",
-      "summary": "Oppo Find X10 目前在英国有三种颜色：冰川蓝、雾灰色和夜光珊瑚色。 12月10日，Find X10将获得新颜色橄榄绿。Oppo 尚未透露 Find X10 橄榄绿的定价，但它的价格可能与其他配色相同：12GB...",
-      "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
+      "title": "I have a dozen Pixel 11 series cases, ...",
+      "source": "Android Authority",
+      "date": "2026-12-06",
+      "summary": "Bellroys leather cases are among the best Ive used and theyre ideal for the Pixel 11 series",
+      "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-find-x10-olive-green-uk-launch-date/-184x111/gsmarena_001.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "促销：Galaxy S26 Ultra 立减 460 英镑，三星英国提供 2...",
-      "source": "GSMArena",
-      "date": "2026-12-05",
-      "summary": "三星 Galaxy S26 Ultra 在英国亚马逊黑色星期五周开始时获得了很大的折扣512GB 型号可享受 490 英镑的折扣。不幸的是，库存很快就售空了。现在，Ultra 已重新进货，亚马逊和三星还提供更好的报价。三...",
-      "url": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-s26-ultra-dec-4/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "据称，华为的 Pura 旗舰手机配备双潜望式摄像头",
-      "source": "GSMArena",
-      "date": "2026-12-05",
-      "summary": "根据最近的传言，华为 Pura 90 Pro Max 的继任者将配备宽屏显示屏，类似于 Pura X View。 Pura 100 Pro Max 预计将于明年上半年首次亮相，现在有消息人士分享了有关其相机设置的一些细节...",
-      "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-pura-100-pro-max-camera-leak/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "三星 Galaxy S26 FE 与 Galaxy S26 Plus",
-      "source": "GSMArena",
-      "date": "2026-12-05",
-      "summary": "三星 Galaxy S26 FE 承诺以比 Galaxy S26 低得多的价格提供大部分旗舰 Galaxy 体验。这两款手机均配备 67 英寸 OLED 屏幕、三摄像头设置、4900mAh 电池和 45W 有线充电，以及...",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s26-fe-vs-galaxy-s26-plus/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "这就是 iPhone 18 生产不断推迟的原因",
-      "source": "GSMArena",
-      "date": "2026-12-04",
-      "summary": "早在11月下旬，微博就有消息称iPhone 18和iPhone 18e的量产时间已推迟至元旦前后。今天，这位消息人士表示，内存价格上涨以及苹果新任首席执行官约翰特努斯 John Ternus 的一些决定对标准模型的打击比...",
-      "url": "https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-18-delay-reasons/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "亚马逊的下一代 AI 芯片将使用三星和 SK Hynix HBM 内存",
-      "source": "GSMArena",
-      "date": "2026-12-04",
-      "summary": "三星自 2 月份起就开始向客户交付 HBM4，并于 5 月份开始提供速度更快、容量更大的 HBM4E 样品。现在，亚马逊半导体设计副总裁 Nafea Bshara 告诉韩国经济日报，该公司正在与三星和 SK 海力士进行谈...",
-      "url": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/amazon-samsung-sk-hynix-hbm-memory/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "优惠：Galaxy S26 FE 立减 240 英镑，三星英国提供 150 ...",
-      "source": "GSMArena",
-      "date": "2026-12-04",
-      "summary": "三星 Galaxy S26 FE 在三星英国的官方售价为 700 英镑，对于一款 FE 型号来说，这是一个相当大的数字尤其是与 S25 FE 相比，升级幅度不大的一款。最后，如果您正在寻找中档产品，我们找到了一个非常容易...",
-      "url": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-s26-fe-dec-4/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "五分之一的 iOS 应用现已针对 iPhone Duo 进行了优化",
-      "source": "GSMArena",
-      "date": "2026-12-04",
-      "summary": "苹果刚刚在其 iPhone Duo 应用优化推动方面达到了另一个里程碑。就在两周前，我们确认有 200000 个应用程序已准备好利用可折叠 iPhone 的显示屏，Apple 全球营销高级副总裁 Greg Joswiak...",
-      "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/400k-apps-iphone-duo-optimized/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "这是（字面上）我测试过的最酷的 Galaxy Z Fold 8 保护壳",
+      "title": "This is (literally) the coolest Galaxy...",
       "source": "Android Authority",
       "date": "2026-12-05",
-      "summary": "AULUMU 芳纶纤维外壳利用简单的热力学原理使 Fold 8 保持凉爽。",
+      "summary": "The AULUMU Aramid Fiber case uses simple thermodynamics to keep Fold 8 cooler",
       "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
       "tags": [
         "三星"
@@ -134,10 +146,10 @@
       "type": "news"
     },
     {
-      "title": "我在 safari 上测试了 vivo X500 Pro Max，它击败了我...",
+      "title": "I tested the vivo X500 Pro Max on safa...",
       "source": "Android Authority",
       "date": "2026-12-05",
-      "summary": "我希望我的索尼相机成为我狩猎摄影的首选。相反，vivo X500 Pro Max 拍摄了我最喜欢的照片。",
+      "summary": "I expected my Sony camera to be my goto for safari photography Instead the vivo X500 Pro Max captured my favor...",
       "url": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/",
       "tags": [
         "安卓"
@@ -146,10 +158,10 @@
       "type": "news"
     },
     {
-      "title": "我将多个 Gmail 帐户连接到 ChatGPT — 您也可以这样做",
+      "title": "I connected multiple Gmail accounts to...",
       "source": "Android Authority",
       "date": "2026-12-05",
-      "summary": "ChatGPT 让我可以在一个地方管理四个 Gmail 帐户，而 Gemini 仍然无法做到这一点。",
+      "summary": "ChatGPT lets me manage four Gmail accounts in one place something Gemini still cant do",
       "url": "https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/",
       "tags": [
         "安卓"
@@ -158,10 +170,10 @@
       "type": "news"
     },
     {
-      "title": "Android 18 的甜点代号是一种你可能从未尝试过的日本美食",
+      "title": "Android 18’s dessert codename is a Jap...",
       "source": "Android Authority",
       "date": "2026-12-05",
-      "summary": "按字母顺序排列的甜点传统在幕后依然存在。",
+      "summary": "The alphabetical dessert tradition lives on behind the scenes",
       "url": "https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/",
       "tags": [
         "安卓"
@@ -170,10 +182,10 @@
       "type": "news"
     },
     {
-      "title": "谷歌刚刚改变了 Android 18 的发布方式，这是完整的时间表，新机正式...",
+      "title": "谷歌 just changed how Android 18 will be...",
       "source": "Android Authority",
       "date": "2026-12-05",
-      "summary": "每两周一次 Beta 测试，2 月份进行平台稳定性测试，并于 2027 年第 2 季度发布稳定版。，带来多项升级",
+      "summary": "Biweekly Betas Platform Stability in February and a stable release in Q2 2027",
       "url": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
       "tags": [
         "安卓"
@@ -182,10 +194,10 @@
       "type": "news"
     },
     {
-      "title": "谷歌 AI Ultra 用户对使用限制削减 40% 表示不满",
+      "title": "谷歌 AI Ultra users cry foul over 40% cu...",
       "source": "Android Authority",
       "date": "2026-12-04",
-      "summary": "谷歌似乎已经悄悄降低了 AI Ultra 订阅者的 Gemini 使用限制。",
+      "summary": "Google appears to have quietly reduced Gemini usage limits for AI Ultra subscribers",
       "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
       "tags": [
         "安卓"
@@ -194,10 +206,10 @@
       "type": "news"
     },
     {
-      "title": "T-Mobile Pixel 用户将立即获得 11 月和 12 月更新",
+      "title": "T-Mobile Pixel users are getting their...",
       "source": "Android Authority",
       "date": "2026-12-04",
-      "summary": "TMobile Pixel 用户将立即获得 11 月和 12 月更新，用户体验进一步优化",
+      "summary": "TMobile Pixel users are getting their November and December updates at once",
       "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
       "tags": [
         "安卓"
@@ -206,10 +218,10 @@
       "type": "news"
     },
     {
-      "title": "Android 18 Beta 1 在 Pixel 手机上出人意料地提前亮相...",
+      "title": "Android 18 Beta 1 makes a surprise ear...",
       "source": "Android Authority",
       "date": "2026-12-04",
-      "summary": "谁打赌这个会在年底前出现？",
+      "summary": "Who bet on this one showing up before the end of the year",
       "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
       "tags": [
         "安卓"
@@ -218,23 +230,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌浏览器的三点菜单改造已经到来，但最好的改变仍然缺失",
+      "title": "谷歌 Chrome’s three-dot menu revamp is h...",
       "source": "Android Authority",
       "date": "2026-12-04",
-      "summary": "不是粉丝？您仍然可以切换回来，至少现在是这样。",
+      "summary": "Not a fan You can still switch back at least for now",
       "url": "https://www.androidauthority.com/google-chrome-three-dot-menu-redesign-rollout-3743099/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "官方 YouTube 应用开始在 Android Auto 上推出",
-      "source": "Android Authority",
-      "date": "2026-12-04",
-      "summary": "至少目前缺少背景音频功能。",
-      "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
       "tags": [
         "安卓"
       ],
