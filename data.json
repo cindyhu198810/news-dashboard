@@ -1,242 +1,242 @@
 {
-  "updated": "2026-12-09 23:33",
+  "updated": "2026-12-11 01:43",
   "news": [
     {
-      "title": "Spotify 为其 Audiobooks+ 订阅者带来无限量的有声读物收听",
+      "title": "Meta 的 Muse AI 代理很快就能为你发送 WhatsApp 消息",
       "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "Spotify 在 10 月份宣布，将在 2026 年底之前将其有声读物扩展到 180 多个市场，但收听时间一直受到限制。符合条件的 Premium 订户每月可收听 15 小时的有声读物，而 Audiobooks 附加服...",
-      "url": "https://www.gsmarena.com/spotify_brings_unlimited_audiobook_listening_to_its_audiobooks_subscribers-news-75838.php",
+      "date": "2026-12-11",
+      "summary": "Meta 的 Muse AI 代理已经在 WhatsApp 中可用一段时间了，您可以像与任何其他联系人一样与它聊天。但根据 X 上的消息人士今天在 WhatsApp for Android 2264874 未发布的代码中...，带来多项升级",
+      "url": "https://www.gsmarena.com/metas_muse_ai_agent_will_soon_be_able_to_send_whatsapp_messages_for_you-news-75852.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/spotify-audiobooks-unlimited-listening-catalog/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/muse-whatsapp-integration/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "Galaxy Z Fold9、Fold9 Ultra 和 Flip9 相机细...",
+      "title": "Galaxy S27 会恢复 128GB 存储吗？冰宇宙说不",
       "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "今天，X 上的爆料者发布了一条新谣言，声称透露了三星即将推出的 2027 年可折叠手机 Galaxy Z Fold9、Galaxy Z Fold9 Ultra 和 Galaxy Z Flip9 的相机系统。如果您希望与 ...，带来多项升级",
-      "url": "https://www.gsmarena.com/leak_details_the_cameras_of_the_galaxy_z_fold9_fold9_ultra_and_flip9-news-75836.php",
+      "date": "2026-12-10",
+      "summary": "三星 Galaxy S27 系列产品可能距离发布还有几周时间，但有关即将推出的手机的泄密事件仍在不断浮出水面。最新消息带来了有关基本 Galaxy S27 存储配置的一些消息。著名爆料者 Roland Quandt 在 ...，带来多项升级",
+      "url": "https://www.gsmarena.com/galaxy_s27_may_bring_back_a_128gb_storage_option-news-75846.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-z-fold9-fold9-ultra-flip9-cameras/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-128gb-base-leak/-184x111/gsmarena_00.jpg",
       "type": "news"
     },
     {
-      "title": "iPhone Air 3 可能不存在",
+      "title": "T-Mobile 恢复了 T-Mix 套餐的早期升级，但有一个问题",
       "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "苹果正常产品线中的第四款机型在过去几年中一直存在问题。该公司尝试推出迷你设备，但销量不佳。然后，它又回到了另一个极端，推出了 Plus，但销量仍然令人失望。去年，该公司尝试仅最小化一个轴，而不是整个手机，iPhone A...",
-      "url": "https://www.gsmarena.com/iphone_air_3_might_not_exist-news-75833.php",
+      "date": "2026-12-10",
+      "summary": "当 TMobile 于 10 月份推出 TMix 套餐时，最大的想法就是选择，每个套餐TMix Saver 除外都附带许多精选，您可以将其用于购买流媒体服务等福利或为新手机融资。不过，新产品系列不再包括一种无需先还清剩余...",
+      "url": "https://www.gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/t-mobile-t-mix-upgrade-plans/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "据传 iPhone 20 Pro 和 Pro Max 各有两个版本",
+      "source": "GSMArena",
+      "date": "2026-12-10",
+      "summary": "早在去年 11 月，Ice Universe 就声称苹果正在为明年开发四款 iPhone 机型，其中两款采用平面玻璃盖板，另外两款采用传闻已久的四曲面设计，不过他没有透露哪些型号将采用哪种玻璃盖板。今天，一份新报告增加了...",
+      "url": "https://www.gsmarena.com/iphone_20_pro_and_pro_max_each_rumored_to_come_in_two_versions-news-75850.php",
       "tags": [
         "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-3-may-not-exist/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-20-pro-iphone-20-pro-max-two-versions/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "GTA VI 通过 Xbox 云游戏登陆三星智能电视",
+      "title": "华为Watch Air上手体验",
       "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "三星宣布其系列中的部分智能电视型号将能够玩侠盗猎车手 VI。此功能通过 Xbox 云游戏服务实现，可通过这些电视上 Samsung Gaming Hub 内的 Xbox 应用程序使用。为了玩游戏，用户需要订阅 Xbox ...",
-      "url": "https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-smart-tv-gta6/-184x111/gsmarena_0000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "这是您对即将推出的 Infinix Note 70 Pro 的第一印象",
-      "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "有关 Infinix Note 60 Pro 继任者的详细信息于 10 月份首次在网上出现，当时所谓的 Note 70 Pro 出现在 EEC 数据库和 Geekbench 上。现在，新的泄漏让我们通过一组据称的渲染图首...",
-      "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php",
+      "date": "2026-12-10",
+      "summary": "这是华为今天早些时候在全球推出的华为Watch Air。这是该公司广受欢迎的 Watch Fit 系列的翻版，但更注重设计和精致。Watch Air 硅胶表带售价为 380 英镑430 欧元米兰表带为 420 英镑480...",
+      "url": "https://www.gsmarena.com/huawei_watch_air_handson-news-75863.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/infinix-note-70-pro-leaked-renders/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-air/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "2026 年第三季度全球个人音频设备市场下滑，但耳机销量激增",
+      "title": "三星智能眼镜再次在美国和韩国上市",
       "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "Omdia最新市场数据显示，2026年第三季度全球个人音频设备市场同比萎缩35，但并非所有细分市场都表现不佳。事实上，入门级真无线立体声 TWS 耳塞正在抵消其他细分市场的强劲增长。例如，无线耳机出货量增长了171，表明...",
-      "url": "https://www.gsmarena.com/global_personal_audio_device_market_falls_in_q3_2026_yearoveryear_but_demand_for_headphones_surges-news-75835.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/omdia-headphones-market/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "三星 Galaxy S26 防御版宣布面向武装部队",
-      "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "三星宣布推出 Galaxy S26 防御版，该版是与欧洲国防部协商后为欧洲武装部队设计的。三星 Galaxy S26 防御版基于 Galaxy S26 企业版，采用坚固耐用的设计。它还包括附加功能和适用于欧洲武装部队的欧...",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php",
+      "date": "2026-12-10",
+      "summary": "三星智能眼镜现已在韩国发售，并在美国接受预订。 Android XR 智能眼镜最初于 7 月发布，但三星无法满足需求该眼镜于 11 月 12 日首次接受预订，并于 15 日售罄。现在它们又有货了。在美国，您可以查看 Ge...，带来多项升级",
+      "url": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_available_in_the_us_and_korea_again-news-75847.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s26-defence-edition-official/-184x111/gsmarena_001.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-intelligent-eyewear-pre-order-again/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "有关苹果即将推出的机器人 HomeView 的更多细节已经浮出水面",
+      "title": "小米手表6发布 1200mAh电池 小米AI眼镜也发布，新机正式登场",
       "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "苹果公司于 10 月份推出了 HomeView，据报道，由于该公司的人工智能软件问题，该产品被推迟了两年。现在，一向可靠的马克古尔曼 Mark Gurman 重申，该公司正在开发带有机械臂的新版本。之前已经讨论过这个问题...",
-      "url": "https://www.gsmarena.com/more_details_about_apples_upcoming_robotic_homeview_have_emerged_today-news-75826.php",
+      "date": "2026-12-10",
+      "summary": "今天，小米推出了小米 18，但这并不是该公司要展示的全部它还推出了下一代 Wear OS 智能手表，其电池容量高达 1200mAh。此外，小米还推出了新款人工智能智能眼镜。小米手表6前一款型号的 930mAh 电池已经令...",
+      "url": "https://www.gsmarena.com/xiaomi_watch_6_unveiled_with_1200mah_battery_xiaomi_ai_glasses_also_launch-news-75861.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-watch-6-and-smart-glasses-announcement/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "华为在全球推出轻薄Watch Air",
+      "source": "GSMArena",
+      "date": "2026-12-10",
+      "summary": "华为于 11 月底在中国推出了 Watch Air，现在已与 Pura X Max 智能手机一起正式进入国际市场。顾名思义，Watch Air 的主要出名之处在于其 69 毫米的薄钛金属表壳尽管根据细则，该数字方便地排除...",
+      "url": "https://www.gsmarena.com/huawei_launches_the_thin_and_light_watch_air_internationally-news-75832.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-air-global/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "小米 18 正式发布，配备 7,250 mAh 电池、与 18 Pro 相同...",
+      "source": "GSMArena",
+      "date": "2026-12-10",
+      "summary": "对于大多数 Android 制造商来说，普通的非 Pro手机通常会配备精简的芯片组和摄像头，但全新的小米 18 却并非如此。虽然它没有Pro徽章或后屏幕，但它配备了与 18 Pro 相同的摄像头和芯片组，同时还拥有稍大的...",
+      "url": "https://www.gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-ofic/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "全球vivo X500 Ultra再获一项认证",
+      "source": "GSMArena",
+      "date": "2026-12-10",
+      "summary": "vivo已确认将于明年3月或4月在中国推出X500 Ultra。目前尚未确认在全球范围内推出。不过，该手机已出现在 GSMA 的 IMEI 数据库中，并且现已获得欧亚经济委员会 EEC 认证，使其距离国际发布更近了一步。...，带来多项升级",
+      "url": "https://www.gsmarena.com/global_vivo_x500_ultra_eec_certification-news-75851.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-x500-ultra-eec-certification/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "现在您有机会让 Claude Duet 为您工作，无需再等待",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "Duet 取消了 Pro、Max、Ultra 和 Team 用户的候补名单。",
+      "url": "https://www.androidauthority.com/claude-duet-waitlist-3745442/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "谷歌的人工智能检测工具变得更加智能，可以向您显示图片的来源",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "Google 的 AI 检测工具现在还可以检查 C2PA 元数据。",
+      "url": "https://www.androidauthority.com/google-synthid-detector-c2pa-update-3745435/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "您的 Fitbit Air 正在追踪另外 12 种运动，包括橄榄球、英式足球...",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "游泳运动员还可以进行心率跟踪，您的日常健身统计数据应该更加准确。",
+      "url": "https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "YouTube 推出专门的图书中心，其中包括免费有声读物",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "为BookTube开启了新的篇章。",
+      "url": "https://www.androidauthority.com/youtube-books-hub-3745387/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "谷歌 新的和改进的转录模型正在向 YouTube、Chrome 和 Gemi...",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "新型号具有更好的口音识别能力并支持近 100 种语言。",
+      "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "ChatGPT 从用户的乱码消息中发现了小中风的迹象",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "医生后来证实他确实经历了短暂性脑缺血发作。",
+      "url": "https://www.androidauthority.com/chatgpt-stroke-3745395/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "谷歌 添加了在云端硬盘中查看本机 HTML 以及在协作平台中进行编辑的功能",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "您的 HTML 文件在云端硬盘和 Google 协作平台中查看和编辑变得更加容易。",
+      "url": "https://www.androidauthority.com/google-drive-html-viewing-and-editing-3745382/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "200 美元以下的最佳科技礼品优惠",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "以下是我们定期更新的精选 200 美元以下最佳小工具优惠，适合您假期清单上的每个人。，用户体验进一步优化",
+      "url": "https://www.androidauthority.com/tech-gift-deals-under-200-3745318/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "第一眼：谷歌 手机应用中的紧凑型电话卡和 Nano Banana Remix",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "以下是 Nano Banana Remix for Calling Cards 在 Google Phone 和新的紧凑型选项中如何工作的早期预览。",
+      "url": "https://www.androidauthority.com/calling-card-nano-banana-remix-3745325/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Gemini 增加了对新连接应用程序的支持，并将很快集成 苹果 Health",
+      "source": "Android Authority",
+      "date": "2026-12-10",
+      "summary": "Gemini 的互联应用程序生态系统持续发展。",
+      "url": "https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/",
       "tags": [
         "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-robotic-arm-homeview-more-details/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "OnePlus Pad Go 2r 发布，配备 12.6 英寸 90Hz 显...",
-      "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "OnePlus Pad Go 2r 现已正式成为该品牌的最新平板电脑产品。它押注于坚实的配方，配备 126 英寸大屏幕、11000 mAh 电池以及基于 Android 17 的 ColorOS 17 软件。Pad Go...",
-      "url": "https://www.gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-pad-go-2r-ofic/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Lava Bold N4 5G 和 Bold N4 Pro 正式上市",
-      "source": "GSMArena",
-      "date": "2026-12-09",
-      "summary": "Lava 在印度推出了两款新的廉价智能手机：Bold N4 5G 和 Bold N4 Pro 的 4G 版本。这些手机配备 Unisoc 芯片组和高达 7000mAh 的电池。Lava Bold N4 5G 配备 675...",
-      "url": "https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/lava-bold-n4-5g-pro-ofic/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "GrapheneOS 发布了所有四款 Pixel 11 型号的实验版本，新机...",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "不久前，开发人员正在考虑完全跳过这一代。",
-      "url": "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "WhatsApp 正在努力让用户最多提前 27 天安排状态更新",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "WhatsApp 正在努力让用户最多提前 27 天安排状态更新，用户体验进一步优化",
-      "url": "https://www.androidauthority.com/whatsapp-status-scheduling-3744816/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Siri 的挫败感挥之不去，Gemini 在苹果 2026 年下载量排行榜上...",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "Gemini 与其他三款 Google 应用一起跻身前 10 名。",
-      "url": "https://www.androidauthority.com/gemini-top-free-iphone-apps-3744784/",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "谷歌 TV 揭示了 2026 年我们播放次数最多的电影、节目和音乐",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "2026 年精选合集将在 Google TV 主页上推出。",
-      "url": "https://www.androidauthority.com/google-tv-best-of-2026-3744790/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "谷歌 通过新修复更新 Nest Wifi Pro、谷歌 Home Sound...",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "即使 Nest Protect 2025 年退役后，Google 仍会持续更新并修复该问题。，用户体验进一步优化",
-      "url": "https://www.androidauthority.com/nest-protect-fix-3744772/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "谷歌 Home 更新提供了节能估算、摄像头可靠性改进等",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "Nest Thermostat 拥有者有很多值得期待的事情。",
-      "url": "https://www.androidauthority.com/google-home-december-update-energy-savings-camera-fixes-3744765/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "三星新款 P7 Wanderer SSD 像 MagSafe 钱包一样粘在您...",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "三星通过磁性 P7 Wanderer 解决了移动电影制作者的存储难题。",
-      "url": "https://www.androidauthority.com/samsung-p7-wanderer-ssd-3744746/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Spotify 音乐视频下载的运作方式如下",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "Spotify 的 Android 应用程序即将完成这项离线友好功能的工作。",
-      "url": "https://www.androidauthority.com/spotify-music-video-downloads-3744723/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Spotify 正在研究播放列表统计数据，用于跟踪收听时间、独特听众和保存情...",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "公共和共享播放列表似乎都符合资格。",
-      "url": "https://www.androidauthority.com/spotify-playlist-stats-feature-3744719/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Microsoft Outlook 目前不允许用户发送电子邮件（更新：已修复...",
-      "source": "Android Authority",
-      "date": "2026-12-09",
-      "summary": "Microsoft Outlook 今天遇到问题。",
-      "url": "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/",
-      "tags": [
-        "安卓"
       ],
       "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
