@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-12 01:42",
+  "updated": "2026-12-13 00:18",
   "news": [
+    {
+      "title": "Android Auto 的全新设计以有限测试版形式推出",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "早在今年 5 月，谷歌就展示了 Android Auto 的 UI 重大改革的预告片，由一些 Cielo 命名尽管我们不能肯定这个名字会正式保留。好吧，热心的用户现在可以在技术上测试相当新的用户体验，如果他们愿意并满足某...",
+      "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/news-android-auto-ui-open-beta/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy S26 降至 705 美元",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "黑色星期五促销开始时，三星 Galaxy S26 12256GB 的售价为 850 美元。后来网络星期一的价格降至 800 美元，但我们可以做得更好。Vanilla S26 目前在沃尔玛的售价为 705 美元。不过，这仅...",
+      "url": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-11/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "摩托罗拉的下一代耳机有内置摄像头，这是它们的样子",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "早在 2025 年 4 月，摩托罗拉就推出了首款开放式耳塞 Moto Buds Loop。现在，其后继产品的图片已经浮出水面，据报道，这款耳机的每个耳塞中都内置了一个摄像头。摩托罗拉尚未命名这款新耳机，但它们最终可能被称...",
+      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "华为MatePad Air Z上手",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "华为昨天举行了Widen the Wow产品发布会，我们看到其多款设备继在中国推出后走向全球。其中包括 MatePad Air Z一款轻质 12 英寸平板电脑，基本 8128GB 配置的起价为 599 欧元。这个价格包括...，带来多项升级",
+      "url": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-matepad-air-z-hands-on/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "优惠：Pixel 11 Pro 和 Pixel 11 Pro XL 最高 2...",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "如果您购买 Pixel 11 Pro 或 11 Pro XL，亚马逊英国将免费赠送 Pixel Watch 5。这是手表的 WiFi 版本，但您可以在 41 毫米和 45 毫米版本之间进行选择  这些版本通常分别售价 3...",
+      "url": "https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-uk-11/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "随着高通和联发科芯片价格上涨，三星可能会更多地使用 Exynos",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "不断上涨的内存价格已经推高了智能手机的制造成本，现在移动芯片组的价格也在攀升。据 Counterpoint Research 称，高通和联发科的最新旗舰芯片组价格比前代产品贵了 20 以上。据报道，这使得三星自产的 Ex...",
+      "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-exynos-more-appealing/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "视频中摩托罗拉 Signature 27 被拆解，以下是它的可修复性",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "摩托罗拉 Signature 27 已经上市几周了，YouTube 频道 PBKreviews 是时候通过视频将其拆解，展示其内部结构以及维修的简易性。剧透警告：这款手机的可修复性得分为 65 分满分 10 分。在维修的...",
+      "url": "https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-signature-27-teardown/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "vivo S70旗舰版的主要规格在发布前已确定，新机正式登场",
+      "source": "GSMArena",
+      "date": "2026-12-12",
+      "summary": "vivo S70和S70旗舰版将于12月14日在中国首发。在发布之前，vivo透露了该系列的设计和颜色选择，现在还分享了旗舰版的一些关键规格。在微博上，vivo 确认 S70 旗舰版将搭载 Snapdragon 8s G...，带来多项升级",
+      "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-specs/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
     {
       "title": "谷歌 Fitbit Air 新增 12 种运动模式并改进追踪功能",
       "source": "GSMArena",
@@ -26,99 +122,39 @@
       "type": "news"
     },
     {
-      "title": "Ultrahuman 在与 Oura 就智能戒指专利展开的法律斗争中取得重大...",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "美国专利商标局 USPTO 驳回了智能戒指制造商 Oura 对 Ultra human 提出的全部十项专利主张。美国国际贸易委员会引用这十项索赔中的五项来发布超人环形空气的进口禁令。该专利本身尚未失效，进口禁令目前仍然有...，带来多项升级",
-      "url": "https://www.gsmarena.com/ultrahuman_scores_major_victory_in_its_legal_fight_with_oura_over_smart_ring_patents-news-75859.php",
+      "title": "我测试了 YouTube 的移动数据使用情况，其中一项设置比其他任何设置都更...",
+      "source": "Android Authority",
+      "date": "2026-12-12",
+      "summary": "如果 YouTube 设置正确，您的旅行数据包可以延伸很远。",
+      "url": "https://www.androidauthority.com/youtube-mobile-data-usage-3745189/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ultrahuman-oura-ring-patent-dispute-uspto-decision/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "Chrome 中的 Gemini 现在可以与您一起培养技能并自动使用它们",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "早在四月份，谷歌就在 Chrome 中的 Gemini 中推出了技能和可重复使用的指令，帮助 Gemini 处理你重复的任务。从那时起，人们已经创建了数百万个这样的东西，例如比较产品和总结研究。今天，该公司推出了三项更新...，用户体验进一步优化",
-      "url": "https://www.gsmarena.com/gemini_in_chrome_can_now_build_skills_with_you_and_use_them_automatically-news-75866.php",
+      "title": "我测试了三款最好的旗舰手机电池，我会选择 Pixel 11 Pro XL",
+      "source": "Android Authority",
+      "date": "2026-12-12",
+      "summary": "iPhone 18 Pro Max 拥有最大的电池，但它能比最新的 Pixel 和 Galaxy 更耐用吗？",
+      "url": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/gemini-in-chrome-improved-skills/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "OnePlus Turbo 7 设计揭晓，Turbo 7 Pro 芯片组得到...",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "OnePlus预计将于本月晚些时候在中国推出Turbo 7系列。该公司最近公布了 Turbo 7 Pro 的设计和颜色选项，现在还分享了标准 Turbo 7 的首个官方外观。Turbo 7 采用扁平框架和方形后置摄像头模...",
-      "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
+      "title": "谷歌将关闭Nest应用：1月25日之前做好这3件事",
+      "source": "Android Authority",
+      "date": "2026-12-12",
+      "summary": "安全备份数据后，让 Google 处理最终的设备传输不会有什么坏处。",
+      "url": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-design/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新的 iPhone Duo 广告来了，供应正好赶上假期",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "Apple iPhone Duo 是苹果首款可折叠产品，自 10 月份开放预订以来一直一票难求。出货量预估迅速下滑至 1 月份，苹果公司首席执行官在 11 月初表示，在可预见的未来，短缺现象仍将持续。当月晚些时候，美国的...",
-      "url": "https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-duo-new-ad/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新泄露的信息补充了华为 Pura 100 Pro 和 Pro Max 的相机...",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "华为早在四月份就推出了 Pura 90 Pro 和 Pura 90 Pro Max，最近有关其继任者的传言不断增多。上周，据说 Pura 100 Pro Max 配备了两个潜望式长焦摄像头，其中一个是 50MP 单元，光...",
-      "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-pura-100-series-cameras/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "WhatsApp 允许部分 Android 测试版用户以原始质量共享媒体，无...",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "目前，WhatsApp 用户可以以标准质量或高清质量分享照片和视频，发送时会压缩文件。然而，Android 上的一些测试版用户现在可以选择以原始质量共享不压缩的媒体。WABetaInfo 在 Android 版 What...",
-      "url": "https://www.gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-original-quality-media-upload-android-beta-users/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "使用我们的特别折扣代码，您可以享受 UltraHuman Ring Air ...",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "智能戒指制造商 Ultra human 希望通过年终促销来高调结束 2026 年。官方网站上有促销活动，但我们的特殊代码可以让您获得更好的折扣。您可以访问 ultra humancom 并使用代码 GSMBFS。如果您在...",
-      "url": "https://www.gsmarena.com/you_can_get_up_to_46_off_the_ultrahuman_ring_air_with_our_special_discount_code-news-75872.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ultrahuman-ring-air-end-of-year-promo/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "iPhone Duo 耐用性测试突破 100 万次大关",
-      "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "大约七周以来，CNET 一直在直播一项耐用性测试，其中一台定制机器反复折叠和展开 iPhone Duo。这款可折叠产品现已突破 100 万倍的里程碑。iPhone Duo 的推出并非没有问题，据报道有少数设备出现了显示屏...",
-      "url": "https://www.gsmarena.com/iphone_duo_crosses_the_1_millionfold_mark_in_durability_test-news-75868.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-duo-1-million-folds/-184x111/gsmarena_00.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
@@ -199,42 +235,6 @@
       "date": "2026-12-11",
       "summary": "新款 Kindle Paperwhite 首次优惠 30 美元，Kindle Colorsoft 和 Kindle 32GB 也有促销。",
       "url": "https://www.androidauthority.com/kindle-paperwhite-colorsoft-deals-3745795/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "WhatsApp 准备执行有争议的新 SIM 卡要求",
-      "source": "Android Authority",
-      "date": "2026-12-11",
-      "summary": "印度用户一直在为新的SIM 绑定规则的实施做好准备。",
-      "url": "https://www.androidauthority.com/whatsapp-sim-binding-3745690/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "YouTube TV 禁止 4K Plus 订阅者观看 4K 广播，NBA ...",
-      "source": "Android Authority",
-      "date": "2026-12-11",
-      "summary": "YouTube TV 正在防御那些想要以 4K 格式观看 NBA 比赛的 4K Plus 订阅者。",
-      "url": "https://www.androidauthority.com/youtube-tv-locking-nba-4k-content-3745762/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "现在，在 Android 手机上运行 iOS 就像侧载 APK 一样简单",
-      "source": "Android Authority",
-      "date": "2026-12-11",
-      "summary": "iDroid 让您只需几分钟即可在 Android 上设置 iOS 27。",
-      "url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
       "tags": [
         "安卓"
       ],
