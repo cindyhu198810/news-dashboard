@@ -1,124 +1,148 @@
 {
-  "updated": "2026-12-13 00:18",
+  "updated": "2026-12-13 23:56",
   "news": [
     {
-      "title": "Android Auto 的全新设计以有限测试版形式推出",
+      "title": "iPhone 21 Pro 和 Pro Max 可能配备 Galaxy S2...",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "早在今年 5 月，谷歌就展示了 Android Auto 的 UI 重大改革的预告片，由一些 Cielo 命名尽管我们不能肯定这个名字会正式保留。好吧，热心的用户现在可以在技术上测试相当新的用户体验，如果他们愿意并满足某...",
-      "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
+      "date": "2026-12-13",
+      "summary": "据报道，苹果将于 2028 年秋季推出的 iPhone 21 Pro 和 iPhone 21 Pro Max 将配备与 Galaxy S26 Ultra 类似的隐私显示屏。今天，冰宇宙在微博上分享了两张假想的图片，展示了...",
+      "url": "https://www.gsmarena.com/iphone_21_pro_and_pro_max_could_get_a_galaxy_s26_ultrastyle_privacy_display-news-75888.php",
       "tags": [
-        "安卓"
+        "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/news-android-auto-ui-open-beta/-184x111/gsmarena_001.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-21-pro-privacy-display-rumor/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "三星 Galaxy S26 降至 705 美元",
+      "title": "小米 18、iQOO 16s 正式发布，三星动态岛第 50 周回顾，新机正式...",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "黑色星期五促销开始时，三星 Galaxy S26 12256GB 的售价为 850 美元。后来网络星期一的价格降至 800 美元，但我们可以做得更好。Vanilla S26 目前在沃尔玛的售价为 705 美元。不过，这仅...",
-      "url": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
+      "date": "2026-12-13",
+      "summary": "好吧，2026 年即将结束，让我们回顾一下第 50 周！首先我们先来看看三星自己的动态岛：前置摄像头周围的动画、可操作的气泡。 Ice Universe 的视频中展示了 OneUI 95 的实时通知和动画尚未完成。目前尚...",
+      "url": "https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-11/-184x111/gsmarena_001.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/week-50-in-review/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "摩托罗拉的下一代耳机有内置摄像头，这是它们的样子",
+      "title": "华为启动EMUI 16 beta程序测试",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "早在 2025 年 4 月，摩托罗拉就推出了首款开放式耳塞 Moto Buds Loop。现在，其后继产品的图片已经浮出水面，据报道，这款耳机的每个耳塞中都内置了一个摄像头。摩托罗拉尚未命名这款新耳机，但它们最终可能被称...",
-      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
+      "date": "2026-12-13",
+      "summary": "华为的中国智能手机不久前已迁移到HarmonyOS，但全球设备仍在运行EMUI，而EMUI又基于旧的开源Android版本。该公司花了近两年时间才推出了重大操作系统升级，现在正在为符合条件的设备推出 EMUI 16 be...",
+      "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "华为MatePad Air Z上手",
+      "title": "据报道，三星正在为 Galaxy Buds4 和 Buds4 Pro 准备睡...",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "华为昨天举行了Widen the Wow产品发布会，我们看到其多款设备继在中国推出后走向全球。其中包括 MatePad Air Z一款轻质 12 英寸平板电脑，基本 8128GB 配置的起价为 599 欧元。这个价格包括...，带来多项升级",
-      "url": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-matepad-air-z-hands-on/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "优惠：Pixel 11 Pro 和 Pixel 11 Pro XL 最高 2...",
-      "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "如果您购买 Pixel 11 Pro 或 11 Pro XL，亚马逊英国将免费赠送 Pixel Watch 5。这是手表的 WiFi 版本，但您可以在 41 毫米和 45 毫米版本之间进行选择  这些版本通常分别售价 3...",
-      "url": "https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-uk-11/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "随着高通和联发科芯片价格上涨，三星可能会更多地使用 Exynos",
-      "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "不断上涨的内存价格已经推高了智能手机的制造成本，现在移动芯片组的价格也在攀升。据 Counterpoint Research 称，高通和联发科的最新旗舰芯片组价格比前代产品贵了 20 以上。据报道，这使得三星自产的 Ex...",
-      "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+      "date": "2026-12-13",
+      "summary": "三星的 Galaxy Buds On 是其首款夹式耳塞，具有在您入睡后自动暂停媒体的功能。今天，有迹象表明它也即将登陆 Galaxy Buds4 和 Galaxy Buds4 Pro。Buds4 系列的新版本 Buds ...",
+      "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-exynos-more-appealing/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-buds4-sleep/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "视频中摩托罗拉 Signature 27 被拆解，以下是它的可修复性",
+      "title": "华为 Pura X Max 相机样本：漫步伊斯坦布尔",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "摩托罗拉 Signature 27 已经上市几周了，YouTube 频道 PBKreviews 是时候通过视频将其拆解，展示其内部结构以及维修的简易性。剧透警告：这款手机的可修复性得分为 65 分满分 10 分。在维修的...",
-      "url": "https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php",
+      "date": "2026-12-13",
+      "summary": "本周早些时候，我们在伊斯坦布尔参加了华为 Pura X Max 的全球发布会。这款手机在中国推出已经有一段时间了，但现在才进军海外。我们有机会花了几周的时间使用该设备，我们的全面审查已经完成。尽管如此，在旅行中携带手机与...，带来多项升级",
+      "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-signature-27-teardown/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-pura-x-max-istanbul/-184x111/gsmarena_003.jpg",
       "type": "news"
     },
     {
-      "title": "vivo S70旗舰版的主要规格在发布前已确定，新机正式登场",
+      "title": "每周投票：你觉得小米18怎么样？你想要它还是小米18 Pro？",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "vivo S70和S70旗舰版将于12月14日在中国首发。在发布之前，vivo透露了该系列的设计和颜色选择，现在还分享了旗舰版的一些关键规格。在微博上，vivo 确认 S70 旗舰版将搭载 Snapdragon 8s G...，带来多项升级",
-      "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
+      "date": "2026-12-13",
+      "summary": "我们对小米 18 Pro 和 18 Pro Max 进行了两项民意调查。第一个是在 Pro 系列在中国发布后，更大的手机赢得了胜利。第二次民意调查是在全球定价公布后进行的，尺寸更小、更便宜的 18 Pro 获胜。但它获胜...，带来多项升级",
+      "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "优惠：Pixel 11 手机可享受折扣并免费赠送手表或耳机，Poco X8 ...",
+      "source": "GSMArena",
+      "date": "2026-12-13",
+      "summary": "本周，我们关注的不仅仅是折扣其中一些优惠还包括 TWS 耳机甚至智能手表等免费赠品。Google Pixel 11 Pro XL 12256GB 基本型号的起价为 1050 英镑。请注意，今年只有 512GB 及以上型号...",
+      "url": "https://www.gsmarena.com/deals_pixel_11_phones_pair_discounts_with_a_free_watch_or_buds_poco_x8_pro_and_pro_max_also_on_sale-news-75879.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-specs/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-uk-11/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "谷歌 Fitbit Air 新增 12 种运动模式并改进追踪功能",
+      "title": "年度手机投票结果：这是您最喜欢的 2026 年旗舰、可折叠和紧凑型手机",
       "source": "GSMArena",
-      "date": "2026-12-12",
-      "summary": "谷歌的无屏健身追踪器 Fitbit Air 推出了多种新的运动模式，并通过最新的软件更新改进了活动追踪。此次更新增加了 12 种新的运动模式，包括羽毛球、篮球、棒球、拳击、板球、山地自行车、板球、匹克球和足球等。据谷歌称...，用户体验进一步优化",
-      "url": "https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php",
+      "date": "2026-12-13",
+      "summary": "您投票选出了 2026 年最佳手机，结果已出炉。此次民意调查总共收集了 7832 票。三个类别中的两个类别旗舰型、可折叠型和紧凑型出现了冷门，两款机型在第一轮后人气飙升。话不多说，让我们一起颁发奖项。读者选择：2026 ...",
+      "url": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/google-fitbit-air-update/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-fan-favorite-phones-of-the-year/-184x111/gsmarena_001.jpg",
       "type": "news"
     },
     {
-      "title": "三星Galaxy Z Fold9系列将拥有更薄的设计和更大的电池",
+      "title": "以下是 三星 One UI 9.5 的 WhatsApp 语音通话录音功能的...",
       "source": "GSMArena",
-      "date": "2026-12-11",
-      "summary": "多份报告表明，明年的 Galaxy Z Fold9 和 Galaxy Z Fold9 Ultra 将配备与其前身相同的摄像头。虽然这令人失望，但 Fold9 系列将在两个方面进行改进：电池和厚度。据爆料者 Lanzuk ...",
-      "url": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+      "date": "2026-12-13",
+      "summary": "上个月，我们了解到 One UI 95 可以允许三星智能手机用户在 WhatsApp 和 Telegram 等第三方 VoIP 应用程序中录制语音通话。三星已经为 Galaxy S26 系列推出了两个 One UI 95...",
+      "url": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-z-fold9-series-bigger-battery-tipped/-184x111/gsmarena_001.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-one-ui-9-5-whatsapp-call-recording/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "使用我们的特别折扣代码，Ultra human Ring Pro 可享受 2...",
+      "source": "GSMArena",
+      "date": "2026-12-13",
+      "summary": "昨天，我们告诉您 UltraHuman Ring Air 的大幅折扣  现在我们也为新的 UltraHuman Ring Pro 提供类似的优惠分享。您可以从 ultra humancom 购买戒指并使用代码 GSMPR...",
+      "url": "https://www.gsmarena.com/the_ultrahuman_ring_pro_is_22_off_with_our_special_discount_code-news-75873.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ultrahuman-ring-pro-end-of-year-promo/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "我测试了iPhone 18 Pro Max的60W充电，谷歌的Pixel看起...",
+      "source": "Android Authority",
+      "date": "2026-12-13",
+      "summary": "iPhone 18 Pro Max vs Galaxy S26 Ultra vs Pixel 11 Pro XL：哪个充电速度最快？",
+      "url": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "测试：Spotify 实际使用了多少数据，以及 3 种削减数据的方法",
+      "source": "Android Authority",
+      "date": "2026-12-13",
+      "summary": "这主要取决于流媒体质量。",
+      "url": "https://www.androidauthority.com/save-data-on-spotify-3744029/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
@@ -211,30 +235,6 @@
       "date": "2026-12-11",
       "summary": "此更新将流媒体硬件完全重置为出厂设置，删除应用程序和数据。，用户体验进一步优化",
       "url": "https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "关于今天面向测试版用户的 Android Auto 重新设计，您需要了解的一...",
-      "source": "Android Authority",
-      "date": "2026-12-11",
-      "summary": "谷歌今天对 Android Auto 的重新设计进行了详细分析，测试版用户受到了影响。",
-      "url": "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "3 款引人注目的 Kindle 优惠刚刚发布，其中包括新款 Paperwhi...",
-      "source": "Android Authority",
-      "date": "2026-12-11",
-      "summary": "新款 Kindle Paperwhite 首次优惠 30 美元，Kindle Colorsoft 和 Kindle 32GB 也有促销。",
-      "url": "https://www.androidauthority.com/kindle-paperwhite-colorsoft-deals-3745795/",
       "tags": [
         "安卓"
       ],
