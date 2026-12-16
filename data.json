@@ -1,132 +1,132 @@
 {
-  "updated": "2026-12-15 05:23",
+  "updated": "2026-12-16 03:49",
   "news": [
     {
-      "title": "vivo S70、S70旗舰版首发 8000mAh电池",
+      "title": "认证显示小米18T即将登陆印度",
+      "source": "GSMArena",
+      "date": "2026-12-16",
+      "summary": "小米 17T 自 5 月份以来就已上市，其继任者现在距离在印度推出又近了一步。型号为27022PT99I的小米手机已获得BIS认证，末尾的I指向该设备的印度版本。BIS 清单本身并未命名这款手机，但之前与即将推出的小米 ...",
+      "url": "https://www.gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18t-bis-certified/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "HomePod mini 2 终于获得新的 Siri AI",
       "source": "GSMArena",
       "date": "2026-12-15",
-      "summary": "正如承诺的那样，vivo在中国推出了最新的S70系列，包括vivo S70基础版和vivo S70旗舰版。这两款智能手机均配备 659 英寸显示屏和 8000mAh 电池。vivo S70 搭载联发科技天玑 8450 芯...",
-      "url": "https://www.gsmarena.com/vivo_s70_and_s70_flagship_edition_debut_with_8000mah_batteries-news-75911.php",
+      "summary": "Apple 最新的软件更新将 Siri AI 引入了 HomePod mini 2，并添加了 10 月份推出扬声器时宣布的对话功能。助手现在可以处理更自然的交流，回答常识问题，检索个人信息并响应涉及音乐、播客和智能家居控...，用户体验进一步优化",
+      "url": "https://www.gsmarena.com/homepod_mini_2_finally_gets_new_siri_ai-news-75923.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-ofic/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/homepod-2-siri-ai/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "华为Pura X Max销量突破133万台",
+      "title": "摩托罗拉 Signature 27 评测，真实体验如何？",
       "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "华为今年早些时候推出了 Pura X Max，这款宽屏可折叠手机于 5 月在中国上市。今天，追踪华为可折叠手机销量的博主RD Observation分享的销售数据显示，目前华为可折叠手机的销量已超过133万台。Inlin...",
-      "url": "https://www.gsmarena.com/huawei_pura_x_max_sales_reportedly_pass_133_million_units-news-75907.php",
+      "date": "2026-12-15",
+      "summary": "摩托罗拉 Signature 27 评测",
+      "url": "https://www.gsmarena.com/motorola_signature_27-review-3017.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-pura-x-max-sales/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/reviews/26/motorola-signature-27/-347x151/gsmarena_002.jpg",
       "type": "news"
     },
     {
-      "title": "iOS 27.3 发布，支持 iPhone Duo 面部解锁和新的健康应用，...",
+      "title": "iPhone 20 Pro 可能会采用钛金属相机平台，仅内部使用陶瓷",
       "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "Apple 今天发布了 iOS 273、iPadOS 273 和 macOS 273，以及 watchOS 273、tvOS 273、visionOS 273 以及 HomePod 和 Apple HomeView 的更...，带来多项升级",
-      "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
+      "date": "2026-12-15",
+      "summary": "早在 11 月底，爆料者 Fix Focus Digital 就暗示苹果将提供特殊陶瓷版本的 iPhone 20 Pro，但没有透露陶瓷将用于手机的哪个部分。今天，该爆料者又回到微博，更新了该材料。据他介绍，20周年特别...，用户体验进一步优化",
+      "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_titanium_camera_plateau_with_ceramic_used_only_on_the_inside-news-75921.php",
       "tags": [
         "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ios-27-3/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-20-pro-titanium-camera-island/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "新认证显示荣耀Magic9 Lite将与Lite+一起推出",
+      "title": "三星可能会暂停其付费 Galaxy AI Premium 计划",
       "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "荣耀预计很快就会推出 Magic9 Lite，因为该设备早在 11 月底就已经出现在意大利的一家零售商网站上。但显然它不会是该系列中唯一的 Lite 手机。 Magic9 Lite 也将加入其中，该产品在发布前已获得 G...，带来多项升级",
-      "url": "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-magic9-lite-certified/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "优惠：索尼无线耳机（耳罩式和 TWS）在美国亚马逊有售",
-      "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "美国亚马逊开展了大规模的促销活动，涵盖大多数索尼耳机。我们将跳过有线耳机，因为现在几乎没有手机有 35 毫米插头，我们将直接选择无线选项。索尼 WH1000XM6 是该公司最受欢迎的耳机之一  它们具有一流的主动降噪 A...",
-      "url": "https://www.gsmarena.com/deals_sony_wireless_headphones_overear_and_tws_are_on_sale_at_amazon_us-news-75901.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/sony-wh-1000x-deals-amazon-us/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "据报道三星将 HBM​​4E 量产时间推迟至 3 月",
-      "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "三星于 2 月份开始发货 HBM4 内存，成为第一家这样做的公司，并于 5 月份开始发货其后继产品 HBM4E 的样品。今天，来自韩国的一份报告表明，该公司也将在 2027 年 3 月成为第一家量产 HBM4E 的内存制...",
-      "url": "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php",
+      "date": "2026-12-15",
+      "summary": "三星长期以来一直暗示，某些 Galaxy AI 功能最终需要付费，早在 11 月份，一份详细的泄密文件就列出了其付费 Galaxy AI Premium 级别的计划。现在看来，该公司可能正在重新考虑。Telegram 上...",
+      "url": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-hbm4e/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-ai-premium-paid-plan-news/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "摩托罗拉 Razr 27 获得新认证",
+      "title": "郭明池：OpenAI 首款硬件设备推迟到第二季度",
       "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "摩托罗拉不会停止在其即将推出的手机名称中添加27。继已经宣布的 Signature 27 之后，该公司将推出 Razr 27，这一点已得到 TDRA 在阿联酋的认证证实。如下所示，证书上非常清楚地拼写了名称。所以这应该是...",
-      "url": "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php",
+      "date": "2026-12-15",
+      "summary": "早在二月份，我们就获得了 OpenAI 配备摄像头的智能扬声器的第一组详细信息。该报告指出，它将是 ChatGPT 制造商的首批硬件设备之一，与人工智能笔和耳塞一起，我们现在有了一些额外的细节。业内人士郭明錤认为，Ope...",
+      "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/kuo-openai-speaker-delayed-q2/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "这就是三星的可卷曲/可滑动显示屏手机的名称",
+      "title": "传苹果将于 3 月底开始量产 iPhone 18、18e 和 Air 2",
       "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "很长一段时间以来，一直有传言称三星正在开发一款具有可滚动或可滑动显示屏的设备。现在，我们可能已经知道它的名字了。三星已在其祖国韩国提交了 Z Flex 商标注册申请。显然，三星的可折叠产品系列的名称中带有Z，因此这将成为...",
-      "url": "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php",
+      "date": "2026-12-15",
+      "summary": "苹果 2027 年的首要任务是用普通版和价格实惠的e机型来充实 iPhone 18 系列，并推出新款 Air。这三款新车型预计将于春季推出。据中国经济日报报道，试生产即将开始，预计3月底开始量产。据报道，iPhone 1...",
+      "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Infinix Note 70 Pro关键规格泄露，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-15",
+      "summary": "上周，我们通过一组泄露的实时图像首次看到了 Infinix Note 70 Pro。现在，同一消息来源分享了即将推出的手机的关键规格。根据泄露的信息，Infinix Note 70 Pro 将搭载尚未发布的 Snapdr...，带来多项升级",
+      "url": "https://www.gsmarena.com/infinix_note_70_pro_key_specifications_leak-news-75917.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/infinix-note-70-pro-specs-leak/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "iPhone Duo 现已可在店内立即提货",
+      "source": "GSMArena",
+      "date": "2026-12-15",
+      "summary": "苹果已经解决了 iPhone Duo 的供货问题网购可在几个工作日内送达取决于地区，并将在假期前到达。如果您赶时间，今天就可以从当地的 Apple Store 商店购买一台。我们检查了多个国家地区的一个主要城市，虽然可用...",
+      "url": "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-duo-available-for-in-store-pickup/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy Tab Active 6 上市",
+      "source": "GSMArena",
+      "date": "2026-12-15",
+      "summary": "三星坚固耐用的 Active 系列设备即将迎来新成员 Tab Active 6。这款即将推出的设备将接替 2024 年的 Tab Active 5，被发现在韩国安全数据库的列表中。SafetyKorea 数据库中的三星 ...",
+      "url": "https://www.gsmarena.com/samsung_galaxy_tab_active_6_emerges_in_listing_-news-75914.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-z-flex-trademark-registration/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-tab-active-6-listing/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "配备 1.2 公里激光测距仪的 Ulefone Armor 35 Pro 起...",
-      "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "新款 Ulefone Armor 35 Pro 内置激光测距仪，可测量 1200 m 外约 4000 英尺物体的距离。该手机具有坚固的 IP69K 等级构造、11000mAh 的大电池、内置露营灯和双 HiFi 扬声器。...",
-      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_with_a_12km_laser_rangefinder_goes_on_sale_from_42999-news-75834.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ulefone-armor-35-pro-sponsored/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "古尔曼：苹果将以新款入门级 iPhone、基础版 iPad 以及更新的 Ma...",
-      "source": "GSMArena",
-      "date": "2026-12-14",
-      "summary": "彭博社 Mark Gurman 的最新 PowerOn 时事通讯详细介绍了苹果在 2027 年第一季度的预期。根据该文章，苹果将首先推出 iPhone 18 和 18e，随后推出新的基本 iPad 型号以及更新的 Mac...，用户体验进一步优化",
-      "url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-q1-2027-device-lineup/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "ChatGPT 的全新 Skydive 模式可以在您说话时控制您的 Mac",
+      "title": "Android Canary 2612 工厂镜像开始出现在 谷歌 的服务器上...",
       "source": "Android Authority",
       "date": "2026-12-15",
-      "summary": "它也比 ChatGPT 计算机使用快很多。",
-      "url": "https://www.androidauthority.com/openai-skydive-computer-use-3746433/",
+      "summary": "尽管 Android 18 Beta 1 放弃了对 Pixel 6a 的支持，但 Canary 2612 似乎仍然为这款手机提供了构建。",
+      "url": "https://www.androidauthority.com/android-canary-2612-3746938/",
       "tags": [
         "安卓"
       ],
@@ -134,23 +134,23 @@
       "type": "news"
     },
     {
-      "title": "NVIDIA 期待已久的 Shield TV 继任者随 Android 16...",
+      "title": "看看这些泄露的人像视频滤镜将在 One UI 9.5 中登陆 Galaxy ...",
       "source": "Android Authority",
       "date": "2026-12-15",
-      "summary": "七年后，新款 NVIDIA Shield TV 终于看起来很接近了。",
-      "url": "https://www.androidauthority.com/nvidia-shield-2-youtube-code-android-16-3746432/",
+      "summary": "三星还在为肖像视频开发电影般的 24fps 选项。",
+      "url": "https://www.androidauthority.com/one-ui-protrait-video-cinematic-filters-3746929/",
       "tags": [
-        "安卓"
+        "三星"
       ],
       "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "这是您对 谷歌 Messages 中新收件箱类别的初步了解",
+      "title": "Gemini 的免提短信功能对于某些 Android 用户来说是不可用的",
       "source": "Android Authority",
       "date": "2026-12-15",
-      "summary": "Google Messages 可以为您的重要消息提供一些喘息的空间。",
-      "url": "https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/",
+      "summary": "双子座理解了这个请求，但卡在了最后一步。",
+      "url": "https://www.androidauthority.com/gemini-voice-commands-texting-bug-3746901/",
       "tags": [
         "安卓"
       ],
@@ -158,11 +158,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌照片正在将其最好的移动功能之一带到网络上",
+      "title": "谷歌 Fi 表示超级网络现已广泛适用于符合条件的 Pixel 手机",
       "source": "Android Authority",
       "date": "2026-12-15",
-      "summary": "照片堆栈现已在网络上提供，以实现更好的图书馆管理。",
-      "url": "https://www.androidauthority.com/google-photos-stacks-web-version-3746420/",
+      "summary": "将自动为支持的设备进行配置，无需摆弄设置。",
+      "url": "https://www.androidauthority.com/google-fi-super-network-access-3746887/",
       "tags": [
         "安卓"
       ],
@@ -170,23 +170,11 @@
       "type": "news"
     },
     {
-      "title": "摩托罗拉 Razr Flex 2027 在泄露的照片中与 iPhone Du...",
+      "title": "Spotify 通过新的 30 小时附加服务扩大了 Audiobook Pl...",
       "source": "Android Authority",
       "date": "2026-12-15",
-      "summary": "在这些泄露的图片中，摩托罗拉的宽屏可折叠手机与 iPhone Duo 相比显得非常紧凑。",
-      "url": "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "新的 FCC 规则将改变亚马逊和其他零售商明年列出无线设备的方式",
-      "source": "Android Authority",
-      "date": "2026-12-14",
-      "summary": "这些变化可能会使未经授权的小工具更难进入您的在线购物车。",
-      "url": "https://www.androidauthority.com/marketplaces-fcc-id-rules-for-gadgets-3746376/",
+      "summary": "Spotify Premium 用户现在可以解锁长达 45 小时的有声读物时间。",
+      "url": "https://www.androidauthority.com/spotify-30-hour-audiobook-plus-add-on-3746908/",
       "tags": [
         "安卓"
       ],
@@ -194,11 +182,11 @@
       "type": "news"
     },
     {
-      "title": "Claude 现在可以为您的 Android 主屏幕制作小部件",
+      "title": "Gemini 桌面使 Mac 上的后台自动化免费，并在 Windows 上添...",
       "source": "Android Authority",
-      "date": "2026-12-14",
-      "summary": "没有 Gemini 的创建我的小部件吗？您现在可以让 Claude 为您制作小部件。",
-      "url": "https://www.androidauthority.com/claude-widget-generator-3746353/",
+      "date": "2026-12-15",
+      "summary": "Gemini 桌面使 Mac 上的后台自动化免费，并在 Windows 上添加了新的快捷方式",
+      "url": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
       "tags": [
         "安卓"
       ],
@@ -206,11 +194,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌 日历现在可让您临时切换时区",
+      "title": "NVIDIA 的 Shield 2 刚刚泄露。更换旧的 Shield TV ...",
       "source": "Android Authority",
-      "date": "2026-12-14",
-      "summary": "查看其他人的日程安排，而不会弄乱您的通知。",
-      "url": "https://www.androidauthority.com/google-calendar-temporary-time-zone-switching-3746329/",
+      "date": "2026-12-15",
+      "summary": "4GB RAM 是一个开始。盾2还应该有什么？",
+      "url": "https://www.androidauthority.com/new-nvidia-shield-tv-features-open-thread-3746885/",
       "tags": [
         "安卓"
       ],
@@ -218,11 +206,11 @@
       "type": "news"
     },
     {
-      "title": "谷歌消息很快就会自动升级人们发送给你的低分辨率照片",
+      "title": "YouTube 通过新的动态视频横幅为频道增添趣味",
       "source": "Android Authority",
-      "date": "2026-12-14",
-      "summary": "遗憾的是，可能不支持土豆品质的彩信图片。",
-      "url": "https://www.androidauthority.com/google-messages-upscaling-3746313/",
+      "date": "2026-12-15",
+      "summary": "YouTube 只是让频道看起来更有趣一些。",
+      "url": "https://www.androidauthority.com/youtube-rolls-out-video-banners-3746872/",
       "tags": [
         "安卓"
       ],
@@ -230,11 +218,23 @@
       "type": "news"
     },
     {
-      "title": "这是您第一次了解 谷歌 Messages 中的安全检查",
+      "title": "IMEI 数据库中的三星 Galaxy Z Fold 9、Fold 9 Ul...",
       "source": "Android Authority",
-      "date": "2026-12-14",
-      "summary": "错过签到，您的联系人就会获取您的位置。",
-      "url": "https://www.androidauthority.com/google-messages-safety-check-first-look-3746316/",
+      "date": "2026-12-15",
+      "summary": "Galaxy Z Flip 9 可能最终不会被砍掉。",
+      "url": "https://www.androidauthority.com/galaxy-z-flip-9-fold-9-imei-database-3746834/",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "谷歌将 Gemini 功能引入 Android 手机，并将 Wear OS ...",
+      "source": "Android Authority",
+      "date": "2026-12-15",
+      "summary": "告别 Wear OS 磁贴，迎接 Wear OS 小部件。",
+      "url": "https://www.androidauthority.com/gemini-feature-tour-and-wear-os-tile-rename-3746840/",
       "tags": [
         "安卓"
       ],
