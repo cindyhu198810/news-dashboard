@@ -1,8 +1,92 @@
 {
-  "updated": "2026-12-19 14:24",
+  "updated": "2026-12-20 14:41",
   "news": [
     {
-      "title": "摩托罗拉 Razr Flex 27 的全新实时图像为我们提供了迄今为止最好的...",
+      "title": "优惠：小米 18 Pro 和 Pro Max、Oppo Find X10 打...",
+      "source": "GSMArena",
+      "date": "2026-12-20",
+      "summary": "本周，我们挑选了一系列旗舰产品有些是今年年初的，有些是最近才到货的但我们也有一些更便宜的型号。小米 18 Pro Max 价格昂贵，但如果 Ultra 被取消的传言属实的话，它最终可能会成为 2026 年最好的小米拍照手...",
+      "url": "https://www.gsmarena.com/deals_xiaomi_18_pro_and_pro_max_oppo_find_x10_discounted_galaxy_phones_get_cashback_deals-news-75972.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-uk-18/-184x111/gsmarena_uk1.jpg",
+      "type": "news"
+    },
+    {
+      "title": "每周民意调查结果：小米 18 可能比其 Pro 兄弟更受欢迎",
+      "source": "GSMArena",
+      "date": "2026-12-20",
+      "summary": "虽然小米 18 Pro Max 击败了较小的 Pro，赢得了第一个投票，但小米 18 Pro 赢得了第二个投票。欧洲的高定价发挥了重要作用。然而，这只是两者之间的事情。现在我们可能面临另一个情节转折。上周，我们向您询问了...",
+      "url": "https://www.gsmarena.com/weekly_poll_results_the_xiaomi_18_might_prove_more_popular_than_its_pro_sibling-news-75952.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-xiaomi-18/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "小米红米Note 18系列全面曝光，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-20",
+      "summary": "距离 12 月 22 日在中国正式发布的前几天，小米红米 Note 18 系列刚刚全面曝光。我们在互联网上散布了有关这三款手机红米 Note 18、Note 18 Pro 和 Note 18 Pro Max的一些花絮，但...，带来多项升级",
+      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/redmi-note-18-pro-max-3c-certification/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "特惠：苹果 AirPods Max 2 立减 27%",
+      "source": "GSMArena",
+      "date": "2026-12-20",
+      "summary": "Apple AirPods Max 2 是市场上最昂贵的耳机之一，对于许多人来说，它们物有所值。如果您犹豫不决，亚马逊提供的 150 美元折扣可能会有所帮助。建造质量非常出色，但它是有代价的我们的意思是字面意义上的和象征...",
+      "url": "https://www.gsmarena.com/deal_the_apple_airpods_max_2_are_27_off-news-75980.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-18/-184x111/gsmarena_us2.jpg",
+      "type": "news"
+    },
+    {
+      "title": "谷歌 Pixel 11a 惊艳亮相澳大利亚一家电子商店",
+      "source": "GSMArena",
+      "date": "2026-12-19",
+      "summary": "一位 Reddit 用户走进澳大利亚大型电子零售商之一的 JB HiFi，在商店各处的交互式手机对比屏幕上发现了即将推出的 Google Pixel 11a。这张照片似乎与我们从之前的泄露中看到的照片相匹配，相机环略微凸...",
+      "url": "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/pixel-11a-australian-store/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "促销：三星 Galaxy S26 Ultra 再次跌破 1000 美元",
+      "source": "GSMArena",
+      "date": "2026-12-19",
+      "summary": "三星 Galaxy S26 Ultra 12256GB 型号售价为 1300 美元，12512GB 升级版售价为 1500 美元。然而，组件价格迫使三星将价格分别提高至 1400 美元和 1600 美元。据传言，即将推出...",
+      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-us-samsung-galaxy-s26-ultra/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "红米 Turbo 6 Max 毕竟可能不叫这个名字",
+      "source": "GSMArena",
+      "date": "2026-12-19",
+      "summary": "即将于 1 月份推出的 Redmi Turbo 5 Max 的继任者目前已经有大量细节被泄露，但现在可能出现了一些变化。根据微博数码闲聊站的最新帖子显示，这款手机实际上可能最终被称为Redmi Turbo 6 Pro M...",
+      "url": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-max-name/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "摩托罗拉 Razr Flex 27 的全新实时图像让我们对它有了最好的了解，...",
       "source": "GSMArena",
       "date": "2026-12-19",
       "summary": "摩托罗拉 Razr Flex 27 将于 1 月 6 日亮相，泄露的图片和渲染图已经揭示了其设计。今天，我们来看看一位微博用户分享的一组新的实时图像，让我们对这款智能手机有最好的了解。这些图像证实了之前的设计泄漏和颜色选...",
@@ -17,7 +101,7 @@
       "title": "谷歌推出 Gemini Helium，这是一种更快、更便宜的型号，适用于繁重...",
       "source": "GSMArena",
       "date": "2026-12-19",
-      "summary": "谷歌推出了 Gemini Helium，这是一种专为速度、效率和大批量任务而构建的新型人工智能模型。它对 Gemini Hydrogen 进行了改进，具有更低的延迟和成本，同时在编码、推理和代理基准方面匹配或击败了它。在...",
+      "summary": "谷歌推出了 Gemini Helium，这是一种专为速度、效率和大批量任务而构建的新型人工智能模型。它对 Gemini Hydrogen 进行了改进，具有更低的延迟和成本，同时在编码、推理和代理基准方面匹配或击败它。在默...",
       "url": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php",
       "tags": [
         "安卓"
@@ -38,87 +122,27 @@
       "type": "news"
     },
     {
-      "title": "红米 Note 18 Pro Max电池容量正式确定",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "Redmi Note 18系列将于12月22日在中国发布，在此之前该品牌已经透露该系列中将有Pro Max型号。现在，Redmi还确认，我们总共将获得三款新手机，其中包括Redmi Note 18 Pro Max。说到这...，带来多项升级",
-      "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
-      "tags": [
-        "小米"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-18-pro-max-battery/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "荣耀确认即将推出的平板电脑 X10 Note 的关键细节",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "日前，荣耀平板X10 Note在中国开启预购，商店清单确认了75英寸显示屏。今天，荣耀在微博上确认了有关即将推出的设备的更多信息，将其描述为一款小平板电脑，但更像是一款大手机。Tablet X10 Note 配备 75 ...",
-      "url": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php",
+      "title": "谷歌 搜索可以使用 AI 编辑你的照片 - 以下是使用方法",
+      "source": "Android Authority",
+      "date": "2026-12-20",
+      "summary": "Nano Banana 3 更擅长重新想象照片而不是编辑照片。",
+      "url": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-x10-note-teaser/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "三星 Galaxy S27 跳过最新存储和内存芯片标准",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "三星作为存储芯片制造商，一直是最早在其旗舰产品中实施最新存储和内存标准的公司之一，但这一次，即将推出的 Galaxy S27 系列很可能仍将采用 LPDDR5X 和 UFS 4x 标准。最初的传言称，只有 Galaxy ...",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_to_skip_the_latest_storage_and_memory_chip_standards-news-75982.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-series-no-memory-upgrade/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "iPhone Air 2、18 和 18e 模型详细介绍了其设计变化",
-      "source": "GSMArena",
-      "date": "2026-12-18",
-      "summary": "苹果预计将在 2027 年推出三款新 iPhone 机型。我们期待 iPhone Air 2 以及 iPhone 18 和 18e。虽然我们已经有很多谣言，但 YouTuber Max Tech Vadim Yuryev...",
-      "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-18-18e-case-molds/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Anthropic 在法学硕士收入方面进一步领先",
-      "source": "GSMArena",
-      "date": "2026-12-18",
-      "summary": "人工智能竞赛通常通过有多少人使用聊天机器人来衡量，但收入却讲述了不同的故事。 Counterpoint Research 的 2026 年第三季度7 月至 9 月最新数据显示，Anthropic 在后者方面远远领先于 O...",
-      "url": "https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php",
+      "title": "Auracast 解释：如何从 Android 手机广播蓝牙音频",
+      "source": "Android Authority",
+      "date": "2026-12-20",
+      "summary": "从使用案例和兼容设备到支持的位置，以下是您需要了解的有关 Auracast 的所有信息。",
+      "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/llm-share-q3/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Moto Razr Flex 与 iPhone Duo 并排拍照，vivo ...",
-      "source": "GSMArena",
-      "date": "2026-12-18",
-      "summary": "距离大二七赛还有一周我们走吧！摩托罗拉证实，其即将推出的宽屏可折叠手机据传名为 Razr Flex 27将于 1 月 6 日在 CES 2027 上首次亮相。泄露的上手图片显示，这款手机与苹果的 iPhone Duo 并...",
-      "url": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/week-51/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新传言称 iQOO 即将加入宽屏热潮",
-      "source": "GSMArena",
-      "date": "2026-12-18",
-      "summary": "由于大量供应链泄密，苹果 iPhone Duo 在发布前几个月就开启了宽屏趋势。虽然我们看到一些公司急于推出自己的宽屏折叠手机，但事情并没有就此停止。中国的最新趋势是宽屏直板手机。华为从 Pura X View 开始，现...，带来多项升级",
-      "url": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-wide-phone-rumor/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
@@ -146,7 +170,7 @@
       "type": "news"
     },
     {
-      "title": "OnePlus 16R 可能是世界其他地区与中国 OnePlus Turbo...",
+      "title": "OnePlus 16R 可能是世界其他地区与中国的 OnePlus Turb...",
       "source": "Android Authority",
       "date": "2026-12-18",
       "summary": "当然，世界其他地区，不包括北美和欧洲。",
@@ -211,30 +235,6 @@
       "date": "2026-12-18",
       "summary": "谷歌可以根据系统应用程序提供的服务对它们进行分组。",
       "url": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "ChatGPT 的新语音模型可以同时看、听、和你说话",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "ChatGPT 还获得了 15 种跨多种语言的新语音。",
-      "url": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "谷歌推出 Gemini Helium，这是替代氢的更快、更高效的模型",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "与氢相比，Gemini 氦气成本更低，性能更好。",
-      "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
       "tags": [
         "安卓"
       ],
