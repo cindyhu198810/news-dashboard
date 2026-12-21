@@ -1,132 +1,180 @@
 {
-  "updated": "2026-12-20 14:41",
+  "updated": "2026-12-21 18:00",
   "news": [
     {
-      "title": "优惠：小米 18 Pro 和 Pro Max、Oppo Find X10 打...",
+      "title": "新款 Moto G 登陆 Geekbench，配备令人惊讶的芯片组",
       "source": "GSMArena",
-      "date": "2026-12-20",
-      "summary": "本周，我们挑选了一系列旗舰产品有些是今年年初的，有些是最近才到货的但我们也有一些更便宜的型号。小米 18 Pro Max 价格昂贵，但如果 Ultra 被取消的传言属实的话，它最终可能会成为 2026 年最好的小米拍照手...",
-      "url": "https://www.gsmarena.com/deals_xiaomi_18_pro_and_pro_max_oppo_find_x10_discounted_galaxy_phones_get_cashback_deals-news-75972.php",
+      "date": "2026-12-21",
+      "summary": "Moto G67于一月推出，搭载天玑6300芯片组，一周年即将到来。因此，您自然可能想知道我们什么时候应该看到继任者。嗯，其中一个似乎已经在测试中。Geekbench 在线数据库中出现了一款自称 Moto G67 的手机...",
+      "url": "https://www.gsmarena.com/a_new_moto_g_landed_in_geekbench_with_a_surprising_chipset-news-76007.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/moto-g68-geekbench/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "现在您可以购买带有增距镜套件的华为 Mate X8",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "华为于 11 月底推出了最新的书本式可折叠手机 Mate X8。 X8也是华为首款支持增距镜套件的折叠手机，目前该公司已经透露了其上市时间。华为Mate X8珍藏版支持华为锐影Z10模组相机套件。华为在微博上发布官方消息...，带来多项升级",
+      "url": "https://www.gsmarena.com/heres_when_you_can_buy_the_huawei_mate_x8_teleconverter_kit-news-76008.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-mate-x8-Ruiying-z10-kit-sale/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "荣耀展示 X90 Pro Max 的色彩，同时实时图像泄露，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "即将推出的荣耀X90 Pro Max于本月早些时候在正式发布前在中国进行了盲目预购，现在该品牌决定展示其三种配色。正如你在下面的官方图片中看到的，我们得到了白色、黑色和一种特殊的颜色，机器将中文翻译为丰富的鱼。荣耀X90...，带来多项升级",
+      "url": "https://www.gsmarena.com/honor_shows_off_the_x90_pro_maxs_colors_while_a_live_image_leaks-news-76006.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-x90-pro-max-colors-live-image/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "动手和拆箱视频中的摩托罗拉宽大可折叠表面",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "摩托罗拉准备在 1 月 6 日的 CES 2027 上推出其宽屏可折叠手机。现在，在首次亮相之前，新出现的拆箱和上手视频从各个角度展示了传闻中的 Razr Flex 27。X 用户 Techway0 分享了两个视频，展示...",
+      "url": "https://www.gsmarena.com/motorolas_wide_foldable_surfaces_in_handson_and_unboxing_videos-news-76005.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-hands-on-unboxing-videos-leak/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Nothing Phone (5a) Lite 出现在列表中",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "虽然 Nothing Phone 4a 系列仅由普通型号和 Pro 版本组成，但 Nothing 完全跳过了 Lite 变体  与之前的 Phone 3a 系列不同。随着 DevCheck 数据库中的新列表为我们提供了有...",
+      "url": "https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-phone-5a-lite-listing/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Lava Shark 3 首次亮相，规格与其前身相同",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "Lava 在印度推出了 Shark 3 5G 廉价智能手机。尽管继承了 Shark 2 5G，但这款新手机几乎没有带来任何升级，保留了其前身的大部分规格。Shark 3 由 Unisoc T8200 SoC 提供支持，配...",
+      "url": "https://www.gsmarena.com/lava_shark_3_debuts_with_the_same_specs_as_its_predecessor-news-76000.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/lava-shark-3-ofic/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "荣耀 Play11m 正式发布，搭载 Snapdragon 4 Gen 4 ...",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "荣耀在中国推出了一款名为 Play11m 的新 Play11 系列手机，该手机似乎是 5 月份发布的 Play 80 Plus 的重新贴牌版本。它采用 Snapdragon 4 Gen 4 芯片组，配备 661 英寸 L...，带来多项升级",
+      "url": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-play11m-ofic/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "快速浏览一下新款 Oppo Reno17",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "今天我们带来了新款 Oppo Reno17，这是继 2026 年早些时候推出的 Reno15 和 Reno16 之后，我们今年拿到的第三款 Reno 系列手机。这款手机预计将于明年初推出届时我们会有更多内容要谈但今天我们...",
+      "url": "https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-reno17-design/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "促销：三星 Galaxy Z Fold8 立减 460 英镑，还可从三星英国...",
+      "source": "GSMArena",
+      "date": "2026-12-21",
+      "summary": "三星英国的现金返还计划即将结束仅持续到 12 月 22 日周二。您仍然有时间购买新手机并利用三星的现金返还优惠和亚马逊英国的折扣。三星 Galaxy Z Fold8 以及与 Z Fold8 Ultra 的比较三星 Gal...",
+      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_460_off_and_you_can_get_200_cashback_from_samsung_uk-news-75973.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-uk-18/-184x111/gsmarena_uk1.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-uk-samsung-galaxy-z-fold8-18/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "每周民意调查结果：小米 18 可能比其 Pro 兄弟更受欢迎",
+      "title": "三星可能已经开始开发 Galaxy S27 FE",
       "source": "GSMArena",
-      "date": "2026-12-20",
-      "summary": "虽然小米 18 Pro Max 击败了较小的 Pro，赢得了第一个投票，但小米 18 Pro 赢得了第二个投票。欧洲的高定价发挥了重要作用。然而，这只是两者之间的事情。现在我们可能面临另一个情节转折。上周，我们向您询问了...",
-      "url": "https://www.gsmarena.com/weekly_poll_results_the_xiaomi_18_might_prove_more_popular_than_its_pro_sibling-news-75952.php",
+      "date": "2026-12-21",
+      "summary": "三星于 8 月份推出了 Galaxy S26 FE，因此我们预计不会很快推出 Galaxy S27 FE。但三星可能已经在开发 Galaxy S27 FE。一款型号为 SMS751U 的三星设备已出现在海关记录中，据信是...",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_fe_development-news-75995.php",
       "tags": [
-        "小米"
+        "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-xiaomi-18/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-fe-development/-184x111/gsmarena_001.jpg",
       "type": "news"
     },
     {
-      "title": "小米红米Note 18系列全面曝光，核心配置曝光",
-      "source": "GSMArena",
-      "date": "2026-12-20",
-      "summary": "距离 12 月 22 日在中国正式发布的前几天，小米红米 Note 18 系列刚刚全面曝光。我们在互联网上散布了有关这三款手机红米 Note 18、Note 18 Pro 和 Note 18 Pro Max的一些花絮，但...，带来多项升级",
-      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
+      "title": "谷歌 Messages 开始警告用户，他们很快就会失去每次聊天的 RCS 切...",
+      "source": "Android Authority",
+      "date": "2026-12-21",
+      "summary": "该警告是在我们首次在 APK 拆解中发现该警告大约两个月后发出的。",
+      "url": "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
       "tags": [
-        "小米"
+        "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/redmi-note-18-pro-max-3c-certification/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "特惠：苹果 AirPods Max 2 立减 27%",
-      "source": "GSMArena",
-      "date": "2026-12-20",
-      "summary": "Apple AirPods Max 2 是市场上最昂贵的耳机之一，对于许多人来说，它们物有所值。如果您犹豫不决，亚马逊提供的 150 美元折扣可能会有所帮助。建造质量非常出色，但它是有代价的我们的意思是字面意义上的和象征...",
-      "url": "https://www.gsmarena.com/deal_the_apple_airpods_max_2_are_27_off-news-75980.php",
+      "title": "索尼 HT-A5000 杜比全景声条形音箱在百思买半价",
+      "source": "Android Authority",
+      "date": "2026-12-21",
+      "summary": "索尼 HTA5000 512 声道杜比全景声条形音箱在百思买 Best Buy 降至 49999 美元，是平时价格 99999 美元的一半。",
+      "url": "https://www.androidauthority.com/sony-ht-a5000-deal-3748848/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Oura Ring Max 设备名称出现在新的认证文档中",
+      "source": "Android Authority",
+      "date": "2026-12-21",
+      "summary": "一款神秘的Ring Max设备出现在 Oura 认证文件中。",
+      "url": "https://www.androidauthority.com/oura-ring-max-charger-filing-3748800/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "某些 Pixel Watch 用户禁用了 苹果 Music 媒体控件",
+      "source": "Android Authority",
+      "date": "2026-12-21",
+      "summary": "然而，媒体控件似乎出现在 YouTube 等应用程序中。",
+      "url": "https://www.androidauthority.com/google-pixel-watch-apple-music-media-controls-missing-3748790/",
       "tags": [
         "苹果"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-18/-184x111/gsmarena_us2.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "谷歌 Pixel 11a 惊艳亮相澳大利亚一家电子商店",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "一位 Reddit 用户走进澳大利亚大型电子零售商之一的 JB HiFi，在商店各处的交互式手机对比屏幕上发现了即将推出的 Google Pixel 11a。这张照片似乎与我们从之前的泄露中看到的照片相匹配，相机环略微凸...",
-      "url": "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/pixel-11a-australian-store/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "促销：三星 Galaxy S26 Ultra 再次跌破 1000 美元",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "三星 Galaxy S26 Ultra 12256GB 型号售价为 1300 美元，12512GB 升级版售价为 1500 美元。然而，组件价格迫使三星将价格分别提高至 1400 美元和 1600 美元。据传言，即将推出...",
-      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-us-samsung-galaxy-s26-ultra/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "红米 Turbo 6 Max 毕竟可能不叫这个名字",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "即将于 1 月份推出的 Redmi Turbo 5 Max 的继任者目前已经有大量细节被泄露，但现在可能出现了一些变化。根据微博数码闲聊站的最新帖子显示，这款手机实际上可能最终被称为Redmi Turbo 6 Pro M...",
-      "url": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php",
-      "tags": [
-        "小米"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-max-name/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "摩托罗拉 Razr Flex 27 的全新实时图像让我们对它有了最好的了解，...",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "摩托罗拉 Razr Flex 27 将于 1 月 6 日亮相，泄露的图片和渲染图已经揭示了其设计。今天，我们来看看一位微博用户分享的一组新的实时图像，让我们对这款智能手机有最好的了解。这些图像证实了之前的设计泄漏和颜色选...",
-      "url": "https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-live-images-us-price/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "谷歌推出 Gemini Helium，这是一种更快、更便宜的型号，适用于繁重...",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "谷歌推出了 Gemini Helium，这是一种专为速度、效率和大批量任务而构建的新型人工智能模型。它对 Gemini Hydrogen 进行了改进，具有更低的延迟和成本，同时在编码、推理和代理基准方面匹配或击败它。在默...",
-      "url": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/gemini-helium/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "优惠：您可以以 310 英镑折扣和 150 英镑现金返还购买 Galaxy ...",
-      "source": "GSMArena",
-      "date": "2026-12-19",
-      "summary": "本月早些时候，我们发布了来自三星英国的现金返还交易。该活动仍然有效，但时间不会太长交易将于 12 月 22 日星期二结束。您可以在官方网站上阅读更多相关信息。在这里我们想重点介绍三星 Galaxy S26。三星 Gala...，带来多项升级",
-      "url": "https://www.gsmarena.com/deal_you_can_get_the_galaxy_s26_with_a_310_discount_and_150_cashback-news-75979.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-uk-samsung-galaxy-s26/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "谷歌 搜索可以使用 AI 编辑你的照片 - 以下是使用方法",
+      "title": "谷歌更新了 Android Auto YouTube 支持列表，您可以查看您...",
       "source": "Android Authority",
-      "date": "2026-12-20",
-      "summary": "Nano Banana 3 更擅长重新想象照片而不是编辑照片。",
-      "url": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
+      "date": "2026-12-21",
+      "summary": "谷歌更新的兼容性列表添加了日产，但排除了福特。，用户体验进一步优化",
+      "url": "https://www.androidauthority.com/android-auto-youtube-compatibility-3748794/",
       "tags": [
         "安卓"
       ],
@@ -134,11 +182,11 @@
       "type": "news"
     },
     {
-      "title": "Auracast 解释：如何从 Android 手机广播蓝牙音频",
+      "title": "Xbox 版 Turtle Beach Stealth 500 降至 74....",
       "source": "Android Authority",
-      "date": "2026-12-20",
-      "summary": "从使用案例和兼容设备到支持的位置，以下是您需要了解的有关 Auracast 的所有信息。",
-      "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+      "date": "2026-12-21",
+      "summary": "购买适用于 Xbox 的 Turtle Beach Stealth 500 无线耳机可节省 15 美元，这是一款电池续航时间为 40 小时的无线耳机。",
+      "url": "https://www.androidauthority.com/turtle-beach-stealth-500-xbox-deal-3748812/",
       "tags": [
         "安卓"
       ],
@@ -146,11 +194,11 @@
       "type": "news"
     },
     {
-      "title": "您的新手机可能不像您想象的那么新。检查方法如下",
+      "title": "JBL Live 680NC 降噪耳机回到 80 美元以下",
       "source": "Android Authority",
-      "date": "2026-12-19",
-      "summary": "如何发现二手手机的警告信号。",
-      "url": "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/",
+      "date": "2026-12-21",
+      "summary": "JBL Live 680NC 2026 在亚马逊上有 51 的折扣，与最低价格相当。",
+      "url": "https://www.androidauthority.com/jbl-live-680nc-amazon-deal-3748811/",
       "tags": [
         "安卓"
       ],
@@ -158,11 +206,11 @@
       "type": "news"
     },
     {
-      "title": "最好的 Android 日历应用程序不在 Play 商店中。安装方法如下",
+      "title": "亚马逊 Fire TV Stick 4K Select 再次享受 56% 折...",
       "source": "Android Authority",
-      "date": "2026-12-19",
-      "summary": "在选择 MA Calendar 之前，我尝试了十多个日历应用程序。这就是我认为值得安装的原因。",
-      "url": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
+      "date": "2026-12-21",
+      "summary": "Fire TV Stick 4K Select 在亚马逊上现价 2199 美元，是在电视上添加 4K 流媒体的简单方法。",
+      "url": "https://www.androidauthority.com/fire-tv-stick-4k-select-offer-3748810/",
       "tags": [
         "安卓"
       ],
@@ -170,11 +218,11 @@
       "type": "news"
     },
     {
-      "title": "OnePlus 16R 可能是世界其他地区与中国的 OnePlus Turb...",
+      "title": "Shark Navigator 二合一扫地机器人立减 260 美元",
       "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "当然，世界其他地区，不包括北美和欧洲。",
-      "url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
+      "date": "2026-12-21",
+      "summary": "Shark Navigator 二合一机器人吸尘器和拖把在亚马逊上有 47 的折扣，回到最低价格。",
+      "url": "https://www.androidauthority.com/shark-navigator-2-in-1-robot-vacuum-mop-deal-3748809/",
       "tags": [
         "安卓"
       ],
@@ -182,59 +230,11 @@
       "type": "news"
     },
     {
-      "title": "三星针对未经验证的开发者的应用程序准备了新的 Galaxy Store 警告",
+      "title": "一些 T-Mobile 用户无法激活 Netflix、Hulu 和其他 T-...",
       "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "新消息区分了阻止的下载和更新。，用户体验进一步优化",
-      "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "可能的三星 Galaxy S27 FE 证据浮出水面，但细节仍然是个谜",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "这可能是 Galaxy S27 FE 吗？",
-      "url": "https://www.androidauthority.com/galaxy-s27-fe-trade-records-3748470/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "双子座有时会告诉孩子们关于圣诞老人的真相",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "不，弗吉尼亚，没有圣诞老人。",
-      "url": "https://www.androidauthority.com/gemini-for-home-santa-3748456/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "JBL Live Pro 2 降噪耳塞（蓝色）立减 90 美元",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "JBL Live Pro 2 耳机在 Amazon Blue 上享受 53 的折扣，这是至少六个月来的最低价格。",
-      "url": "https://www.androidauthority.com/jbl-live-pro-2-deal-3748479/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Android 18 可以让您更轻松地查看哪些系统应用程序协同工作",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "summary": "谷歌可以根据系统应用程序提供的服务对它们进行分组。",
-      "url": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
+      "date": "2026-12-21",
+      "summary": "据报道，TMobile 已意识到该问题。",
+      "url": "https://www.androidauthority.com/t-mobile-t-mix-perk-activation-issues-3748758/",
       "tags": [
         "安卓"
       ],
