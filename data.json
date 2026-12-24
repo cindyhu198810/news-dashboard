@@ -1,12 +1,132 @@
 {
-  "updated": "2026-12-23 15:53",
+  "updated": "2026-12-24 15:47",
   "news": [
     {
-      "title": "SoundPEATS Cove Pro 降价至 19.99 美元，配备 LD...",
+      "title": "荣耀Magic10 Pro Max可以加入一个非常独特的相机俱乐部",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "Magic9 Pro Max 将 200MP 主摄像头和潜望式长焦摄像头与相对适中的 50MP 超广角摄像头配对，荣耀可能正在寻求解决这种不平衡问题。 Tipster Smart Pikachu在微博上声称，另外两家制造...",
+      "url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-magic10-pro-max-200mp-ultrawide/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Oppo A7 Ultra 正式发布，配备 12,000mAh 电池，新机正...",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "Following several teasers the Oppo A7 Ultra has become official in China A7 系列的最新成员配备了 12000mAh 电池，并赢得了智能手机跌落最...",
+      "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-a7-ultra-ofic/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "据报道，vivo正在测试15,000mAh的智能手机电池",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "上个月，可靠爆料者数码闲聊站称，vivo的12000mAh电池已进入量产，额定容量为11970mAh。现在，爆料者声称，vivo 正在测试一款用于智能手机的 15000 mAh 电池。我们不知道配备 12000 或 15...",
+      "url": "https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/09/vivo-s2-fe-india-launch-date/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Nothing Phone (4c) 将于下周推出，设计被嘲笑",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "本周早些时候，有消息称Nothing准备在年底前推出一款新手机。很快又发生了一次泄密事件，人们首次看到了所谓的 Phone 4c。现在，该品牌正式透露了这款手机在印度的发布日期并预告了其设计。在 X 上的一篇帖子中，No...，带来多项升级",
+      "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-phone-4c-launch-date-teaser/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Oppo Find N7 可能配备比之前泄露的信息更大的电池，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "据传 Oppo 即将推出的书本式可折叠手机 Find N7 具有更宽的长宽比，类似于 iPhone Duo、Galaxy Z Fold8 和华为 Pura X Max。预计将于明年 2 月 7 日至 3 月 31 日期间...",
+      "url": "https://www.gsmarena.com/oppo_find_n7_could_pack_a_bigger_battery_than_earlier_leaks_suggested-news-76048.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-find-n7-battery-leak/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy S23 FE 终于获得 One UI 9 测试版",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "三星在 10 月份为 Galaxy S23 系列推出了稳定的 One UI 9 更新，但尚不清楚何时会为 Galaxy S23 FE 发布更新，因为它甚至不是测试计划的一部分。虽然我们仍然不知道 Galaxy S23 F...，带来多项升级",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/08/samsung-galaxy-s23-fe-android-17-last-os-upgrade/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "华为 nova 17 View 设计将于 1 月 5 日亮相",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "继最近有消息暗示华为 nova 17 系列的发布日期后，该公司现已正式确认该日期。华为还透露，该系列将包括宽屏nova 17 View，首次展示其设计和颜色选择。华为在官方微博中确认，nova 17系列将于1月5日在中国...，带来多项升级",
+      "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-view-se-launch-date-design/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Moto G88 的完整规格和颜色在新泄漏中揭晓",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "一位爆料者最近分享了即将推出的 Moto G 智能手机的官方渲染图，据称该智能手机现在被称为 Moto G88。同一位泄密者现在透露了这款手机的完整规格和颜色选项。Tipster Evan Blass 在 X 上分享了 ...",
+      "url": "https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/moto-g88-full-specs-leak/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "配备主动散热风扇的华为 Mate 90 Pro Max 据称即将推出",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "华为早在今年 3 月就推出了带有主动冷却风扇的 Mate 80 Pro Max 风版。现在，有消息人士称，这款手机的继任者将很快在中国推出。据悉，华为Mate 90 Pro Max风风版已在国内线下渠道开启预购。正式发布...，带来多项升级",
+      "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-mate-90-pro-max-wind-edition-leak/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Realme 17 Ultra将会有一个非常特殊的外壳",
+      "source": "GSMArena",
+      "date": "2026-12-24",
+      "summary": "Realme 本月早些时候开始预告即将推出的 17 Ultra，同时推出了该品牌的新口号拥有你的游戏。这似乎意味着 Realme 将比过去更加专注于游戏。该公司已经向我们展示了 17 Ultra 的设计，包括背面的一些弹...",
+      "url": "https://www.gsmarena.com/realme_17_ultra_will_have_a_very_special_case-news-76041.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-case/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "如何使用 谷歌 的免费工具检查照片是否是 AI 生成的",
       "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "购买这些可折叠降噪耳机可节省 20 美元，目前价格最低。",
-      "url": "https://www.androidauthority.com/soundpeats-cove-pro-deal-3749766/",
+      "date": "2026-12-24",
+      "summary": "识别人工智能生成的照片变得越来越容易，但仍远非万无一失。",
+      "url": "https://www.androidauthority.com/how-to-check-ai-generated-photos-3747604/",
       "tags": [
         "安卓"
       ],
@@ -14,11 +134,11 @@
       "type": "news"
     },
     {
-      "title": "TCL 85 英寸 A400U 艺术电视使用页面优惠券立减 499 美元",
+      "title": "调查显示，谷歌 Messages 潜在的收件箱修复功能可能不足以满足您的需求",
       "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "在亚马逊上剪下优惠券，即可以 130085 美元的价格购买这款巨大的 QDMini LED 电视。",
-      "url": "https://www.androidauthority.com/tcl-85-inch-a400u-tv-deal-3749765/",
+      "date": "2026-12-24",
+      "summary": "读者想要更多的订单和更多的选择。",
+      "url": "https://www.androidauthority.com/google-messages-inbox-categories-poll-results-3749108/",
       "tags": [
         "安卓"
       ],
@@ -26,11 +146,11 @@
       "type": "news"
     },
     {
-      "title": "为您的新年锻炼购买 Bose Sport 开放式耳塞可节省 50 美元",
+      "title": "我尝试了新的 Android Auto 重新设计，您也应该这样做。以下是如何...",
       "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "这些夹式耳塞在亚马逊上的售价降至 149 美元，与历史最低价持平。",
-      "url": "https://www.androidauthority.com/bose-sport-open-earbuds-deal-3749724/",
+      "date": "2026-12-24",
+      "summary": "与重新设计的相比，旧的 Android Auto 用户界面显得过时。",
+      "url": "https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/",
       "tags": [
         "安卓"
       ],
@@ -38,11 +158,11 @@
       "type": "news"
     },
     {
-      "title": "Spotify 正在开发一款新工具，可以从您的音乐库中清除未使用的播放列表",
+      "title": "T-Mobile 的应用程序警告一些客户不要改用新的 T-Mix 套餐（更新...",
       "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "该工具被称为图书馆医生，还可以帮助用户将未使用的播放列表移动到文件夹中。",
-      "url": "https://www.androidauthority.com/spotify-library-doctor-playlist-cleanup-apk-teardown-3749667/",
+      "date": "2026-12-24",
+      "summary": "TLife 告诉一位客户我们不向您推荐此计划，并指出他们可能会失去促销活动。",
+      "url": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
       "tags": [
         "安卓"
       ],
@@ -50,11 +170,11 @@
       "type": "news"
     },
     {
-      "title": "JBL 坚固耐用的 Xtreme 5 扬声器降至 299.95 美元",
+      "title": "T-Mobile 确认，如果其应用程序认为您已经采用了最佳套餐，则建议不要使...",
       "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "这款 IP68 派对扬声器具有深沉的低音和长达 28 小时的播放时间，立减 100 美元。",
-      "url": "https://www.androidauthority.com/jbl-xtreme-5-amazon-deal-3749723/",
+      "date": "2026-12-24",
+      "summary": "该运营商告诉我们 TLife 警告并不是什么新鲜事，并解释了您何时可以保留手机促销活动。",
+      "url": "https://www.androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745/",
       "tags": [
         "安卓"
       ],
@@ -62,11 +182,47 @@
       "type": "news"
     },
     {
-      "title": "三星旋转表圈 Galaxy Watch 8 Classic 立减 27%",
+      "title": "Aether 希望在不依赖模拟器的情况下将 Android 应用程序带到 M...",
       "source": "Android Authority",
       "date": "2026-12-23",
-      "summary": "我们测试过的最好的 Wear OS 手表之一在亚马逊上可享受 133 美元的优惠。",
-      "url": "https://www.androidauthority.com/galaxy-watch-8-classic-amazon-deal-3749722/",
+      "summary": "该实验项目从基本应用程序开始，但旨在支持更复杂的应用程序。",
+      "url": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Roku斥资220亿美元收购福克斯后，正在主屏幕上大力推动流媒体应用程序",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "summary": "没过多久，Roku 的新主人就展现了它的存在。",
+      "url": "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "YouTube 用户报告无休止的缓冲和视频质量极低",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "summary": "美国、加拿大、德国和澳大利亚的用户都报告了类似的问题。",
+      "url": "https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Galaxy Fit 4 零售泄露分享图片和规格细节，核心配置曝光",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "summary": "Galaxy Fit 4 出人意料地出现在早期零售清单中。",
+      "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/",
       "tags": [
         "三星"
       ],
@@ -74,47 +230,11 @@
       "type": "news"
     },
     {
-      "title": "Sennheiser Momentum 4 耳机在亚马逊上立减 41%",
+      "title": "使用 Skullcandy Crusher 540 Active 感受低音，...",
       "source": "Android Authority",
       "date": "2026-12-23",
-      "summary": "购买这些持久降噪耳机可节省 122 美元，续航时间长达 60 小时。",
-      "url": "https://www.androidauthority.com/amazon-deal-sennheiser-momentum-4-3749721/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Galaxy S26 Ultra 售价低于 1,000 美元，可节省 400...",
-      "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "三星顶级旗舰手机在亚马逊上有 29 的折扣，内置防窥显示屏和 S Pen。",
-      "url": "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "一些 谷歌 AI Pro 订阅者意外失去了 99.99 美元的黑色星期五优惠",
-      "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "一年的储蓄提前 11 个月结束。",
-      "url": "https://www.androidauthority.com/google-ai-pro-black-friday-subscription-cancellations-3749660/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "配备 GrapheneOS 的摩托罗拉手机仍然可以使用摩托罗拉相机应用程序，...",
-      "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "您无需在搭载 GrapheneOS 的摩托罗拉设备上使用替代相机应用程序。",
-      "url": "https://www.androidauthority.com/motorola-signature-27-grapheneos-camera-3749652/",
+      "summary": "这些带触觉低音的防汗运动耳机在亚马逊上可享受 43 的折扣。",
+      "url": "https://www.androidauthority.com/skullcandy-crusher-540-active-amazon-deal-3749850/",
       "tags": [
         "安卓"
       ],
