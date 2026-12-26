@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-25 15:51",
+  "updated": "2026-12-26 15:00",
   "news": [
+    {
+      "title": "荣耀首款宽屏可折叠手机可能会借用熟悉的相机岛设计",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "荣耀首款宽屏可折叠手机预计将于 2027 年 3 月首次亮相，据报道名为 Magic V7，今天微博上的一位爆料者分享了有关它的更多细节。据说它的摄像头模块与 Magic8 Pro Air 上的摄像头模块相匹配，不过该消...",
+      "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-wide-foldable-more-details/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "X 的长篇内容文章功能现已向所有用户开放",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "X以前称为 Twitter于 2024 年推出了文章功能，允许用户分享长篇内容。最初，它仅适用于付费 Premium 订阅者和经过验证的组织，但现在情况已不再如此。X 产品工程团队的 Mridul Singhai 宣布，...",
+      "url": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/24/03/x-articles/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "三星最新的可折叠智能手机 Galaxy Z Fold8 Ultra 目前在英国亚马逊上以大幅折扣价出售。如果您对宽屏 Galaxy Z Fold8 不感兴趣，而更喜欢传统的可折叠长宽比，那么 Ultra 是一个不错的选择...",
+      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-uk-galaxy-z-fold8-ultra/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "荣耀平板X10 Note年底开售",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "荣耀平板电脑 X10 Note 已经宣传了几周，今天已在中国开启预订，并于 12 月 30 日首次销售。 6GB RAM和128GB存储版本的起价为1899元人民币约284美元，6256GB版本为2099元人民币314美...",
+      "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note-pricing/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "iQOO 16R 出现在运营商清单中，配备巨大电池",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "据 X 上的爆料者称，iQOO 16R 已出现在中国电信的列表中，并附有官方图片如下所示，并附有 1 月 13 日的发布日期。这个日期显然是针对中国市场的，这将使它成为与 16s 不同的设备，16s 已经正式发布，并于 ...，带来多项升级",
+      "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16r-listed/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "促销：谷歌 Pixel 11 Pro 降价 350 美元",
+      "source": "GSMArena",
+      "date": "2026-12-25",
+      "summary": "如果您拥有 Pixel 9 或更旧版本，那么 Google Pixel 11 Pro 是一次很好的升级，尤其是当它以折扣价出售时。 Pro 型号提供比标准型号更好的相机硬件，并且整体更优质。首次推出时，Pixel 11 ...",
+      "url": "https://www.gsmarena.com/deal_google_pixel_11_pro_gets_a_350_price_cut-news-76068.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-us-pixel-11-pro/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "2026 年的赢家和输家：苹果",
+      "source": "GSMArena",
+      "date": "2026-12-25",
+      "summary": "苹果公司在 2026 年经历了相当多事的一年，出现了一些多年来最大的变化。该公司最终凭借 iPhone Duo 进入可折叠智能手机市场，推出了新一代 Pro iPhone，并推出了十多年来首款价格实惠的笔记本电脑 Mac...",
+      "url": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+      "tags": [
+        "苹果"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/2026-winners-losers-apple/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "vivo 预告了一款新 Pro Max 手机，可能属于 Y600 系列",
+      "source": "GSMArena",
+      "date": "2026-12-25",
+      "summary": "vivo于今年4月推出了配备10200mAh电池的Y600 Pro，随后推出了配备10000mAh电池的标准Y600。该公司现在已经开始预告一款新的 Pro Max 手机，我们怀疑它可能是 Y600 系列的一部分。在微博...",
+      "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-y600-pro-max-teasers/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
     {
       "title": "这是 iPhone 20 Pro 的四曲面前玻璃的另一个外观",
       "source": "GSMArena",
@@ -26,99 +122,15 @@
       "type": "news"
     },
     {
-      "title": "三星 Galaxy A38 出现在 Geekbench 上，内存比以前更大",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "未发布的三星 Galaxy A38 上个月出现在 Geekbench 上，配备 6GB RAM。现在，它已经出现在具有 8GB RAM 的基准数据库中，确认该智能手机将提供至少两种 RAM 选项。 Galaxy A37 ...，带来多项升级",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php",
+      "title": "您的 Galaxy 手机有一位秘密侦探，可以追踪奇怪的背景行为。使用方法如下",
+      "source": "Android Authority",
+      "date": "2026-12-26",
+      "summary": "为您节省大量猜测和时间。",
+      "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/04/samsung-galaxy-a37-galaxy-a56-april-2026-security-patch/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Oppo 的 Reno17 F 是一款熟悉的手机，但又焕然一新",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "Oppo 在印度尼西亚推出了 Reno17 F，接替 7 月份在全球上市的 Reno16 F。任何希望进行重大改革的人都会感到失望，因为这一次的硬件变化不大。Reno17 F 配备 657 英寸 AMOLED 显示屏，分...",
-      "url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-reno17-f-official/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "据报道，苹果预计 iPhone Air 2 的销量不会很好",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "苹果预计将于明年春季与标准 iPhone 18 一起推出 iPhone Air 2，但这两款手机的规划规模显然截然不同。 Tipster Fix Focus Digital 在微博上称，苹果截至 2027 年 9 月的出...",
-      "url": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-units-rumor/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "圣诞快乐！",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "圣诞节到了，是时候把规格表放在一边了。让我们从无休无止的产品发布和科技新闻中休息一下，享受一下假期休息吧。无论您是与家人和朋友一起度过假期，倒计时直到在树下打开礼物，还是只是享受应有的休息，我们都希望您的圣诞节充满欢乐、...，带来多项升级",
-      "url": "https://www.gsmarena.com/merry_christmas-news-76056.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/merry-christmas-2026/-184x111/gsmarena_001.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Realme 17 Ultra 和 OnePlus 16R 之间的差异非常简...",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "如今，OnePlus 和 Realme 似乎共享越来越多的硬件，最新的泄漏表明 OnePlus 16R 和 Realme 17 Ultra 将接近双胞胎。 X 上的爆料者今天声称，这两款手机只有少数地方不同：16R 配备...",
-      "url": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-oneplus-16r-differences/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "您的 WhatsApp 消息正在受到保护，免受未来威胁",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "多年来，WhatsApp 默认使用端到端加密来保护您的消息，这意味着只有对话中的人才能阅读它们。现在，它正在逐步在 Android、iOS 和 Web 上添加后量子保护，从一对一的文本聊天开始，慢慢扩展到一些群组对话。后...",
-      "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新泄露确认了 Galaxy S27、S27+、S27 Pro 和 S27 U...",
-      "source": "GSMArena",
-      "date": "2026-12-24",
-      "summary": "三星 Galaxy S27 系列预计将于 1 月底或 2 月初上市，今天 X 上的一位爆料者列出了这四款机型各自将带来的功能。 Galaxy S27 被描述为与 Galaxy S26 基本相同，只是配备了新的 Exyno...",
-      "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-series-specs-recap-leak/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "三星与大浦的智能戒指专利之争刚刚推迟到明年",
-      "source": "GSMArena",
-      "date": "2026-12-24",
-      "summary": "Oura 于 2025 年 11 月就 Galaxy Ring 向三星提起专利侵权诉讼，该案的首次裁决将于 12 月 22 日到期，但尚未到达。在监督调查的行政法法官要求有更多时间在处理其他案件的同时起草初步裁决后，美国...",
-      "url": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oura-samsung-trial-ruling-delayed/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
@@ -223,18 +235,6 @@
       "date": "2026-12-24",
       "summary": "该运营商告诉我们 TLife 警告并不是什么新鲜事，并解释了您何时可以保留手机促销活动。",
       "url": "https://www.androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Aether 希望在不依赖模拟器的情况下将 Android 应用程序带到 M...",
-      "source": "Android Authority",
-      "date": "2026-12-23",
-      "summary": "该实验项目从基本应用程序开始，但旨在支持更复杂的应用程序。",
-      "url": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/",
       "tags": [
         "安卓"
       ],
