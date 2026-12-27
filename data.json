@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-26 15:00",
+  "updated": "2026-12-27 15:29",
   "news": [
+    {
+      "title": "红米 Turbo 6 规格泄露，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-27",
+      "summary": "在过去的几个月里，我们对 Redmi Turbo 6 Max 有了很多了解，包括它的屏幕细节、设计和超过 10000 mAh 的电池。今天，数码闲聊站在微博上分享了红米 Turbo 6 标准版的首批细节信息。据他介绍，T...",
+      "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-specs-leak/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Ulefone Armor 35 Pro 上手体验",
+      "source": "GSMArena",
+      "date": "2026-12-27",
+      "summary": "坚固耐用的手机一直是非正统的试验场，它采用了主流品牌不敢触及的极简主义除了厨房水槽之外的一切工程。我们已经见过几乎所有东西，从配备 25000 mAh 电池和内置投影仪的设备到带有打火机的设备以及介于两者之间的所有设备。...",
+      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ulefone-armor-35-pro-hands-on/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "华为nova 17 SE电池有望创下该品牌新纪录",
+      "source": "GSMArena",
+      "date": "2026-12-27",
+      "summary": "华为已确认nova 17系列将于1月5日在中国首发，其中宽屏nova 17 View是迄今为止官方确认的唯一型号。该阵容预计还包括 nova 17 和 nova 17 SE，今天微博上的一位爆料者分享了这三款手机的颜色细...",
+      "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-more-details/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "华为Watch 6 46mm评测，真实体验如何？",
+      "source": "GSMArena",
+      "date": "2026-12-27",
+      "summary": "华为的智能手表系列有点疯狂。没有其他品牌拥有如此多样性Watch Ultimate、GT 系列、Fit，还有这个编号系列。然而，每个系列都有自己的特色，华为 Watch 6 就是要与众不同。它融合了品质和风格：优雅时尚，...",
+      "url": "https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-6-review/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "荣耀800系列有望推出宽屏智能手机",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "上个月，我们听说荣耀正在测试一款配备 8000 mAh 电池、639 英寸显示屏和 200MP 主摄像头的宽屏智能手机。虽然目前还不清楚这款智能手机的名称，但我们现在听说荣耀 800 系列将包括一款平板宽屏智能手机。上个...",
+      "url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/honor-700-pro-ofic/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "2026 年的赢家和输家：谷歌",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "妈的，2026 年过得真快真的是 12 月吗？是的，好吧，我们已经公布了一些年度成绩，所以让我们来看看过去 12 个月的 Google 情况。去年这个时候，我们对大G给予了总体积极的评价，尽管展望2026年，有些事情并没...",
+      "url": "https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/google-winners-and-losers-2026/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy A58 再次获得一项认证",
+      "source": "GSMArena",
+      "date": "2026-12-26",
+      "summary": "三星于 3 月份推出了 Galaxy A57，我们预计该品牌将在明年大约同一时间推出 Galaxy A58。我们仍然没有确定其发布日期，但开发工作正在取得进展，因为 Galaxy A58 已经获得了另一项认证，使其距离发...，带来多项升级",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a58-renders-leak/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
     {
       "title": "荣耀首款宽屏可折叠手机可能会借用熟悉的相机岛设计",
       "source": "GSMArena",
@@ -26,7 +110,7 @@
       "type": "news"
     },
     {
-      "title": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑",
+      "title": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑",
       "source": "GSMArena",
       "date": "2026-12-26",
       "summary": "三星最新的可折叠智能手机 Galaxy Z Fold8 Ultra 目前在英国亚马逊上以大幅折扣价出售。如果您对宽屏 Galaxy Z Fold8 不感兴趣，而更喜欢传统的可折叠长宽比，那么 Ultra 是一个不错的选择...",
@@ -35,90 +119,6 @@
         "三星"
       ],
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-uk-galaxy-z-fold8-ultra/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "荣耀平板X10 Note年底开售",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "荣耀平板电脑 X10 Note 已经宣传了几周，今天已在中国开启预订，并于 12 月 30 日首次销售。 6GB RAM和128GB存储版本的起价为1899元人民币约284美元，6256GB版本为2099元人民币314美...",
-      "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note-pricing/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "iQOO 16R 出现在运营商清单中，配备巨大电池",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "据 X 上的爆料者称，iQOO 16R 已出现在中国电信的列表中，并附有官方图片如下所示，并附有 1 月 13 日的发布日期。这个日期显然是针对中国市场的，这将使它成为与 16s 不同的设备，16s 已经正式发布，并于 ...，带来多项升级",
-      "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16r-listed/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "促销：谷歌 Pixel 11 Pro 降价 350 美元",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "如果您拥有 Pixel 9 或更旧版本，那么 Google Pixel 11 Pro 是一次很好的升级，尤其是当它以折扣价出售时。 Pro 型号提供比标准型号更好的相机硬件，并且整体更优质。首次推出时，Pixel 11 ...",
-      "url": "https://www.gsmarena.com/deal_google_pixel_11_pro_gets_a_350_price_cut-news-76068.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-us-pixel-11-pro/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "2026 年的赢家和输家：苹果",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "苹果公司在 2026 年经历了相当多事的一年，出现了一些多年来最大的变化。该公司最终凭借 iPhone Duo 进入可折叠智能手机市场，推出了新一代 Pro iPhone，并推出了十多年来首款价格实惠的笔记本电脑 Mac...",
-      "url": "https://www.gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/2026-winners-losers-apple/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "vivo 预告了一款新 Pro Max 手机，可能属于 Y600 系列",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "vivo于今年4月推出了配备10200mAh电池的Y600 Pro，随后推出了配备10000mAh电池的标准Y600。该公司现在已经开始预告一款新的 Pro Max 手机，我们怀疑它可能是 Y600 系列的一部分。在微博...",
-      "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-y600-pro-max-teasers/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "这是 iPhone 20 Pro 的四曲面前玻璃的另一个外观",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "早在 11 月，就有爆料者分享了一段视频，据称该视频是苹果传闻中的 iPhone 20 Pro 系列的四曲面前玻璃。这位爆料者现在发布了一组图片，显示了 20 周年纪念版 iPhone Pro 机型的所谓前玻璃面板。据传...，带来多项升级",
-      "url": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-20-pro-front-glass-new-leak/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "OnePlus N7 Lite 可以解决其前身的最大限制",
-      "source": "GSMArena",
-      "date": "2026-12-25",
-      "summary": "OnePlus 今年在印度推出了 N6 Lite一款仅支持 4G 的廉价手机，扩大了其经济实惠的 N 系列。今天，有消息称其继任者 N7 Lite 将转向 5G，同时还将配备更大的电池和更清晰的显示屏。据称，N7 Lit...",
-      "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-n7-lite-leak/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
