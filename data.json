@@ -1,132 +1,144 @@
 {
-  "updated": "2026-12-27 15:29",
+  "updated": "2026-12-28 19:16",
   "news": [
     {
-      "title": "红米 Turbo 6 规格泄露，核心配置曝光",
+      "title": "三星 Galaxy XCover8 渲染图泄露，展示新设计，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "三星坚固耐用的 Galaxy XCover 系列即将进行更新，今天 Galaxy XCover8 出现在一些泄露的宣传图片中。它是即将推出的系列中的常规型号，位于带有内置条形码扫描仪的 XCover8 Pro Scan ...，用户体验进一步优化",
+      "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_renders_leak_showing_a_new_design-news-76083.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-xcover8-leaked-images/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "配备 7 英寸显示屏和 13,500mAh 电池的荣耀 X90 Pro Ma...",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "继上周公布了手机的设计和颜色选项后，荣耀现在又公布了 X90 Pro Max 的上市日期。该品牌还确认了手机的电池和显示屏规格。该公司在微博中透露，荣耀 X90 Pro Max 将于 1 月 4 日在中国首发。荣耀还确认...",
+      "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-x90-pro-max-launch-specs/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Realme 17 Ultra 出现在带有冷却风扇盒的现实照片中",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "Realme 几周来一直在预告 17 Ultra，首先确认了它的存在并发布了新的口号，然后透露了它的设计和颜色。一位爆料者后来声称它将配备一个非常特殊的外壳，今天，X 上的另一位爆料者分享了手机和该外壳的真实照片，而特殊...，带来多项升级",
+      "url": "https://www.gsmarena.com/realme_17_ultra_shows_up_in_reallife_photos_with_its_cooling_fan_case-news-76080.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-live-images/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy S27 Ultra 颜色泄露，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "关于三星计划何时发布 Galaxy S27 系列存在一些混乱，不同的报道声称的月份不同。现在，传奇泄密者埃文布拉斯 Evan Blass 介入了此事，据他透露，Galaxy S27 设备将于 2 月份正式发布。此外，他还...，带来多项升级",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-ultra-colors-leak/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "vivo Y700 Pro Max 将于下周首发，配备 12,300mAh ...",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "上周，vivo 预告了一款名为 Pro Max 的新手机的到来，我们最初认为它会是 Y600 系列的一部分。不过，vivo实际上正在推出新的Y700系列，首批设备已确认包括Y700 Pro Max和Y700 Pro Li...",
+      "url": "https://www.gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-y700-pro-max-lite-launch-details/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Nothing Phone (4c) 正式发布，配备 6.67 英寸显示屏和...",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "正如所承诺的那样，Nothing 宣布 Phone 4c 在印度是该系列产品中最实惠的型号。这款手机采用简约的设计语言，没有我们习惯在Nothing手机上看到的常见半透明元素。这款手机 4c 采用带有图案饰面的塑料后面板...",
+      "url": "https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nothing-phone-4c-ofic/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "2026 年第二季度最受欢迎的 10 条评论",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "在 2026 年第二季度，你们似乎对中游或中上游最感兴趣。但这并不是说没有任何流行的旗舰产品发布。不出所料，索尼 Xperia 1 VIII 吸引了相当多的眼球，但买家数量绝对没有那么多。三星最受期待的中端机 Galax...，带来多项升级",
+      "url": "https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/top-10-popular-reviews/-184x111/gsmarena_002.jpg",
+      "type": "news"
+    },
+    {
+      "title": "我的 2026 年最佳 5 款手机 - Kaloyan",
+      "source": "GSMArena",
+      "date": "2026-12-28",
+      "summary": "那是多么美好的一年啊！如果我必须描述它，我会称之为安静的危机。整个科技界都在努力应对电子产品短缺、通货膨胀和价格持续上涨的问题。事实证明，人工智能不仅仅想偷走我们的工作它已经偷走了我们的存储芯片。然而，新闻周期的重点是除...",
+      "url": "https://www.gsmarena.com/my_top_5_phones_of_2026__kaloyan-news-75996.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/23/12/best-phones-2023-kaloyan/-184x111/gsmarena_001.jpg",
+      "type": "news"
+    },
+    {
+      "title": "2026 年第一季度最受欢迎的 10 条评论",
       "source": "GSMArena",
       "date": "2026-12-27",
-      "summary": "在过去的几个月里，我们对 Redmi Turbo 6 Max 有了很多了解，包括它的屏幕细节、设计和超过 10000 mAh 的电池。今天，数码闲聊站在微博上分享了红米 Turbo 6 标准版的首批细节信息。据他介绍，T...",
-      "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+      "summary": "这一年即将结束，是时候回顾一下开头，看看我们亲爱的读者们认为最有趣的是什么。和往常一样，第一季度是一个多事之秋。毫不奇怪，三星 Galaxy S26 Ultra 评测是最受欢迎的评测，是三星今年最重要的发布之一。 Gal...，带来多项升级",
+      "url": "https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php",
       "tags": [
-        "小米"
+        "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-specs-leak/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/top-10-popular-reviews/-184x111/gsmarena_001.jpg",
       "type": "news"
     },
     {
-      "title": "Ulefone Armor 35 Pro 上手体验",
+      "title": "2026 年的赢家和输家：三星",
       "source": "GSMArena",
       "date": "2026-12-27",
-      "summary": "坚固耐用的手机一直是非正统的试验场，它采用了主流品牌不敢触及的极简主义除了厨房水槽之外的一切工程。我们已经见过几乎所有东西，从配备 25000 mAh 电池和内置投影仪的设备到带有打火机的设备以及介于两者之间的所有设备。...",
-      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ulefone-armor-35-pro-hands-on/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "华为nova 17 SE电池有望创下该品牌新纪录",
-      "source": "GSMArena",
-      "date": "2026-12-27",
-      "summary": "华为已确认nova 17系列将于1月5日在中国首发，其中宽屏nova 17 View是迄今为止官方确认的唯一型号。该阵容预计还包括 nova 17 和 nova 17 SE，今天微博上的一位爆料者分享了这三款手机的颜色细...",
-      "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-more-details/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "华为Watch 6 46mm评测，真实体验如何？",
-      "source": "GSMArena",
-      "date": "2026-12-27",
-      "summary": "华为的智能手表系列有点疯狂。没有其他品牌拥有如此多样性Watch Ultimate、GT 系列、Fit，还有这个编号系列。然而，每个系列都有自己的特色，华为 Watch 6 就是要与众不同。它融合了品质和风格：优雅时尚，...",
-      "url": "https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-6-review/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "荣耀800系列有望推出宽屏智能手机",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "上个月，我们听说荣耀正在测试一款配备 8000 mAh 电池、639 英寸显示屏和 200MP 主摄像头的宽屏智能手机。虽然目前还不清楚这款智能手机的名称，但我们现在听说荣耀 800 系列将包括一款平板宽屏智能手机。上个...",
-      "url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/honor-700-pro-ofic/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "2026 年的赢家和输家：谷歌",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "妈的，2026 年过得真快真的是 12 月吗？是的，好吧，我们已经公布了一些年度成绩，所以让我们来看看过去 12 个月的 Google 情况。去年这个时候，我们对大G给予了总体积极的评价，尽管展望2026年，有些事情并没...",
-      "url": "https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/google-winners-and-losers-2026/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "三星 Galaxy A58 再次获得一项认证",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "三星于 3 月份推出了 Galaxy A57，我们预计该品牌将在明年大约同一时间推出 Galaxy A58。我们仍然没有确定其发布日期，但开发工作正在取得进展，因为 Galaxy A58 已经获得了另一项认证，使其距离发...，带来多项升级",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+      "summary": "2026 年对于智能手机领域来说是艰难的一年。受内存价格飙升的挤压，各品牌限制了研发预算，并专注于改进电池、显示器和摄像头等现有技术，而不是提供更多突破性创新。看看三星，它一路走来有一些成功和失败，所以让我们来看看它们。...",
+      "url": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a58-renders-leak/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/winners-and-losers-samsung/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "荣耀首款宽屏可折叠手机可能会借用熟悉的相机岛设计",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "荣耀首款宽屏可折叠手机预计将于 2027 年 3 月首次亮相，据报道名为 Magic V7，今天微博上的一位爆料者分享了有关它的更多细节。据说它的摄像头模块与 Magic8 Pro Air 上的摄像头模块相匹配，不过该消...",
-      "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-wide-foldable-more-details/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "X 的长篇内容文章功能现已向所有用户开放",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "X以前称为 Twitter于 2024 年推出了文章功能，允许用户分享长篇内容。最初，它仅适用于付费 Premium 订阅者和经过验证的组织，但现在情况已不再如此。X 产品工程团队的 Mridul Singhai 宣布，...",
-      "url": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/24/03/x-articles/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑",
-      "source": "GSMArena",
-      "date": "2026-12-26",
-      "summary": "三星最新的可折叠智能手机 Galaxy Z Fold8 Ultra 目前在英国亚马逊上以大幅折扣价出售。如果您对宽屏 Galaxy Z Fold8 不感兴趣，而更喜欢传统的可折叠长宽比，那么 Ultra 是一个不错的选择...",
-      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deals-uk-galaxy-z-fold8-ultra/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "您的 Galaxy 手机有一位秘密侦探，可以追踪奇怪的背景行为。使用方法如下",
+      "title": "克劳德的桌面应用程序有一个隐藏工具，能够收集有关您的电脑的大量详细信息",
       "source": "Android Authority",
-      "date": "2026-12-26",
-      "summary": "为您节省大量猜测和时间。",
-      "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
+      "date": "2026-12-28",
+      "summary": "据报道，该工具的目的是捕获账户农场和克劳德访问经销商。",
+      "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy Buds Active 可能不支持无线充电",
+      "source": "Android Authority",
+      "date": "2026-12-28",
+      "summary": "三星的下一代无线耳机最终可能会跳过 Buds 4 的这项功能。",
+      "url": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/",
       "tags": [
         "三星"
       ],
@@ -134,11 +146,47 @@
       "type": "news"
     },
     {
-      "title": "圣诞节刚买了 Pixel 或 Galaxy 手机？先做好这7件事",
+      "title": "将旧 谷歌 Home 扬声器恢复出厂设置可能会导致其无法使用",
       "source": "Android Authority",
-      "date": "2026-12-25",
-      "summary": "应用程序可以等待。这些设置不能。",
-      "url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099/",
+      "date": "2026-12-28",
+      "summary": "身份验证错误正在影响谷歌的第一代智能音箱。",
+      "url": "https://www.androidauthority.com/google-home-mini-factory-reset-setup-bug-3750287/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Android 的文件选择器重新设计还添加了 PDF、照片和视频的全屏预览",
+      "source": "Android Authority",
+      "date": "2026-12-28",
+      "summary": "我们在 Android Canary 2612 中找到了预览，其中长按还可以显示文件的关键详细信息。",
+      "url": "https://www.androidauthority.com/android-file-picker-preview-files-apk-teardown-3750264/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Fitbit Air 在正式推出之前可能已经在追踪您的睡眠呼吸质量",
+      "source": "Android Authority",
+      "date": "2026-12-28",
+      "summary": "缺失的睡眠追踪功能可能即将推出。",
+      "url": "https://www.androidauthority.com/fitbit-air-sleep-breathing-quality-data-3750240/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Leak 为我们提供了迄今为止 Galaxy Buds Active 和 G...",
+      "source": "Android Authority",
+      "date": "2026-12-28",
+      "summary": "三星可能会在 2027 年初与 Galaxy S27 系列一起推出这些音频产品。",
+      "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160/",
       "tags": [
         "三星"
       ],
@@ -146,23 +194,11 @@
       "type": "news"
     },
     {
-      "title": "三星 Galaxy Store 很快就会使用人工智能在您下载应用程序之前告诉...",
+      "title": "谷歌 Fi 的新超级网络：它的成本是多少、您需要什么以及它与美国移动的比较",
       "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "该功能在 One UI 95 beta 版本中被发现，并可能在 Galaxy S27 系列中首次亮相。",
-      "url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Pebble 增加了对表盘插件的支持；接下来是新的通话和短信功能",
-      "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "复兴后的智能手表阵容变得更加强大。",
-      "url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
+      "date": "2026-12-28",
+      "summary": "在您决定 Google Fi 及其超级网络是否适合您之前，您应该了解以下内容。",
+      "url": "https://www.androidauthority.com/google-fi-supernetwork-3749786/",
       "tags": [
         "安卓"
       ],
@@ -170,11 +206,11 @@
       "type": "news"
     },
     {
-      "title": "这款定制 ROM 旨在让日常 Android 应用程序在电子墨水屏幕上更好地...",
+      "title": "一些摩托罗拉 Edge 和 Moto G 手机突然死机，让用户面临昂贵的维修...",
       "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "自定义显示引擎可解决重影和滚动缓慢的问题。",
-      "url": "https://www.androidauthority.com/bookedos-android-17-e-ink-custom-rom-3749910/",
+      "date": "2026-12-28",
+      "summary": "据报道，维修费用比手机本身还要高。",
+      "url": "https://www.androidauthority.com/motorola-phone-motherboard-failure-3750155/",
       "tags": [
         "安卓"
       ],
@@ -182,11 +218,11 @@
       "type": "news"
     },
     {
-      "title": "如何使用 谷歌 的免费工具检查照片是否是 AI 生成的",
+      "title": "Lawnchair 的重大更新带来了可折叠支撑、Material 3 Exp...",
       "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "识别人工智能生成的照片变得越来越容易，但仍远非万无一失。",
-      "url": "https://www.androidauthority.com/how-to-check-ai-generated-photos-3747604/",
+      "date": "2026-12-28",
+      "summary": "它终于可以很好地与可折叠设备和平板电脑配合使用。",
+      "url": "https://www.androidauthority.com/lawnchair-16-beta-foldable-support-material-3-expressive-3750173/",
       "tags": [
         "安卓"
       ],
@@ -194,47 +230,11 @@
       "type": "news"
     },
     {
-      "title": "调查显示，谷歌 Messages 潜在的收件箱修复功能可能不足以满足您的需求",
+      "title": "ANBERNIC 和 MANGMI 可能会在全新手持设备中使用回收的存储芯片",
       "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "读者想要更多的订单和更多的选择。",
-      "url": "https://www.androidauthority.com/google-messages-inbox-categories-poll-results-3749108/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "我尝试了新的 Android Auto 重新设计，您也应该这样做。以下是如何...",
-      "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "与重新设计的相比，旧的 Android Auto 用户界面显得过时。",
-      "url": "https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "T-Mobile 的应用程序警告一些客户不要改用新的 T-Mix 套餐（更新...",
-      "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "TLife 告诉一位客户我们不向您推荐此计划，并指出他们可能会失去促销活动。",
-      "url": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "T-Mobile 确认，如果其应用程序认为您已经采用了最佳套餐，则建议不要使...",
-      "source": "Android Authority",
-      "date": "2026-12-24",
-      "summary": "该运营商告诉我们 TLife 警告并不是什么新鲜事，并解释了您何时可以保留手机促销活动。",
-      "url": "https://www.androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745/",
+      "date": "2026-12-28",
+      "summary": "如果属实，这可能会导致设备寿命大大缩短。",
+      "url": "https://www.androidauthority.com/new-anbernic-mangmi-handhelds-heavy-storage-wear-3750131/",
       "tags": [
         "安卓"
       ],
