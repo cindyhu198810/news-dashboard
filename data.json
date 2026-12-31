@@ -1,124 +1,208 @@
 {
-  "updated": "2026-12-30 17:13",
+  "updated": "2026-12-31 16:34",
   "news": [
     {
-      "title": "报道：三星将于 2 月 17 日发布 Galaxy S27 系列，新机正式登...",
+      "title": "Galaxy Buds Active、Galaxy Studio 和 Gal...",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "据报道，三星已选定下一次大型可以说是 2027 年最大的Unpacked 活动的日期，时间是 2 月 17 日。该活动将举办新款 Galaxy S27 系列等产品。In context Samsung launched ...",
-      "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+      "date": "2026-12-31",
+      "summary": "本周早些时候，三星 Galaxy Buds Active 耳机和 Galaxy Studio 耳罩式耳机的清晰图像被泄露。今天，两款产品的 360 度渲染图均已浮出水面，分别采用米色和黑色，而 Galaxy Watch ...",
+      "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
       "tags": [
         "三星"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-unpacked-february/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-buds-active-galaxy-studio-all-angles/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "加利福尼亚州的新 苹果 帐户现已支持年龄检查",
+      "title": "荣耀首款宽屏可折叠手机将携 ARRI 影像亮相 MWC 2027",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "苹果今年早些时候已经在英国增加了年龄验证功能，现在类似的系统也即将登陆加利福尼亚州。在州年龄保证法于 1 月 1 日生效之前，该公司已于 12 月 29 日或之后发布了针对在加利福尼亚州创建的新 Apple 帐户的规则。...，带来多项升级",
-      "url": "https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-age-verification-california/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "荣耀X90 Pro Max荣获吉尼斯世界纪录",
-      "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "荣耀在 1 月 4 日在中国发布 X90 Pro Max 之前一直在预告 X90 Pro Max，耐用性是最新的亮点。今天，该公司宣布，这款手机目前保持着手机掉落接力赛中最多人数的吉尼斯世界纪录。此次挑战赛于 12 月 ...，带来多项升级",
-      "url": "https://www.gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php",
+      "date": "2026-12-31",
+      "summary": "荣耀首款宽屏可折叠手机预计将于 2027 年 3 月亮相，据称名为 Magic V7，今天荣耀首席执行官李健已确认将于明年 3 月 1 日至 3 月 4 日举行的 MWC 上亮相。在回顾荣耀 2026 年影像工作的年终帖...",
+      "url": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-x90-pro-max-guinness-world-record/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-magic-v7-mwc/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "配备 7,000mAh 大电池的 HMD G55 Pro 发布，新机正式登场",
+      "title": "我们在 2026 年测试过的音质最好的手机和平板电脑",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "HMD 悄然在埃及推出了一款新手机，而且还有另一款即将推出。 HMD G55 Pro 正在由当地零售商做广告，但我们在 hmdcom 上找不到它有一个例外。该手机配备 7000mAh 电池，这将使其成为迄今为止电池容量最...",
-      "url": "https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php",
+      "date": "2026-12-31",
+      "summary": "我们在 2026 年测试过的音质最好的手机和平板电脑",
+      "url": "https://www.gsmarena.com/best_sounding_smartphones_and_tablets_tested_2026-review-3018.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/hmd-g55-pro-egypt/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/reviews/26/best-smartphone-speakers-2026/-347x151/gsmarena_102.jpg",
       "type": "news"
     },
     {
-      "title": "iQOO 16R在中国开启预订",
+      "title": "荣耀Play 90 Pro悄然登场，8300mAh电池",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "上周，泄露的消息披露了 iQOO 16R 的设计和完整规格。现在，该公司已正式预告这款手机将在中国推出并开放预订。虽然iQOO尚未透露确切的上市日期，但最近有消息称这款手机将于1月13日在中国首发。同时，感兴趣的买家可以...",
-      "url": "https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php",
+      "date": "2026-12-31",
+      "summary": "荣耀悄然在中国推出了 Play 80 Pro 的继任者。与 4 月份推出的前代产品相比，新款 Play 90 Pro 配备了更大的电池，并进行了一些其他升级。这款手机已经可以在中国购买。荣耀Play 90 Pro配备83...",
+      "url": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16r-pre-reservations-china/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-play-90-pro-ofic/-184x111/gsmarena_00.jpg",
       "type": "news"
     },
     {
-      "title": "荣耀平板X10 Note正式发布，配备7.5英寸显示屏和9000mAh电池，...",
+      "title": "Vivo T6 Lite 的发布日期和主要规格揭晓，新机正式登场",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "Last week Honor confirmed that the Tablet X10 Note would go on sale by the end of the year and revealed its pr...",
-      "url": "https://www.gsmarena.com/honor_tablet_x10_note_is_official_with_a_75_inch_display_and_a_9000_mah_battery-news-76109.php",
+      "date": "2026-12-31",
+      "summary": "vivo 最近开始预告 T6 Lite 5G，并承诺在 12 月 31 日分享更多细节。 正如其所言，vivo 现在已经确认了这款手机的发布日期和几个关键规格，而新的泄漏则透露了有关即将推出的手机的更多信息。vivo T...，带来多项升级",
+      "url": "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note-ofic/-184x111/gsmarena_00.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-t6-lite-launch-date-specs/-184x111/gsmarena_00.jpg",
       "type": "news"
     },
     {
-      "title": "荣耀Win3可以搭配宽屏和散热风扇",
+      "title": "摩托罗拉 Razr 27 图片泄露，核心配置曝光",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "荣耀的游戏系列已经非常依赖主动冷却，几周前推出的 Win2 配备了两个内置风扇。对于其继任者，该公司可能正在与粉丝一起评估不同类型的升级。今天，爆料者智能皮卡丘在微博上声称，Win3 正在评估宽屏、平面屏幕和风扇组合。这...",
-      "url": "https://www.gsmarena.com/honor_win3_could_pair_a_wide_flat_screen_with_a_cooling_fan-news-76106.php",
+      "date": "2026-12-31",
+      "summary": "摩托罗拉预计将于 1 月 6 日在 CES 2027 上推出首款宽屏可折叠手机 Razr Flex 27，而且它不会是唯一一家。今天，Razr 27 的官方图片但非常模糊且质量低劣的营销图片已经泄露，展示了摩托罗拉的下一...",
+      "url": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-win3-rumor/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-leaked-images/-184x111/gsmarena_000.jpg",
       "type": "news"
     },
     {
-      "title": "据报道，苹果正在为未来的 iPhone 开发改进的屏下摄像头",
+      "title": "华为 nova 17 SE 配备 12,100 mAh 电池，设计曝光，核心...",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "Apple 的首款可折叠手机 iPhone Duo 成为首款配备屏下自拍相机的 iPhone。然而，像大多数屏下摄像头一样，它的表现并不是很好。现在，新的泄漏表明苹果已经在为未来的 iPhone 开发改进版本。Korea...",
-      "url": "https://www.gsmarena.com/apple_reportedly_working_on_an_improved_underdisplay_camera_for_future_iphones-news-76108.php",
-      "tags": [
-        "苹果"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-under-display-camera-2nd-gen-leak/-184x111/gsmarena_00.jpg",
-      "type": "news"
-    },
-    {
-      "title": "vivo T6 Lite 5G预告片揭示了熟悉的电池尺寸",
-      "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "Today vivo has started teasing the T6 Lite 5G in India with a dedicated Flipkart page confirming the phone wil...",
-      "url": "https://www.gsmarena.com/vivo_t6_lite_5g_teaser_reveals_a_familiar_battery_size-news-76105.php",
+      "date": "2026-12-31",
+      "summary": "华为nova 17系列计划于1月5日在中国发布。在发布之前，该公司已逐步透露该系列的详细信息，其最新预告片确认了nova 17 SE的设计和电池容量。华为在微博上确认，nova 17 SE也称为超级版将配备 12100m...，带来多项升级",
+      "url": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-t6-lite-teaser/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-design-battery/-184x111/gsmarena_00.jpg",
       "type": "news"
     },
     {
-      "title": "荣耀即将推出的宽屏手机图片、相机细节泄露，核心配置曝光",
+      "title": "华为Watch D3评测，真实体验如何？",
       "source": "GSMArena",
-      "date": "2026-12-30",
-      "summary": "荣耀正在开发首款宽屏可折叠手机和首款宽屏平板手机。从RODENT950报道的规格来看，后者预计将成为荣耀800系列的一部分，并将配备强大的硬件。泄密者发布了即将推出的手机的渲染图，其中显示了与荣耀 700 系列类似的后显...，带来多项升级",
-      "url": "https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php",
+      "date": "2026-12-31",
+      "summary": "凭借华为Watch D3，华为将日常智能手表造型与微型袖带式血压计相结合，继续在可穿戴市场开辟独特的利基市场。 InlinePriceWidget149261华为Watch D3规格一览： 机身：465x410x113m...",
+      "url": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-800-wide-render-and-specs/-184x111/gsmarena_000.jpg",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-d3-review/-184x111/gsmarena_104.jpg",
+      "type": "news"
+    },
+    {
+      "title": "Gemini Live 可能很快就会为您点击 Android 应用程序",
+      "source": "GSMArena",
+      "date": "2026-12-31",
+      "summary": "谷歌似乎正在研究一种方法，让 Gemini Live 在你与它交谈时在你的屏幕上操作 Android 应用程序。今天，对 Google 应用程序 1788 版本的拆解发现，聊天输入区域的 Gemini Live 快捷方式...",
+      "url": "https://www.gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/gemini-live-phone-use/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "摩托罗拉 Razr Flex 27 外壳泄露，Qi2 环异常低，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2026-12-31",
+      "summary": "摩托罗拉将于 1 月 6 日在 CES 2027 上推出首款宽屏可折叠手机，传奇泄密者 Evan Blass 现在分享了 Razr Flex 27 的配件图片。除了屏幕保护膜外，泄露的内容还包括摩托罗拉设计的深绿色外壳和...",
+      "url": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-new-leaked-images/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "2026 年消失的每一个著名的 谷歌 应用和功能",
+      "source": "Android Authority",
+      "date": "2026-12-31",
+      "summary": "2026 年 Google Graveyard 综述。",
+      "url": "https://www.androidauthority.com/google-app-and-feature-died-2026-3750460/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "CES 2027：全球最大的科技博览会有什么值得期待的？",
+      "source": "Android Authority",
+      "date": "2026-12-31",
+      "summary": "从 CES 本身到潜在的公告，以下是您需要了解的信息。",
+      "url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "摩托罗拉 Razr Flex 27 外壳泄露引发了有关 Qi2 配件适配的疑...",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "summary": "该设备的特别短的尺寸带来了问题。",
+      "url": "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "YouTube Shorts 错误是在视频播放完之前就跳过视频",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "summary": "YouTube 的自动滚动功能可能不是罪魁祸首。",
+      "url": "https://www.androidauthority.com/youtube-shorts-premature-video-skipping-bug-3751118/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Withings 为破坏 GrapheneOS 支持的更新道歉，下周修复",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "summary": "在定制 ROM 用户失去访问权限后，该公司正在撤销最近的 Android 应用程序安全更改。",
+      "url": "https://www.androidauthority.com/withings-grapheneos-3751112/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Chrome 多彩的设置重新设计已准备好供您尝试，无需 Canary",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "summary": "刷新隐藏在标志后面。",
+      "url": "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088/",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
+      "type": "news"
+    },
+    {
+      "title": "Galaxy Watch 用户报告 One UI 9 Watch 更新后心率...",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "summary": "该问题在测试版中已被指出，但仍然没有解决。",
+      "url": "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
@@ -134,10 +218,10 @@
       "type": "news"
     },
     {
-      "title": "我们有六个 Galaxy S27 AI 工具出现在 Galaxy S26 U...",
+      "title": "我们的 Galaxy S26 Ultra 上出现了六项 Galaxy S27...",
       "source": "Android Authority",
       "date": "2026-12-30",
-      "summary": "Multiselect Generate sticker and Translate work in One UI 95 once the phones Galaxy AI version is raised",
+      "summary": "一旦手机的 Galaxy AI 版本升级，One UI 95 中的多选、生成贴纸和翻译功能就可以使用。",
       "url": "https://www.androidauthority.com/samsung-galaxy-s27-ai-tools-galaxy-s26-ultra-demo-one-ui-9-5-apk-teardown-3750916/",
       "tags": [
         "三星"
@@ -153,90 +237,6 @@
       "url": "https://www.androidauthority.com/samsung-email-galaxy-s27-now-brief-nudge-leak-3750954/",
       "tags": [
         "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Galaxy S27 发布日期泄露，二月份将有四款旗舰手机参加 Unpack...",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "玫瑰红了，二月临近，四个星系可能出现。",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "摩托罗拉 Razr 27 泄露展示了三种颜色，每种颜色都有自己的纹理饰面，核...",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "Razr 27 预计将与 Razr Flex 27 一起在 CES 2027 上首次亮相。",
-      "url": "https://www.androidauthority.com/motorola-razr-27-colors-leak-2027-3750923/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "Galaxy S28 Ultra 泄密称三星终于可以提供 200MP 变焦相...",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "三星最终可能会在 2028 年推出 200MP 长焦摄像头，而这距离竞争对手 Android 品牌首次采用该技术已有几年了。",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "我用 Gemini Notebook 建了 5 个网站，没想到这么好",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "入门非常简单。",
-      "url": "https://www.androidauthority.com/how-to-use-gemini-notebook-site-builder-3750183/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "ChatGPT 的编辑按钮对于某些用户来说消失了，OpenAI 没有修复时间...",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "甚至纠正拼写错误也变得不必要的复杂。",
-      "url": "https://www.androidauthority.com/chatgpt-missing-edit-button-bug-3750893/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "DroidDeck 悄然成为查找和安装 PC 游戏 Android 端口的最...",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "DroidDeck 的 Recomps 功能已经引起人们的注意，它允许您轻松安装和玩 PC 游戏的粉丝端口。",
-      "url": "https://www.androidauthority.com/droiddeck-recomps-tab-3750861/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "T-Mobile 向风暴袭击地区的所有客户开放其星链卫星服务",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "即使没有订阅 TSatellite 的客户也可以连接。",
-      "url": "https://www.androidauthority.com/t-mobile-satellite-connectivity-winter-storms-3750879/",
-      "tags": [
-        "安卓"
       ],
       "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
