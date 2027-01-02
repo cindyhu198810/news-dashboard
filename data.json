@@ -1,6 +1,114 @@
 {
-  "updated": "2027-01-01 16:50",
+  "updated": "2027-01-02 15:34",
   "news": [
+    {
+      "title": "2026 年第三季度最受欢迎的 10 条评论",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "summary": "第三季度事情变得更有趣了。尽管其他几款手机Poco F9 Ultra 和 Motorola Edge 70 Pro比 iPhone 18 Pro 获得了更多点击量，但 iPhone 18 Pro Max 占据领先地位也许...",
+      "url": "https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q3-news-76002.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/top-10-popular-reviews/-184x111/gsmarena_003.jpg",
+      "type": "news"
+    },
+    {
+      "title": "我最喜欢的... 2026 年 3 款手机 - 乔治",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "summary": "如果您一直在关注，您可能会发现提名五款脱颖而出的手机变得越来越困难。我在 2022 年的文章一开始就发表了相当悲观的声明，尽管 2023 年的情况似乎确实对我来说变得活跃起来。显然，我跳过了 2024 年的回顾，但去年我...",
+      "url": "https://www.gsmarena.com/my_top_3_phones_of_2026__george-news-76020.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/my-top-phones-george/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "特惠：小米 18 Pro 和 18 Pro Max 最高立减 150 英镑",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "summary": "这是全新的一年，这可能是升级智能手机的最佳时机。那些对小米最新旗舰产品 18 Pro 和 18 Pro Max 感兴趣的人将会很高兴地知道，这些手机现在可以在英国亚马逊上以折扣价购买。小米18 Pro Max和18 Pr...",
+      "url": "https://www.gsmarena.com/deal_the_xiaomi_18_pro_and_18_pro_max_are_up_to_100_off-news-76140.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/deals-uk-xiaomi-18-pro-max/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "荣耀Power3上手图片泄露，展示其酒红色设计，核心配置曝光",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "summary": "荣耀上个月在深圳举行的全球创作者节上证实了 Power3，但现在已经出现了一张上手照片，可以更清晰地看到这款手机，其颜色绝对不是 iPhone 风格的酒红色。它有一个全宽相机平台当然是巧合，里面装有三个镜头和两个超大手电...",
+      "url": "https://www.gsmarena.com/honor_power3_handson_image_leaks_showing_off_its_burgundy_design-news-76146.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/honor-power3-hands-on-image-leaks/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "2026 年的赢家和输家：小米",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "summary": "小米在 2026 年不乏大动作。其旗舰手机继续提高高端市场的标准，而 Poco 则在不贴旗舰价格标签的情况下继续提供令人印象深刻的硬件。然而，这一切并非一帆风顺。不断上涨的零部件成本、日益激烈的竞争以及更具挑战性的智能手...",
+      "url": "https://www.gsmarena.com/2026_winners_and_losers_xiaomi-news-75953.php",
+      "tags": [
+        "小米"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/2026-winners-losers-xiaomi/-184x111/gsmarena_00.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy Z Fold9、Flip9 和 TriFold2 内存选...",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "summary": "三星 2027 年的可折叠手机可能不会在内存部门带来任何大惊喜。今天，X 上的一位爆料者分享了 Galaxy Z Fold9、Galaxy Z Fold9 Ultra、Galaxy Z Flip9 和 Galaxy Z ...",
+      "url": "https://www.gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-z-fold9-fold9-ultra-flip9-trifold-2-memory/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "优惠：Galaxy Z Fold8 立减 300 美元，Z Fold8 Ul...",
+      "source": "GSMArena",
+      "date": "2027-01-01",
+      "summary": "告别2026年，我们正准备迎接2027年的第一批旗舰。三星正准备推出 Galaxy S27 系列，也许这就是 S26 型号的报价枯竭的原因。不过，三星 Galaxy Z Fold8 仍然保持着不错的折扣Z 可折叠手机半年...",
+      "url": "https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-30-us/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "三星 Galaxy Buds On 可能会有两种新颜色",
+      "source": "GSMArena",
+      "date": "2027-01-01",
+      "summary": "三星首款夹式耳机 Samsung Galaxy Buds On 去年在韩国和美国推出，仅有黑色。这种情况可能很快就会改变，因为在欧洲推出之前已经出现了另外两种颜色的证据。深入研究 One UI 95 Beta 3，我们发...",
+      "url": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
+      "tags": [
+        "三星"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-buds-on-more-colors/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
+    {
+      "title": "谷歌Pixel 11系列价格全线上涨",
+      "source": "GSMArena",
+      "date": "2027-01-01",
+      "summary": "在 8 月份上市四个月后，谷歌提高了 Google Pixel 11、Google Pixel 11 Pro、Google Pixel 11 Pro XL 和 Google Pixel 11 Pro Fold 在美国、英...",
+      "url": "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php",
+      "tags": [
+        "安卓"
+      ],
+      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/google-pixel-11-series-price-hike/-184x111/gsmarena_000.jpg",
+      "type": "news"
+    },
     {
       "title": "我的 2026 年最佳 5 部手机 - Ro",
       "source": "GSMArena",
@@ -14,111 +122,27 @@
       "type": "news"
     },
     {
-      "title": "红米 A8 Pro 5G 在发布前已确认其芯片组和电池，新机正式登场",
-      "source": "GSMArena",
-      "date": "2027-01-01",
-      "summary": "小米将于 1 月 11 日在印度推出 Redmi A8 Pro 5G，今天该公司确认了其两项主要规格：Snapdragon 4 Gen 5 芯片组和 7900 mAh 电池。这些细节与已经透露的细节相结合，即 50MP ...",
-      "url": "https://www.gsmarena.com/redmi_a8_pro_5g_gets_its_chipset_and_battery_confirmed_ahead_of_launch-news-76138.php",
-      "tags": [
-        "小米"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/redmi-a8-pro-5g-chipset-battery/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "摩托罗拉 One 出现在 TENAA CMIIT 上，电池容量泄露，核心配置...",
-      "source": "GSMArena",
-      "date": "2027-01-01",
-      "summary": "早在去年 11 月，无线充电联盟 WPC 网站上就出现了一款新的 Motorola One 智能手机，显示支持 15W Qi 无线充电。该手机现已获得 TENAA 和 CMIIT 认证，并公布了其电池容量。根据 91Mo...",
-      "url": "https://www.gsmarena.com/motorola_one_spotted_on_tenaa_and_cmiit_battery_capacity_leaked-news-76137.php",
+      "title": "Pixel 的新 Gemini Call Screen 几乎击败了我向它扔出...",
+      "source": "Android Authority",
+      "date": "2027-01-02",
+      "summary": "双子座能否让一个好的功能变得更好？",
+      "url": "https://www.androidauthority.com/pixel-gemini-call-screen-testing-3746951/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/27/01/motorola-one-battery-capacity-leak/-184x111/gsmarena_00.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
-      "title": "Galaxy S27 Ultra 和 Galaxy S27 Pro 假人展示...",
-      "source": "GSMArena",
-      "date": "2027-01-01",
-      "summary": "继之前泄露的假机之后，白色 Galaxy S27 Ultra 和黑色 Galaxy S27 Pro 的假机已经出现在一些实时图像中。这些是非工作模型，因此饰面和小细节仍然可以改变，但总体设计方向是明确的。这两款手机都明显...",
-      "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-pro-ultra-dummy-units/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "华为 nova 17 和 nova 17 查看完整规格泄露，核心配置曝光",
-      "source": "GSMArena",
-      "date": "2027-01-01",
-      "summary": "华为将于 1 月 5 日在中国推出 nova 17 系列，数码闲聊站现已在微博上分享了标准版 nova 17 和宽屏版 nova 17 View 的完整规格。据称，普通型号配备 668 英寸15KLTPS 平板显示屏和 ...",
-      "url": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
+      "title": "谷歌悄然将 Pixel 11 售价最高调涨 350 美元！",
+      "source": "Android Authority",
+      "date": "2027-01-02",
+      "summary": "该系列中只有两款车型没有在美国涨价。",
+      "url": "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/",
       "tags": [
         "安卓"
       ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-nova-17-view-full-specs-leak/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新报告指出 Galaxy S27 全系列价格将上涨 10%",
-      "source": "GSMArena",
-      "date": "2027-01-01",
-      "summary": "我们以前不止一次听过这句话。早在 10 月份，就有传言称 Galaxy S27 系列在韩国的价格将比其前辈至少高出 95 美元，而本月早些时候的另一则消息表明，只有 Pro 和 Ultra 会上涨，而且涨幅仅为个位数。今...",
-      "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-new-price-hike-rumor/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "新年快乐！",
-      "source": "GSMArena",
-      "date": "2027-01-01",
-      "summary": "又一年过去了，又到了迎接2027年的时候了！我们希望新的一年能带来充足的微笑理由、令人兴奋的机会，当然还有许多值得期待的有趣的新技术。2026 年对于该行业来说又是不平凡的一年。智能手机不断发展，人工智能进入我们日常生活...",
-      "url": "https://www.gsmarena.com/happy_new_year-news-76078.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/happy-new-year/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Galaxy Z Fold9 S Pen 回归得到第二份报告的支持",
-      "source": "GSMArena",
-      "date": "2026-12-31",
-      "summary": "三星的书本式可折叠手机从 Galaxy Z Fold3 到 Galaxy Z Fold6 都支持 S Pen，后来该公司以更薄、更轻的设计为名，在 Galaxy Z Fold7 中放弃了 S Pen。今天，有新消息称，三...",
-      "url": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-z-fold9-series-s-pen-new-report/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "2026 年的赢家和输家：摩托罗拉",
-      "source": "GSMArena",
-      "date": "2026-12-31",
-      "summary": "简介摩托罗拉从早期就是一家传奇的手机制造商，它甚至比大多数同时代公司更好地应对了向智能手机主导世界的转变，其中许多公司现在已经退出了手机业务。然而，去年 Moto 的成绩好坏参半，Razr 手机成为最畅销的手机，而 Ed...",
-      "url": "https://www.gsmarena.com/2026_winners_and_losers_motorola-news-75930.php",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/winners-and-losers-2026-motorola/-184x111/gsmarena_000.jpg",
-      "type": "news"
-    },
-    {
-      "title": "Galaxy Buds Active、Galaxy Studio 和 Gal...",
-      "source": "GSMArena",
-      "date": "2026-12-31",
-      "summary": "本周早些时候，三星 Galaxy Buds Active 耳机和 Galaxy Studio 耳罩式耳机的清晰图像被泄露。今天，两款产品的 360 度渲染图均已浮出水面，分别采用米色和黑色，而 Galaxy Watch ...",
-      "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-buds-active-galaxy-studio-all-angles/-184x111/gsmarena_000.jpg",
+      "image": "https://via.placeholder.com/120x80?text=Phone",
       "type": "news"
     },
     {
@@ -134,7 +158,7 @@
       "type": "news"
     },
     {
-      "title": "2026 年消亡的每一个著名 谷歌 应用和功能",
+      "title": "2026 年消失的每一个著名的 谷歌 应用和功能",
       "source": "Android Authority",
       "date": "2026-12-31",
       "summary": "2026 年 Google Graveyard 综述。",
@@ -149,7 +173,7 @@
       "title": "CES 2027：全球最大的科技博览会有什么值得期待的？",
       "source": "Android Authority",
       "date": "2026-12-31",
-      "summary": "从 CES 本身到潜在的公告，以下是您需要了解的信息。",
+      "summary": "从 CES 本身到潜在的公告，以下是您需要了解的内容。",
       "url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
       "tags": [
         "安卓"
@@ -211,30 +235,6 @@
       "date": "2026-12-30",
       "summary": "该问题在测试版中已被指出，但仍然没有解决。",
       "url": "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/",
-      "tags": [
-        "三星"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "尽管谷歌将其标记为已修复，但像素快速设置错误仍然隐藏移动数据图块",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "谷歌早在 10 月份就将该问题标记为已修复。",
-      "url": "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/",
-      "tags": [
-        "安卓"
-      ],
-      "image": "https://via.placeholder.com/120x80?text=Phone",
-      "type": "news"
-    },
-    {
-      "title": "我们的 Galaxy S26 Ultra 上出现了六项 Galaxy S27...",
-      "source": "Android Authority",
-      "date": "2026-12-30",
-      "summary": "一旦手机的 Galaxy AI 版本升级，One UI 95 中的多选、生成贴纸和翻译功能就可以使用。",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-ai-tools-galaxy-s26-ultra-demo-one-ui-9-5-apk-teardown-3750916/",
       "tags": [
         "三星"
       ],
